@@ -23,3 +23,9 @@
 | U-20 | TerraClimate underestimates Pamir/Vakhsh runoff (ratio 0.33-0.78) and overestimates Hindu Kush (Kunduz 2.5-3.7x); ERA5-Land 0.85-1.26 in mountains but +54 % at lower Kunduz | quantified (screening) |
 | U-21 | Monthly timing: model peaks ~1 month early; monthly NSE < 0 at most gauges | open; T26 |
 | U-22 | Afghan area in HydroBASINS Kerki catchment (~121,000 km2 excl. Balkh/Khulm) vs ~90,700 km2 actively drained (unverified figure) | open; T27 |
+| U-23 | Afghan bank of the Panj outside the Kokcha (29,419 km2) is ungauged; estimated 8-14 km3/yr (median 9.7) by obs-apportioned proxies; proxies transfer within ~15 % between TJK (Gunt) and AFG (Kokcha) gauges except snow-cover area | quantified (screening), REM-8; needs a gauge or SIC-ICWC tables |
+| U-24 | How AQUASTAT/SIC-ICWC attribute Panj flow by bank is unknown; crediting the Afghan Panj bank to the Panj reproduces 12-14 % vs published 14.9 % (numerical consistency only) | open, HYPOTHESIS (REM-8); read SIC-ICWC flow-formation source |
+| U-25 | Gauge-ratio corrections assume 1950s-1992 model/obs ratios hold for 1991-2020; single-gauge ratios applied to large regions (Kafirnigan for "other non-AFG") | open (REM-8) |
+| U-26 | FLDAS (0.17-0.39) and GLDAS-2.2 CLSM-DA (0.05-0.09) far below observed; CHIRPS-ET 0.05-0.19 in Vakhsh; only ERA5-Land, GLDAS-2.0, TerraClimate anchor the corrected range | quantified (REM-8) |
+| U-27 | MOD16A2GF masks ~41 % of the Tajik and ~21 % of the Afghan Kerki area (barren/snow/ice); P-ET treated as upper bound there | quantified (REM-8) |
+| U-22 update | HydroBASINS NP x AFG (50,349) + Kunduz (37,759) = 88,108 km2 is within 3 % of the (still unverified, Cloudflare-blocked) 90,693 km2; residual 32,915 km2 generates ~2.0-3.3 km3 (~2 share points) | partly resolved (REM-8) |
