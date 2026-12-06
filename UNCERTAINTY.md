@@ -18,3 +18,8 @@
 | U-15 | Domain A includes Zarafshan, Kashkadarya, Sar-e-Pul/Shirin Tagab and 78,248 km2 in Kazakhstan | domain definition open |
 | U-16 | LSIB vs GAUL: China -843 km2 / Tajikistan +633 km2 (Pamir) at Kerki | volume effect not computed |
 | U-17 | Glacier mass loss not separated; ERA5-Land high-mountain biases not quantified | open |
+| U-18 | Observed flows used for validation are not naturalised (Kerki after ~1960, lower Kunduz, Surkhandarya, Vakhsh below Nurek) | partly addressed by using upstream gauges; T25 |
+| U-19 | Gauge records end 1978 (Afghanistan) / mostly 1992 (Panj, Vakhsh main stem): no overlap with 2016-2025 | open; needs GRDC/CAREWIB/hydromet data |
+| U-20 | TerraClimate underestimates Pamir/Vakhsh runoff (ratio 0.33-0.78) and overestimates Hindu Kush (Kunduz 2.5-3.7x); ERA5-Land 0.85-1.26 in mountains but +54 % at lower Kunduz | quantified (screening) |
+| U-21 | Monthly timing: model peaks ~1 month early; monthly NSE < 0 at most gauges | open; T26 |
+| U-22 | Afghan area in HydroBASINS Kerki catchment (~121,000 km2 excl. Balkh/Khulm) vs ~90,700 km2 actively drained (unverified figure) | open; T27 |

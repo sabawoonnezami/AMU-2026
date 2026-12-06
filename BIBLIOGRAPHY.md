@@ -1,6 +1,6 @@
 # BIBLIOGRAPHY (only sources actually opened this session are marked "read")
 ## Datasets
-* Marti B. et al. (2023) CA-discharge data set, scripts and raw data. Zenodo records 8147591 (doi:10.5281/zenodo.8147591) and 7743778. CC-BY-4.0. Metadata read via API; data paper doi:10.1038/s41597-023-02474-8 is cited by the record (isDescribedBy) - **paper itself not read yet**.
+* Marti B. et al. (2023) CA-discharge data set, scripts and raw data. Zenodo records 8147591 (doi:10.5281/zenodo.8147591) and 7743778. CC-BY-4.0. Metadata read via API; data paper doi:10.1038/s41597-023-02474-8 is cited by the record (isDescribedBy) - paper read 2026-12-06 (https://www.nature.com/articles/s41597-023-02474-8).
 * Munoz Sabater J. (2019) ERA5-Land monthly averaged data from 1981 to present, C3S CDS, doi:10.24381/cds.68d2bb30 (via EE catalog page, read).
 * Abatzoglou J.T. et al. (2018) TerraClimate, Scientific Data 5:170191, doi:10.1038/sdata.2017.191 (via EE catalog page, read).
 * Lehner B., Verdin K., Jarvis A. (2008) New global hydrography derived from spaceborne elevation data. Eos 89(10):93-94; Lehner B., Grill G. (2013) Hydrological Processes 27(15):2171-2186 (HydroSHEDS/HydroBASINS, via EE catalog page, read).
@@ -45,3 +45,15 @@ Earth Engine access/noncommercial/tiers pages; Claude Code docs (setup, headless
 * Barandun M. et al. (2024) Climate change scenarios for glaciers and meltwater contribution on water availability in Central Asia (GEF-UNDP-UNESCO Cryosphere project) - SECONDARY, via the policy brief https://backend.cryosphereca.org/storage/database-files/1777545811_PB-2_EN_Glaciers.pdf (brief read; underlying report not obtained)
 * Yang G. et al. (2024) J. Hydrol. Reg. Stud., doi:10.1016/j.ejrh.2023.101615 and Hou M., Cuo L., Xu H. (2025) J. Hydrol. Reg. Stud., doi:10.1016/j.ejrh.2025.102606 - SECONDARY (abstract-level summaries via web search; publisher fetch returned 403/empty)
 * Munoz-Sabater J. et al. (2021) ERA5-Land, Earth Syst. Sci. Data 13:4349: https://essd.copernicus.org/articles/13/4349/2021/essd-13-4349-2021.html (glacier treatment sentences read); Abatzoglou J.T. et al. (2018) TerraClimate, Sci. Data: https://www.nature.com/articles/sdata2017191 (glacier caution read)
+
+## Added 2026-12-06 (gates 7-9; accessed 2026-12-06)
+* Olson S.A., Williams-Sether T. (2010) Streamflow characteristics at streamgages in northern Afghanistan and selected locations. USGS Data Series 529, doi:10.3133/ds529 (https://pubs.usgs.gov/publication/ds529; PDF read from the CA-discharge scripts archive). Public domain.
+* UNH Water Systems Analysis Group, NEESPI stream discharge station data, e.g. https://neespi.sr.unh.edu/cgi-bin/station/hydro_station.pl?id=17011 (read; CSVs downloaded). Terms not stated.
+* Bodo B.A. (2000) Monthly Discharges for Rivers and Streams of the former Soviet Union. NCAR, doi:10.5065/1SJK-Y197 (metadata page read: https://data.ucar.edu/en/dataset/monthly-discharges-for-rivers-and-streams-of-the-former-soviet-union; data not downloaded, login). CC-BY-4.0.
+* GRDC Data Portal and guide https://grdc.bafg.de/data/data_portal/ , https://grdc.bafg.de/data/data_portal_guide/ ; policy guidelines https://grdc.bafg.de/downloads/policy_guidelines.pdf ; data policy https://grdc.bafg.de/about/data_policy/ (search excerpts + portal text).
+* FAO (2012) AQUASTAT Transboundary River Basin Overview - Aral Sea. https://openknowledge.fao.org/server/api/core/bitstreams/8531eff7-f8d7-46ce-a644-168ea15ab5a5/content (PDF read).
+* Ahmad M., Wasiq M. (2004) Water Resource Development in Northern Afghanistan and Its Implications for Amu Darya Basin. World Bank Working Paper 36. https://documents1.worldbank.org/curated/en/434761468767735080/pdf/297030PAPER0Water0resource0Amu0Darya.pdf (PDF read).
+* CAWater-info, Water resources of Afghanistan, https://www.cawater-info.net/afghanistan/water_e.htm (read).
+* SIC ICWC (2016) PEER Amu Darya research report 2.1, https://cawater-info.net/projects/peer-amudarya/pdf/report_2-1_en.pdf ; BWO Amudarya description http://www.cawater-info.net/library/eng/bvo_amudarya.pdf ; CAREWIB https://www.cawater-info.net/carewib/index_e.htm (search-result excerpts only, PDFs not opened).
+* UNECE/FAO (2010) Impact of Irrigation in Northern Afghanistan on Water Use in the Amu Darya Basin, https://unece.org/fileadmin/DAM/SPECA/documents/ecf/2010/FAO_report_e.pdf (search excerpt only; fetch returned HTML; unverified).
+* Gupta H.V. et al. (2009) Decomposition of the mean squared error and NSE performance criteria. J. Hydrology 377:80-91 (KGE definition; cited from knowledge, not opened this run).

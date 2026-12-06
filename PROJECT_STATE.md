@@ -1,5 +1,5 @@
 # PROJECT_STATE - AMU-2026
-Last updated: 2026-12-06 22:33 (Europe/London). Rule: no gate is marked complete without evidence.
+Last updated: 2026-12-06 ~23:05 (Europe/London).
 
 ## Gates
 | # | Gate | Status | Evidence / next step |
@@ -11,8 +11,8 @@ Last updated: 2026-12-06 22:33 (Europe/London). Rule: no gate is marked complete
 | 5 | Original satellite raster processing completed | **IN PROGRESS (SCREENING)** | ERA5-Land 1991-01..2026-10 and TerraClimate 1991-01..2024-12 reduced on native grids per country/month; 70 checkpoints; zero negative values; volume closure <=0.12%. Other products (CHIRPS, IMERG, GLDAS, glaciers) not started |
 | 6 | Preliminary national contribution estimates independently calculated | **PRELIMINARY (SCREENING, uncalibrated)** | `data/processed/national_runoff_{monthly,annual,summary}_screening.csv`, `reports/screening_summary_gate4-6.md`. Products disagree strongly on the split; no calibration, validation or independent replication yet |
 | 7 | Glacier-aware hydrological models | Not started | - |
-| 8 | Hydrological calibration | Not started | - |
-| 9 | Independent out-of-sample validation | Not started | Kerki series not in CA-discharge (B-005) |
+| 8 | Hydrological calibration | **GROUNDWORK (SCREENING)** - no calibration yet; bias ratios computed as a basis | `data/processed/validation/station_validation_metrics_screening.csv`: ERA5-Land ~0.85-1.26 vs gauges in Tajik/Kyrgyz mountains, TerraClimate 0.33-0.78; Kunduz TC 2.5-3.7x. `reports/validation_screening.md` |
+| 9 | Independent out-of-sample validation | **GROUNDWORK (SCREENING)** - 63 gauges compared (pre-1992 mostly); Kerki 1936-1985 monthly obtained from UNH/NEESPI (not naturalised). No out-of-sample design, no post-2000 main-stem data | `logs/gate7-9_run_log.md`; GRDC request drafted `config/grdc_request_draft.md` (not sent) |
 | 10 | Statistical uncertainty quantified | Not started | register started in `UNCERTAINTY.md` |
 | 11 | All countries independently investigated and compared | Not started | - |
 | 12 | Historical, legal, political, economic research | Not started | - |
@@ -29,4 +29,4 @@ Last updated: 2026-12-06 22:33 (Europe/London). Rule: no gate is marked complete
 * EE script review: top defects are the Karakul endorheic link in the NEXT_DOWN traversal (+4,460 km2), TerraClimate coverage ending 2024-12 versus endYear 2025 (expected crash, untested), calendar-year aggregation, duplicate country features, no closure checks. The 0.001 factor for TerraClimate `ro` is correct per the catalog (mm, no scale).
 
 ## Next actions
-See `TASKS.md`. Highest value next: agree the Kerki gauge position; obtain gauge discharge for validation; boundary sensitivity on volumes; decide on terminal-river treatment; choose the Claude Code route for an independent replication.
+See `TASKS.md`. Highest value next: owner decides on the GRDC portal request and CAREWIB registration (post-1985 Kerki/Termez/Kelif); naturalised Kerki series (ICWC) for 1991+; boundary sensitivity on volumes; decide on terminal-river treatment; choose the Claude Code route for an independent replication.

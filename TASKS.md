@@ -19,6 +19,13 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [x] T15 Aggregation: completeness flags, negatives audit, water years, area/volume closure (src/aggregate_screening.py)
 - [ ] T19 Volume sensitivity to GAUL vs LSIB; terminal-river exclusion variants
 - [ ] T20 Add CHIRPS/IMERG/GLDAS and glacier mass-balance terms; cite ERA5-Land high-mountain bias literature
-- [ ] T16 Resolve Panj/Kokcha/Kunduz attribution discrepancy (brief section 9) using CA-discharge Afghan series
+- [x] T16 Kokcha/Kunduz vs brief figures checked against USGS-era gauges (reports/validation_screening.md section 5)
 - [!] T17 Pick and fund a Claude Code route (config/platform_access.md section 1d); user approval needed
 - [ ] T18 Independent red-team assignment once an audit engine is available
+- [x] T21 Station inventory + HydroBASINS-12 delineation of 65 gauges; ERA5-Land/TerraClimate vs observed (ratios, NSE, KGE)
+- [x] T22 Balkh/Khulm 'blind river' literature check + Afghanistan Kerki sensitivity
+- [!] T23 GRDC portal request (owner identity + terms acceptance needed; draft in config/grdc_request_draft.md)
+- [!] T24 CAREWIB (cawater-info.net/data_ca) registration for Kerki/Termez/Kelif 1980-2000+ (new account -> owner)
+- [ ] T25 Naturalised Kerki flow (Kerki + Karakum/Karshi intakes + Nurek regulation) from ICWC/SIC sources for a like-for-like check
+- [ ] T26 Routing/lag or glacier-aware model before using monthly timing (gate 7)
+- [ ] T27 Quantify the non-draining Afghan area (e.g. Dasht-i-Shortepa) inside the HydroBASINS Kerki catchment
