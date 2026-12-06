@@ -29,3 +29,4 @@
 | U-26 | FLDAS (0.17-0.39) and GLDAS-2.2 CLSM-DA (0.05-0.09) far below observed; CHIRPS-ET 0.05-0.19 in Vakhsh; only ERA5-Land, GLDAS-2.0, TerraClimate anchor the corrected range | quantified (REM-8) |
 | U-27 | MOD16A2GF masks ~41 % of the Tajik and ~21 % of the Afghan Kerki area (barren/snow/ice); P-ET treated as upper bound there | quantified (REM-8) |
 | U-22 update | HydroBASINS NP x AFG (50,349) + Kunduz (37,759) = 88,108 km2 is within 3 % of the (still unverified, Cloudflare-blocked) 90,693 km2; residual 32,915 km2 generates ~2.0-3.3 km3 (~2 share points) | partly resolved (REM-8) |
+| U-28 | Our Afghan share in an approximate Karim et al. (2024) Panj-Amu domain is 52-58 % (gauge-corrected) vs their calibrated 37.5 %; Afghan part 4-6 km3 higher; domain match unverified | open (REM-8); match their sub-catchments |

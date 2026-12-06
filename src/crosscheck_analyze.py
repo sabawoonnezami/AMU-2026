@@ -244,3 +244,19 @@ rng['era5l_B'] = [R[(R.dataset == 'ERA5-Land') & (R.variant == 'B') & (R.step ==
 rng.insert(0, 'label', LABEL)
 rng.to_csv(f'{X}/afghan_share_ranges_screening.csv', index=False, float_format='%.2f')
 print(rng.round(2).to_string())
+
+# ---------------------------------------------------------------- 8. our share in a Karim et al. (2024)-like Panj-Amu domain
+# Approximation of their domain: Panj above Nizhniy Pyandzh (both banks) + Kunduz + Afghan rest; Vakhsh, Kafirnigan, Surkhandarya excluded.
+kd = []
+for ds in ['ERA5-Land', 'GLDAS-2.0', 'TerraClimate']:
+    t = derived(RUNOFF[ds]).loc[P[0]:P[1]].mean()
+    afg = t['AFG_Panj_NP'] + t['AFG_Kunduz'] + t['AFG_rest']; tot = t[f'S_{NP}'] + t['AFG_Kunduz'] + t['AFG_rest']
+    kd.append(dict(dataset=ds, version='raw', afg_km3=afg, total_km3=tot, afg_share_pct=100 * afg / tot))
+    for v in ['A', 'B']:
+        c = R[(R.dataset == ds) & (R.variant == v) & R.step.str.startswith('S1')].components.iloc[0]
+        d = {k.strip().rsplit(' ', 1)[0]: float(k.strip().rsplit(' ', 1)[1]) for k in c.split(';')}
+        afg = d['Kokcha'] + d['Kunduz'] + d['Panj non-Kokcha'] + d['AFG rest']; tot = afg + d['TJK-NP']
+        kd.append(dict(dataset=ds, version='gauge-corrected ' + v, afg_km3=afg, total_km3=tot, afg_share_pct=100 * afg / tot))
+KD = pd.DataFrame(kd); KD.insert(0, 'label', LABEL + '; domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020')
+KD.to_csv(f'{X}/panj_amu_domain_share_screening.csv', index=False, float_format='%.3f')
+print(KD.round(2).to_string())

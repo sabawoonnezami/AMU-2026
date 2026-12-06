@@ -1,0 +1,89 @@
+                    mean_km3         ... share_of_TOT_exclBK_pct           
+component         AFG_exclBK NONAFG  ...                  NONAFG TOT_exclBK
+dataset                              ...                                   
+CHIRPS-MOD16           22.09  17.72  ...                   44.51      100.0
+CHIRPS-PML22           19.39  13.11  ...                   40.33      100.0
+ERA5-Land              25.51  52.87  ...                   67.45      100.0
+FLDAS                  10.85   9.50  ...                   46.69      100.0
+GLDAS-2.0              21.11  29.95  ...                   58.66      100.0
+GLDAS-2.1              17.45  25.99  ...                   59.83      100.0
+GLDAS-2.2 CLSM-DA       2.12   3.06  ...                   59.05      100.0
+TerraClimate           28.71  28.30  ...                   49.64      100.0
+
+[8 rows x 6 columns]
+                      label       dataset                                                                   scenario  model_to_obs_ratio  correction_factor  kunduz_model_1991_2020_km3  kunduz_corrected_km3
+0  SCREENING (uncalibrated)     ERA5-Land  K1 headwater-gauge bias (median of Dash-i-Safed, Pul-i-Konda Sang, Doshi)               1.035              0.966                       4.918                 4.753
+1  SCREENING (uncalibrated)     ERA5-Land                       K2 upper-basin bias (Gerdab + Pul-i-Chugha combined)               1.267              0.789                       4.918                 3.881
+2  SCREENING (uncalibrated)     ERA5-Land                       K3 flow at mouth (Kulukh Tepa; includes consumption)               1.538              0.650                       4.918                 3.198
+3  SCREENING (uncalibrated)  TerraClimate  K1 headwater-gauge bias (median of Dash-i-Safed, Pul-i-Konda Sang, Doshi)               2.720              0.368                      12.377                 4.549
+4  SCREENING (uncalibrated)  TerraClimate                       K2 upper-basin bias (Gerdab + Pul-i-Chugha combined)               2.993              0.334                      12.377                 4.136
+5  SCREENING (uncalibrated)  TerraClimate                       K3 flow at mouth (Kulukh Tepa; includes consumption)               3.689              0.271                      12.377                 3.355
+6  SCREENING (uncalibrated)     GLDAS-2.0  K1 headwater-gauge bias (median of Dash-i-Safed, Pul-i-Konda Sang, Doshi)               1.668              0.599                       6.154                 3.689
+7  SCREENING (uncalibrated)     GLDAS-2.0                       K2 upper-basin bias (Gerdab + Pul-i-Chugha combined)               1.437              0.696                       6.154                 4.282
+8  SCREENING (uncalibrated)     GLDAS-2.0                       K3 flow at mouth (Kulukh Tepa; includes consumption)               1.816              0.551                       6.154                 3.388
+                            proxy             years  AFG_share_of_NP_nonKokcha  AFG_share_of_NP  E2_AFG_nonKokcha_obs_apportioned_km3
+0                runoff ERA5-Land  1991-2020 (n=30)                      0.380            0.478                                10.197
+1             runoff TerraClimate  1991-2020 (n=30)                      0.309            0.510                                 8.300
+2                    runoff FLDAS  1991-2020 (n=30)                      0.444            0.610                                11.915
+3                runoff GLDAS-2.0  1991-2014 (n=24)                      0.295            0.434                                 7.910
+4                runoff GLDAS-2.1  2001-2020 (n=20)                      0.338            0.460                                 9.081
+5        runoff GLDAS-2.2 CLSM-DA  2004-2020 (n=17)                      0.301            0.457                                 8.070
+6             runoff CHIRPS-MOD16  2001-2020 (n=20)                      0.363            0.496                                 9.733
+7             runoff CHIRPS-PML22  2001-2020 (n=20)                      0.514            0.654                                13.791
+8                   precip CHIRPS  1991-2020 (n=30)                      0.383            0.533                                10.280
+9                precip ERA5-Land  1991-2020 (n=30)                      0.359            0.475                                 9.640
+10             snowmelt ERA5-Land  1991-2020 (n=30)                      0.364            0.476                                 9.765
+11  snow-cover area MOD10A1 (km2)  2002-2020 (n=19)                      0.343            0.440                                 9.196
+         dataset variant                                                                                   step  afg_km3  total_km3  afg_share_pct  change_pp
+0      ERA5-Land       A                                         S0 raw model generation (Balkh/Khulm excluded)    25.51      78.38          32.55        NaN
+1      ERA5-Land       A                                            S1 gauge-based bias correction (generation)    22.31      68.98          32.34      -0.21
+2      ERA5-Land       A                                          S2 actively drained area only (drop AFG_rest)    20.31      66.99          30.32      -2.01
+3      ERA5-Land       A                              S3 Kunduz as observed flow at mouth (consumption removed)    18.76      65.43          28.67      -1.66
+4      ERA5-Land       A  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     8.90      65.43          13.61     -15.06
+5      ERA5-Land       A                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       1.30
+6      ERA5-Land       B                                         S0 raw model generation (Balkh/Khulm excluded)    25.51      78.38          32.55        NaN
+7      ERA5-Land       B                                            S1 gauge-based bias correction (generation)    21.92      69.38          31.59      -0.96
+8      ERA5-Land       B                                          S2 actively drained area only (drop AFG_rest)    19.92      67.38          29.57      -2.02
+9      ERA5-Land       B                              S3 Kunduz as observed flow at mouth (consumption removed)    19.24      66.70          28.85      -0.72
+10     ERA5-Land       B  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     8.90      66.70          13.35     -15.50
+11     ERA5-Land       B                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       1.56
+12     GLDAS-2.0       A                                         S0 raw model generation (Balkh/Khulm excluded)    21.11      51.05          41.34        NaN
+13     GLDAS-2.0       A                                            S1 gauge-based bias correction (generation)    19.62      73.29          26.77     -14.57
+14     GLDAS-2.0       A                                          S2 actively drained area only (drop AFG_rest)    17.29      70.96          24.37      -2.41
+15     GLDAS-2.0       A                              S3 Kunduz as observed flow at mouth (consumption removed)    16.99      70.66          24.04      -0.32
+16     GLDAS-2.0       A  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     9.39      70.66          13.30     -10.75
+17     GLDAS-2.0       A                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       1.62
+18     GLDAS-2.0       B                                         S0 raw model generation (Balkh/Khulm excluded)    21.11      51.05          41.34        NaN
+19     GLDAS-2.0       B                                            S1 gauge-based bias correction (generation)    20.05      73.33          27.34     -14.00
+20     GLDAS-2.0       B                                          S2 actively drained area only (drop AFG_rest)    17.72      71.00          24.96      -2.39
+21     GLDAS-2.0       B                              S3 Kunduz as observed flow at mouth (consumption removed)    16.83      70.11          24.00      -0.96
+22     GLDAS-2.0       B  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     9.39      70.11          13.40     -10.60
+23     GLDAS-2.0       B                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       1.51
+24  TerraClimate       A                                         S0 raw model generation (Balkh/Khulm excluded)    28.71      57.01          50.36        NaN
+25  TerraClimate       A                                            S1 gauge-based bias correction (generation)    20.92      73.54          28.45     -21.91
+26  TerraClimate       A                                          S2 actively drained area only (drop AFG_rest)    17.60      70.22          25.07      -3.38
+27  TerraClimate       A                              S3 Kunduz as observed flow at mouth (consumption removed)    16.41      69.03          23.77      -1.30
+28  TerraClimate       A  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     9.26      69.03          13.41     -10.37
+29  TerraClimate       A                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       1.50
+30  TerraClimate       B                                         S0 raw model generation (Balkh/Khulm excluded)    28.71      57.01          50.36        NaN
+31  TerraClimate       B                                            S1 gauge-based bias correction (generation)    22.24      78.73          28.25     -22.11
+32  TerraClimate       B                                          S2 actively drained area only (drop AFG_rest)    18.92      75.41          25.09      -3.15
+33  TerraClimate       B                              S3 Kunduz as observed flow at mouth (consumption removed)    18.14      74.63          24.31      -0.78
+34  TerraClimate       B  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan     9.26      74.63          12.40     -11.91
+35  TerraClimate       B                                                    S5 residual vs published 11.7/78.46    11.70      78.46          14.91       2.51
+                      label                                                                                   step  min_pct  max_pct  era5l_A  min_afg_km3  max_afg_km3  era5l_B
+0  SCREENING (uncalibrated)                                         S0 raw model generation (Balkh/Khulm excluded)    32.55    50.36    32.55        21.11        28.71    32.55
+1  SCREENING (uncalibrated)                                            S1 gauge-based bias correction (generation)    26.77    32.34    32.34        19.62        22.31    31.59
+2  SCREENING (uncalibrated)                                          S2 actively drained area only (drop AFG_rest)    24.37    30.32    30.32        17.29        20.31    29.57
+3  SCREENING (uncalibrated)                              S3 Kunduz as observed flow at mouth (consumption removed)    23.77    28.85    28.67        16.41        19.24    28.85
+4  SCREENING (uncalibrated)  S4 HYPOTHESIS: Afghan Panj bank (non-Kokcha) credited to the Panj, not to Afghanistan    12.40    13.61    13.61         8.90         9.39    13.35
+                                                                                                                       label       dataset            version  afg_km3  total_km3  afg_share_pct
+0  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     ERA5-Land                raw    25.51      45.82          55.68
+1  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     ERA5-Land  gauge-corrected A    22.30      38.37          58.12
+2  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     ERA5-Land  gauge-corrected B    21.92      38.78          56.52
+3  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     GLDAS-2.0                raw    21.11      37.56          56.19
+4  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     GLDAS-2.0  gauge-corrected A    19.62      37.78          51.93
+5  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020     GLDAS-2.0  gauge-corrected B    20.05      37.82          53.01
+6  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020  TerraClimate                raw    28.71      41.21          69.68
+7  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020  TerraClimate  gauge-corrected A    20.92      36.89          56.71
+8  SCREENING (uncalibrated); domain approximates Karim et al. 2024 Panj-Amu (NP catchment + Kunduz + Afghan rest), 1991-2020  TerraClimate  gauge-corrected B    22.24      42.08          52.85

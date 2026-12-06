@@ -15,6 +15,7 @@ ee.data.setDeadline(300000). Analysis with /usr/bin/python3 (.venv), pandas 3.0.
 | 23:18 | curl AQUASTAT 2012 Aral Sea overview PDF (FAO openknowledge) | 1,509,221 bytes, 24 pages; text lines 239-266 and Table 3 re-read (kept in gitignored data/raw/docs/) |
 | 23:18 | curl UNECE/FAO 2010 PDF | HTTP 403 Cloudflare challenge -> not retried, still unverified |
 | 23:16 | DOI resolution (doi.org, APA style) for 12 dataset/paper DOIs | all resolved (BIBLIOGRAPHY.md REM-8 block) |
+| 00:05 (07 Dec) | `python3 src/crosscheck_analyze.py` again after REM-11 input (logs/crosscheck_analyze_run2.txt) | added a Karim et al. 2024-like Panj-Amu domain share (`panj_amu_domain_share_screening.csv`) and the literature comparison (report section 7b); earlier outputs unchanged |
 
 Reproduce: `cd src && /workspace/gee-venv/bin/python crosscheck_gee.py areas && /workspace/gee-venv/bin/python crosscheck_gee.py run --workers 8`
 (skips existing checkpoints), then from the repo root `python3 src/crosscheck_analyze.py`.

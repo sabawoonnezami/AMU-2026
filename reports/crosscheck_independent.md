@@ -189,6 +189,36 @@ These are not statistical confidence intervals. They are the spread across three
 variants. The 1960s-1980s gauge era, the non-naturalised gauges and the absence of glacier storage are not included in the
 spread (section 8).
 
+### 7b. Comparison with the full published range (added after REM-11, `reports/quality_benchmark_novelty.md`)
+The source figures and definitions below are as summarised in the REM-11 report, with its evidence tags. REM-8 re-read only
+AQUASTAT 2012. "Closest REM-8 step" means the step of section 7 whose definition matches the source's definition.
+
+| Source (REM-11 tag) | Published Afghan share | Their definition / domain | Closest REM-8 step | REM-8 value | Agreement |
+|---|---|---|---|---|---|
+| SIC-ICWC via Faizee et al. 2026 [F, quoted] | 13-15 % | regional "flow formation" split | S4 hypothesis (Afghan Panj bank under the Panj) | 12.4-13.6 % (8.9-9.4 km3) | consistent, only if the bank-attribution hypothesis holds |
+| FAO AQUASTAT 2012 [read this run] | 14.9 % (11.7/78.46; +1.9 northern blind rivers excluded) | internal renewable flow per country, whole Amu basin | S4 hypothesis | 12.4-13.6 % (15.5 % if AQUASTAT uses a Kerki-only denominator) | as above |
+| Ahmad & Wasiq 2004 [F] | ~16-23 % (12 bcm reaching the Amu to 17 bcm all northern rivers, of ~75) | compiled ICWC/other flow tables; which rivers count varies | S3 (flow at gauges) to S1 + Balkh/Khulm | 23.8-28.9 % (S3) | our flow-based value is at or above their upper end; their 12 bcm low case is close to S4 + small rivers |
+| Nathan Associates / Louis Berger 1992 [X] | 25-30 % of total runoff | runoff generation (donor report) | S1 (generation, whole HydroBASINS Afghan area) | 26.8-32.3 % | consistent |
+| Klemm & Shobair 2010, FAO/UNECE-SPECA [X] | 27.5 % (22 of 80 bcm) | generated in Afghanistan; author's estimates incl. MEW Afghanistan | S1 | 26.8-32.3 % (19.6-22.3 km3; totals 69-79) | consistent in share and volume |
+| Afghan government via Vinokurov et al. 2023 / Faizee 2026 [S, not opened] | ~30 % (~24 bcm) | government estimate, definition not stated | S1 | 26.8-32.3 % | consistent in share; our volume is 2-4 km3 lower |
+| Karim et al. 2024, PLOS Water [F] | 37.5 % (16.0 of 42.7 bcm) | calibrated GR4J/GR4JSG water yield, Panj-Amu basin (Afghan side + Tajik Panj headwaters; Vakhsh etc. excluded), 2008-2020 | Same-domain approximation: Panj above Nizhniy Pyandzh (both banks) + Kunduz + Afghan rest, 1991-2020 (`panj_amu_domain_share_screening.csv`) | 52-58 % gauge-corrected (Afghan 19.6-22.3 of 36.9-42.1 km3); raw 56-70 % | **disagree**: similar total, but our Afghan part is 4-6 km3 higher |
+
+How to read this:
+* Our gauge-corrected **generation** share (27-32 %) sits inside the published generation-based cluster: 25-30 % (1992),
+  27.5 % (2010) and ~30 % (government). It is not an outlier and not a new "discovery".
+* The low cluster (13-16 %) matches our numbers only under a flow-based definition that also leaves the Afghan Panj bank out of
+  Afghanistan's total. That is the S4 hypothesis, which is untested against the primary ICWC tables.
+* The one clear disagreement is with Karim et al. (2024), the only other calibrated model. In a domain we can only approximate,
+  their Afghan share is about 15-20 points lower than ours. Possible reasons:
+  * the domains differ (we could not check theirs);
+  * they use 2008-2020 and we use 1991-2020;
+  * their Tajik headwaters may extend beyond our Nizhniy Pyandzh catchment;
+  * our proxy-based Afghan-bank estimate (8-14 km3) may be too high.
+* This is a real challenge to our Afghan-bank estimate. It should be resolved by matching their sub-catchments before either
+  paper relies on the Panj-bank number.
+* The TerraClimate raw 50 % and the P-ET raw 55-60 % are above every published figure. The gauges show why: those products miss
+  the Tajik mountains. They should not be quoted as estimates.
+
 ## 8. Limitations
 1. Gauge ratios come from 1950s-1992 data; 1991-2020 is assumed to share them. There is no post-1992 Panj or Afghan record
    (GRDC/CAREWIB not yet requested; see BLOCKERS).
@@ -212,3 +242,4 @@ spread (section 8).
 * Post-1992 Panj (Khirmandzho, Nizhniy Pyandzh) and Kokcha/Kunduz series (GRDC request, CAREWIB registration).
 * Any gauge on an Afghan Panj tributary outside the Kokcha (e.g. the Wakhan/Pamir River, or the Shiva or Ragh rivers).
 * A glacier-aware model run.
+* Karim et al. (2024) sub-catchment boundaries or outputs, to recompute our share in exactly their domain.
