@@ -25,3 +25,9 @@ Earth Engine access/noncommercial/tiers pages; Claude Code docs (setup, headless
 * Times of Central Asia (2025-10-02) and Caspian Policy Center (2026-08-14) on Qosh Tepa (read); Asia-Plus 2026-08-10 and Adroit Associates 2025 case study (search excerpt / partial only)
 * World Bank WDI API ER.H2O.FWTL.K3 (FAO AQUASTAT) for UZB, TKM, TJK, AFG (queried 2026-12-06)
 * Ovezberdyyeva (MSc thesis, Greifswald) https://cawater-info.net/bk/iwrm/pdf/ovezberdyyeva_e.pdf (read; low reliability)
+## Precedents, law and Afghan institutional participation (2026-12-06; full list with read/search-excerpt tags in reports/precedents_transboundary_review.md and reports/precedents_afghanistan_institutional_participation.md)
+* UN Watercourses Convention 1997 text (read): https://legal.un.org/ilc/texts/instruments/english/conventions/8_3_1997.pdf ; UNTC status pages XXVII-12 and XXVII-5 (read, status as at 2026-12-06).
+* Gabcikovo-Nagymaros ICJ judgment 1997 (read, via mirror https://www.gabcikovo.gov.sk/old.gabcikovo.gov.sk/doc/msden/judgment.html); Pulp Mills ICJ case page (read); Kishenganga Final Award UN RIAA XXXI (read for 9-cumec provision).
+* 1959 Egypt-Sudan Nile Agreement UNTS 453-6519 (read); 1929 Exchange of Notes (read); Nile CFA documents (search excerpts); 2015 GERD Declaration of Principles (search excerpt).
+* Horsman S. (2008) Afghanistan and transboundary water management on the Amu Darya (read): https://www.cawater-info.net/afghanistan/pdf/horsman.pdf ; Ilkhamov A. (2023) Qosh Tepa and Uzbekistan's water supply (read); Kamil I. (2023) Opinio Juris (read); Ziganshina D. (2025) ESCAP study on a UN Special Programme for the Aral Sea Basin (read in part); Faizee et al. (2026) SIWI dialogue paper (read in part).
+* EU Team Europe Initiative on Water, Energy and Climate Change, Annex II to C(2023)6126 (read in part); World Bank CAWEP brochure (read in part); GEF project 10714 page (read).
