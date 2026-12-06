@@ -1,0 +1,117 @@
+{
+ "run_utc": "2026-12-06T22:02:08+00:00",
+ "hybas_asset": "WWF/HydroSHEDS/v1/Basins/hybas_8",
+ "outlet_point": [
+  65.22,
+  37.84
+ ],
+ "outlet_polygon": {
+  "ENDO": 1,
+  "HYBAS_ID": 4080517910,
+  "MAIN_BAS": 4080050220,
+  "NEXT_DOWN": 4080513510,
+  "NEXT_SINK": 4080050220,
+  "ORDER": 1,
+  "SUB_AREA": 1159.5,
+  "UP_AREA": 285860.8
+ },
+ "kerki": {
+  "n_polygons": 459,
+  "subarea_sum_km2": 285858.6,
+  "outlet_UP_AREA_km2": 285860.8,
+  "closure_ratio_subarea_vs_UP_AREA": 0.999992,
+  "naive_next_down_traversal_n": 467,
+  "naive_subarea_km2": 290318.7,
+  "excluded_endorheic_polygons": [
+   4080051940,
+   4080486730,
+   4080486870,
+   4080487050,
+   4080491890,
+   4080492320,
+   4080495820,
+   4080496000
+  ],
+  "excluded_area_km2": 4460.1,
+  "geodesic_area_km2": 285859.7034558455
+ },
+ "domain_A": {
+  "outlet_polygon": {
+   "ENDO": 2,
+   "HYBAS_ID": 4080050220,
+   "NEXT_DOWN": 0,
+   "NEXT_SINK": 4080050220,
+   "ORDER": 1,
+   "SUB_AREA": 0.9,
+   "UP_AREA": 622506.9
+  },
+  "n_polygons": 965,
+  "subarea_sum_km2": 622520.7,
+  "outlet_UP_AREA_km2": 622506.9,
+  "closure_ratio_subarea_vs_UP_AREA": 1.000022,
+  "downstream_path_len": 28,
+  "path_position_of_outlet": 27,
+  "next_down_of_outlet": 0,
+  "reference_points_inside": {
+   "Naryn (Syr Darya headwater)": false,
+   "Syr Darya near Kyzylorda": false,
+   "Zarafshan near Samarkand": true,
+   "Kashkadarya near Karshi": true,
+   "Murghab near Mary": false,
+   "Hari Rud/Tejen near Tejen": false,
+   "Balkhab near Mazar-i-Sharif": true,
+   "Amu Darya near Nukus": true
+  },
+  "geodesic_area_km2": 622522.8914713875
+ },
+ "main_bas_sinks_km2": {
+  "4080050220": 622520.7,
+  "4080051920": 4562.6,
+  "4080051940": 4460.1,
+  "4080057270": 2525.5,
+  "4080055680": 1674.2,
+  "4080062250": 958.5,
+  "4080063840": 849.1,
+  "4080063130": 592.7,
+  "4080064470": 555.7,
+  "4080062360": 482.8,
+  "4080061910": 370.2,
+  "4080065070": 224.7,
+  "4080072950": 75.7
+ },
+ "main_bas_total_km2": 639852.5,
+ "tributary_subtrees": {
+  "balkh_khulm": {
+   "root": 4080538240,
+   "n_polygons": 17,
+   "subarea_sum_km2": 14547.1,
+   "inside_kerki": true,
+   "inside_domain_A": true,
+   "geodesic_area_km2": 14547.166668300966
+  },
+  "sarepul_shirintagab": {
+   "root": 4080496820,
+   "n_polygons": 59,
+   "subarea_sum_km2": 38327.2,
+   "inside_kerki": false,
+   "inside_domain_A": true,
+   "geodesic_area_km2": 38327.11074925028
+  },
+  "kashkadarya": {
+   "root": 4080512220,
+   "n_polygons": 9,
+   "subarea_sum_km2": 6014.9,
+   "inside_kerki": false,
+   "inside_domain_A": true,
+   "geodesic_area_km2": 6014.753881328068
+  },
+  "zarafshan": {
+   "root": 4080484700,
+   "n_polygons": 105,
+   "subarea_sum_km2": 68070.4,
+   "inside_kerki": false,
+   "inside_domain_A": true,
+   "geodesic_area_km2": 68070.87525503409
+  }
+ }
+}
