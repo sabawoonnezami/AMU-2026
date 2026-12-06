@@ -24,7 +24,7 @@ per-request deadline and the Projection fix). Git history holds each revision.
 | 22:06 | `runoff` attempt 0 | **failed**: TerraClimate projection has WKT, no 'crs' key (KeyError); fixed by passing the ee.Projection object | logs/gee_runoff_run1.txt (overwritten by next run) |
 | 22:06-22:23 | `runoff` run 1, 4 workers | 67 of 70 year-jobs done; 3 TerraClimate jobs (2022-2024) hung with no error for >7 min; process killed | logs/gee_runoff_run1.txt |
 | 22:30-22:31 | `runoff` run 2 (resume from checkpoints; 5-min request deadline added) | remaining 3 jobs done | logs/gee_runoff_run2_resume.txt |
-| ~22:33 | `aggregate_screening.py` | CSVs + summary | logs/aggregate_run1.txt |
+| ~22:32 | `aggregate_screening.py` | CSVs + summary | logs/aggregate_run1.txt |
 
 Data coverage seen by the run: ERA5-Land last image 2026-10-01; TerraClimate last image 2024-12-01 (matches the owner's check).
 Native grids used (Projection objects from the first image): ERA5-Land EPSG:4326 0.1 deg [0.1,0,-180.05,0,-0.1,90.05];

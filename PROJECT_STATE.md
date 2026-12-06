@@ -1,5 +1,5 @@
 # PROJECT_STATE - AMU-2026
-Last updated: 2026-12-06 ~22:40 (Europe/London). Rule: no gate is marked complete without evidence.
+Last updated: 2026-12-06 22:33 (Europe/London). Rule: no gate is marked complete without evidence.
 
 ## Gates
 | # | Gate | Status | Evidence / next step |
