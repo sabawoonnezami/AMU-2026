@@ -1,0 +1,34 @@
+# --- large / raw data (record in DATA_MANIFEST.csv instead) ---
+data/raw/
+*.zip
+*.tif
+*.tiff
+*.nc
+*.grib
+*.grib2
+*.hdf
+*.h5
+*.parquet
+# --- python / tooling ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# --- secrets and credentials: NEVER commit ---
+.env
+.env.*
+*.key
+*.pem
+*.token
+*.p12
+secrets/
+.netrc
+_netrc
+.cdsapirc
+.claude/
+.claude.json
+credentials.json
+service-account*.json
+earthengine/
+.config/earthengine/
