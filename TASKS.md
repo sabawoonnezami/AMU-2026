@@ -29,3 +29,5 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [ ] T25 Naturalised Kerki flow (Kerki + Karakum/Karshi intakes + Nurek regulation) from ICWC/SIC sources for a like-for-like check
 - [ ] T26 Routing/lag or glacier-aware model before using monthly timing (gate 7)
 - [ ] T27 Quantify the non-draining Afghan area (e.g. Dasht-i-Shortepa) inside the HydroBASINS Kerki catchment
+- [x] T28 Qosh Tepa satellite watch (SCREENING): route trace vs OSM, construction/water timeline 2017-2026, command-area-proxy greening vs 2019-21 baseline, rough implied water use, seepage-relevant evidence (reports/qosh_tepa_satellite_watch.md, logs/qosh_tepa_run_log.md)
+- [ ] T29 Qosh Tepa follow-ups: extend trace the last 10-20 km to Andkhoy; obtain very-high-resolution imagery or design documents to resolve lining; official command-area polygon; annual repeat of src/qosh_tepa_*.py; Sentinel-1 for water under cloud/winter artefacts

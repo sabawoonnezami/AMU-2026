@@ -35,3 +35,10 @@ def thumb(img, region, vis, path, dims=1400):
     url = img.getThumbURL(p)
     urllib.request.urlretrieve(url, path)
     return path
+
+def s2_simple(region, start, end):
+    """Median Sentinel-2 SR composite (reflectance 0-1) using SCL masking only (desert, few clouds)."""
+    def f(im):
+        scl = im.select('SCL'); ok = scl.neq(1).And(scl.neq(3)).And(scl.neq(8)).And(scl.neq(9)).And(scl.neq(10))
+        return im.select(['B2','B3','B4','B8','B11']).divide(10000).updateMask(ok)
+    return ee.ImageCollection(S2).filterBounds(region).filterDate(start, end).map(f).median()
