@@ -13,3 +13,8 @@
 | U-10 | CA-discharge: 297 gauge rows / 295 unique codes; 136 rows flagged has_ts but 134 unique station codes with series (16070 and 17050 appear twice, with d/m suffixed series) vs "135" in record text | recorded as observed |
 | U-11 | LSIB 2017 boundary positions in the Pamir/Wakhan/Chitral area; post-2010 China-Tajikistan alignment not checked | open |
 | U-12 | Claude GBP prices; Gemini free-tier numbers | unverified (config/platform_access.md) |
+| U-13 | ERA5-Land vs TerraClimate national split at Kerki differs by ~16-19 percentage points (Tajikistan/Afghanistan) | open - needs gauges |
+| U-14 | Balkhab+Khulm (14,547 km2, Afghanistan) DEM-routed into the Amu above Kerki; 0.99-1.53 km3/yr screening runoff | sensitivity; connection to verify from literature |
+| U-15 | Domain A includes Zarafshan, Kashkadarya, Sar-e-Pul/Shirin Tagab and 78,248 km2 in Kazakhstan | domain definition open |
+| U-16 | LSIB vs GAUL: China -843 km2 / Tajikistan +633 km2 (Pamir) at Kerki | volume effect not computed |
+| U-17 | Glacier mass loss not separated; ERA5-Land high-mountain biases not quantified | open |

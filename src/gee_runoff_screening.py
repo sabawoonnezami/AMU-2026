@@ -44,6 +44,7 @@ SOURCES = {
 
 def init():
     ee.Initialize(project=PROJECT)
+    ee.data.setDeadline(300000)  # 5-minute per-request deadline so a hung request fails and is retried
 
 def log(*a):
     print(dt.datetime.now().strftime('%Y-%m-%d %H:%M:%S'), *a, flush=True)
@@ -232,10 +233,10 @@ def all_regions():
     return ee.FeatureCollection(feats).flatten()
 
 def native_projection(asset, band):
-    p = ee.Image(ee.ImageCollection(asset).select(band).first()).projection().getInfo()
-    return p['crs'], p['transform']
+    proj = ee.Image(ee.ImageCollection(asset).select(band).first()).projection()
+    return proj, proj.getInfo()  # pass the Projection object itself: it carries the native CRS and transform
 
-def year_rows(name, cfg, year, regions, crs, transform, last_ms):
+def year_rows(name, cfg, year, regions, proj, proj_info, last_ms):
     ic = ee.ImageCollection(cfg['asset']).select(cfg['band'])
     start = max(dt.date(year, 1, 1), dt.date.fromisoformat(cfg['start']))
     ic = ic.filterDate(start.isoformat(), f'{year + 1}-01-01')
@@ -247,7 +248,7 @@ def year_rows(name, cfg, year, regions, crs, transform, last_ms):
                               depth.min(0).multiply(area).divide(1e9).rename('negative_km3'),
                               depth.max(0).multiply(area).divide(1e9).rename('positive_km3'),
                               area.updateMask(depth.mask()).divide(1e6).rename('valid_area_km2')])
-        red = stack.reduceRegions(collection=regions, reducer=ee.Reducer.sum(), crs=crs, crsTransform=transform, tileScale=4)
+        red = stack.reduceRegions(collection=regions, reducer=ee.Reducer.sum(), crs=proj, tileScale=4)
         d = ee.Date(img.get('system:time_start'))
         return red.map(lambda f: ee.Feature(None, {
             'domain': f.get('domain'), 'country': f.get('country'), 'region_area_km2': f.get('area_km2'),
@@ -258,7 +259,7 @@ def year_rows(name, cfg, year, regions, crs, transform, last_ms):
     info = fc.getInfo()
     rows = [f['properties'] for f in info['features']]
     return {'dataset': name, 'year': year, 'n_images': n, 'n_rows': len(rows), 'seconds': round(time.time() - t, 1),
-            'crs': crs, 'crsTransform': transform, 'to_metres': cfg['to_m'], 'band': cfg['band'], 'asset': cfg['asset'],
+            'native_projection': proj_info, 'to_metres': cfg['to_m'], 'band': cfg['band'], 'asset': cfg['asset'],
             'retrieved_utc': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'rows': rows}
 
 def cmd_runoff(args):

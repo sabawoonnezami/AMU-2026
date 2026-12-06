@@ -1,0 +1,3626 @@
+{
+ "dataset": "ERA5-Land",
+ "year": 2009,
+ "n_images": 12,
+ "n_rows": 360,
+ "seconds": 135.0,
+ "native_projection": {
+  "type": "Projection",
+  "crs": "EPSG:4326",
+  "transform": [
+   0.1,
+   0,
+   -180.05,
+   0,
+   -0.1,
+   90.05
+  ]
+ },
+ "to_metres": 1.0,
+ "band": "runoff_sum",
+ "asset": "ECMWF/ERA5_LAND/MONTHLY_AGGR",
+ "retrieved_utc": "2026-12-06T22:12:51+00:00",
+ "rows": [
+  {
+   "country": "Afghanistan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.17975688894816869,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.17975688894816869,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0001067011871835311,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0001067011871835311,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.02957994444545387,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.02957994444545387,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 2.107109402163122e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 2.107109402163122e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.2913269520679719,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.2913269520679719,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.003719901472621716,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.003719901472621716,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.039448762694820574,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.039448762694820574,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.5440514339259609,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 0.5440514339259609,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.2021982382388174,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.2021982382388174,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0001067011871835311,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0001067011871835311,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.005487994132057656,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.005487994132057656,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.029691293327032436,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.029691293327032436,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 2.107109402163122e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 2.107109402163122e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.41080633300346336,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 0.41080633300346336,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.009187957927935177,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.009187957927935177,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.08259267959834744,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.08259267959834744,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.7402258018608896,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 0.7402258018608896,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-01",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.013079497086442727,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.013079497086442727,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.013079497086442727,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.013079497086442727,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-01",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.022296118384894804,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.022296118384894804,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-01",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.001813273014202522,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.001813273014202522,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.02411042716251672,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.02411042716251672,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-01",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 7.941677309102708e-05,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 7.941677309102708e-05,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-01",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.001493683880472873,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.001493683880472873,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0015731006535638999,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0015731006535638999,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-01",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00011134888157856231,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.00011134888157856231,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-01",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.11938132637121555,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.11938132637121555,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-01",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0001933236521661742,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.0001933236521661742,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-01",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.035410307956152416,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.035410307956152416,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-01",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.1551352595891375,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.1551352595891375,
+   "valid_area_km2": 68109.62268338799
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.2410414255757717,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.2410414255757717,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 5.787314183197769e-08,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 5.787314183197769e-08,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.021701959292096503,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.021701959292096503,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.4237894808147003e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 1.4237894808147003e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.3857818666336682,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.3857818666336682,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.010148753117913785,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.010148753117913785,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.07501525203156495,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.07501525203156495,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.7338142767671678,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 0.7338142767671678,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.28656895814212585,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.28656895814212585,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 5.787314183197769e-08,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 5.787314183197769e-08,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.004960071514882324,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.004960071514882324,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.02178444017894065,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.02178444017894065,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.4237894808147003e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 1.4237894808147003e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.48540935268551955,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 0.48540935268551955,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.019996716253158214,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.019996716253158214,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.2197073010567654,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.2197073010567654,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.0385991604069331,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 1.0385991604069331,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-02",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.026335121844454516,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.026335121844454516,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.026335121844454516,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.026335121844454516,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-02",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.045378926767120575,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.045378926767120575,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-02",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0018365500462464224,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.0018365500462464224,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.04721640404437253,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.04721640404437253,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-02",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00020299423369295037,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 0.00020299423369295037,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-02",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0034253762090895113,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.0034253762090895113,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0036283704427824614,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0036283704427824614,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-02",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 8.248088684414881e-05,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 8.248088684414881e-05,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-02",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.09955100317673482,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.09955100317673482,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-02",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0006298196902211942,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.0006298196902211942,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-02",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.134483704648536,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.134483704648536,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-02",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.2347903258840422,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.2347903258840422,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.7484744841817785,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.7484744841817785,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0003537272530800105,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0003537272530800105,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0198370204832056,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.0198370204832056,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.1355316180348161e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 1.1355316180348161e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.9988834512096866,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.9988834512096866,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.015260573684670667,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.015260573684670667,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.2937656848771537,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.2937656848771537,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 2.076828009286576,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 2.076828009286576,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.9240127292727085,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.9240127292727085,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0003537272530800105,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0003537272530800105,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.009917014083363016,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.009917014083363016,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.019910683899286595,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.019910683899286595,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.1355316180348161e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 1.1355316180348161e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.1819810356440081,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 1.1819810356440081,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.026604088125826333,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.026604088125826333,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.6894466536254402,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.6894466536254402,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 2.852636710461188,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 2.852636710461188,
+   "valid_area_km2": 623054.3227412681
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-03",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.07143726416604507,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.07143726416604507,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.07143726416604507,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.07143726416604507,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-03",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.17536610314741358,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.17536610314741358,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-03",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.002341707700295814,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.002341707700295814,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.17770880318624516,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.17770880318624516,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-03",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.000271846890601836,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 0.000271846890601836,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-03",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.008086687097734269,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.008086687097734269,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.008358533988336104,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.008358533988336104,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-03",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 7.36634160809933e-05,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 7.36634160809933e-05,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-03",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.18302334653950797,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.18302334653950797,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-03",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0005806610148985046,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.0005806610148985046,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-03",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.37587423779789275,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.37587423779789275,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-03",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.5597045480960608,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.5597045480960608,
+   "valid_area_km2": 68109.62268338799
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 2.1153567997093017,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 2.1153567997093017,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 6.280272867195279e-06,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 6.280272867195279e-06,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.056841584749430164,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.056841584749430164,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 7.068517800385811e-06,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 7.068517800385811e-06,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 2.9762123903264524,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 2.9762123903264524,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.01772761388445426,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.01772761388445426,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.7142813108753016,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.7142813108753016,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 5.880873717013553,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 5.880873717013553,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 2.4732560327461295,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 2.4732560327461295,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 6.280272867195279e-06,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 6.280272867195279e-06,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.007347633272881768,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.007347633272881768,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.056905270114287095,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.056905270114287095,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 7.068517800385811e-06,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 7.068517800385811e-06,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 3.401146826353373,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 3.401146826353373,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.027951607950996646,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.027951607950996646,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.4094977343473567,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 1.4094977343473567,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 7.376837277216129,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 7.376837277216129,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-04",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.15719924462769833,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.15719924462769833,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.15719924462769833,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.15719924462769833,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-04",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.35762606453573736,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.35762606453573736,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-04",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0028134432810719453,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.0028134432810719453,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.3604412754530125,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.3604412754530125,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-04",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00016628648032860054,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 0.00016628648032860054,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-04",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.005847565008676882,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.005847565008676882,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0060138514890054826,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0060138514890054826,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-04",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 6.368536485693127e-05,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 6.368536485693127e-05,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-04",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.4248667617198987,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.4248667617198987,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-04",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0005002414401365821,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.0005002414401365821,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-04",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.6799110919198159,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.6799110919198159,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-04",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 1.1056161308421315,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 1.1056161308421315,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 6.7599965396028825,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 6.7599965396028825,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.06402192267418252,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.06402192267418252,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.4395765401295116,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.4395765401295116,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00016399752762385252,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00016399752762385252,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 10.15241439739902,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 10.15241439739902,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.010393589206799381,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.010393589206799381,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.8402825559096447,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 1.8402825559096447,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 19.269000576560096,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 19.269000576560096,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 7.166410464920791,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 7.166410464920791,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.06402192267418252,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.06402192267418252,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00443203232300672,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.00443203232300672,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.44104360569046613,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.44104360569046613,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00016399752762385252,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00016399752762385252,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 12.935905873363936,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 12.935905873363936,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.014483154118268197,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.014483154118268197,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 3.0069130431547513,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 3.0069130431547513,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 23.63670147410798,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 23.63670147410798,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-05",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.20315170796703647,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.20315170796703647,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.20315170796703647,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.20315170796703647,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-05",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.4061999764336097,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.4061999764336097,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-05",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0013597669041549177,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.0013597669041549177,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.40756072260736353,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.40756072260736353,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-05",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 8.452021512219391e-05,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 8.452021512219391e-05,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-05",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00399574688460755,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.00399574688460755,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.004080267099729744,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.004080267099729744,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-05",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0014670655609545732,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.0014670655609545732,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-05",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 2.7819031844703708,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 2.7819031844703708,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-05",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00018218506183244345,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.00018218506183244345,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-05",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 1.1548617604045597,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 1.1548617604045597,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-05",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 3.9397738783265903,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 3.9397738783265903,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 9.92277734403527,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 9.92277734403527,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0370360555025913,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0370360555025913,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.6377825742697204,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.6377825742697204,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.001959662092121342,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.001959662092121342,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 15.88549632782118,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 15.88549632782118,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0033567257994009283,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.0033567257994009283,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.473855127413659,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 1.473855127413659,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 27.968581002360168,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 27.968581002360168,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 10.099276905887255,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 10.099276905887255,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0370360555025913,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0370360555025913,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0016343889385873217,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.0016343889385873217,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.6405725167973751,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.6405725167973751,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.001959662092121342,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.001959662092121342,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 20.271013393732915,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 20.271013393732915,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.003965313759841459,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.003965313759841459,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 2.072965251116157,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 2.072965251116157,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 33.13566010323706,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 33.13566010323706,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-06",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.13636484565446166,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.13636484565446166,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.13636484565446166,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.13636484565446166,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-06",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.17642541692658636,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.17642541692658636,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-06",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.00016292003452319034,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.00016292003452319034,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.17658844002242857,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.17658844002242857,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-06",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 1.127781996467721e-05,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 1.127781996467721e-05,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-06",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00031079579970647703,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.00031079579970647703,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0003220736196711542,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0003220736196711542,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-06",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.002789942527654846,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.002789942527654846,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-06",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 4.380607947754911,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 4.380607947754911,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-06",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 2.616576385014431e-05,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 2.616576385014431e-05,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-06",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.5963892980065281,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.5963892980065281,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-06",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 4.981064254512348,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 4.981064254512348,
+   "valid_area_km2": 68109.62268338799
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 6.848434801195708,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 6.848434801195708,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0017846751109869352,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0017846751109869352,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.5265079516065251,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.5265079516065251,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.004598538731798237,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.004598538731798237,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 15.064652448279949,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 15.064652448279949,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.001081229618404298,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.001081229618404298,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.41353136603150736,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.41353136603150736,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 22.86680369773668,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 22.86680369773668,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 6.968501517759307,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 6.968501517759307,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0017846751109869352,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0017846751109869352,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.001692924354659408,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.001692924354659408,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.5282596194814467,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.5282596194814467,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.004598538731798237,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.004598538731798237,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 17.729503580755676,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 17.729503580755676,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0011975611628556862,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.0011975611628556862,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.5895215571077128,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.5895215571077128,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 25.831779488192254,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 25.831779488192254,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-07",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.08280592817200996,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.08280592817200996,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.08280592817200996,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.08280592817200996,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-07",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.12001457186909709,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.12001457186909709,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-07",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 2.4078255828221644e-06,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 2.4078255828221644e-06,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.12001698318681091,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.12001698318681091,
+   "valid_area_km2": 38328.26627990588
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-07",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 2.055679186345082e-06,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 2.055679186345082e-06,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-07",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00019968006197256013,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.00019968006197256013,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00020173574115890522,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.00020173574115890522,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-07",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.001751667874921689,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.001751667874921689,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-07",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 2.6611014198300476,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 2.6611014198300476,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-07",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 5.932209928254053e-06,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 5.932209928254053e-06,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-07",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.17441927102533636,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.17441927102533636,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-07",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 2.8376536386693334,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 2.8376536386693334,
+   "valid_area_km2": 68109.62268338799
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.2997266880940668,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 1.2997266880940668,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0009781014331170256,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0009781014331170256,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.2794899689847634,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.2794899689847634,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0007919823111728969,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.0007919823111728969,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 3.741850093348104,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 3.741850093348104,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00075572871693775,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.00075572871693775,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.13566563396851128,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.13566563396851128,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 5.460592079999518,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 5.460592079999518,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.3813044661432965,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 1.3813044661432965,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0009781014331170256,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0009781014331170256,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00438644588859719,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.00438644588859719,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.27997218824807485,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.27997218824807485,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0007919823111728969,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.0007919823111728969,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 4.355419481836897,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 4.355419481836897,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0009991765884514916,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.0009991765884514916,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.22865602584260747,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.22865602584260747,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 6.2540332679815975,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 6.2540332679815975,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-08",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.05147035956935589,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.05147035956935589,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.05147035956935589,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.05147035956935589,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-08",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0815341876958254,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.0815341876958254,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-08",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 2.1263913308713474e-05,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 2.1263913308713474e-05,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.08155545562197984,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.08155545562197984,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-08",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 2.9099380095192032e-06,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 2.9099380095192032e-06,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-08",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00019412837008134524,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.00019412837008134524,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00019703830809086447,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.00019703830809086447,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-08",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00048221926331143097,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.00048221926331143097,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-08",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.6129473490938515,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.6129473490938515,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-08",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 1.94718353685178e-05,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 1.94718353685178e-05,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-08",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.09127635224081362,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.09127635224081362,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-08",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.7048850272162895,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.7048850272162895,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.7276215374252214,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.7276215374252214,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0012086094305937393,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0012086094305937393,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.11477677186372431,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.11477677186372431,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00020694642853425437,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00020694642853425437,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.2246746087459135,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 1.2246746087459135,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0006628759094265545,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.0006628759094265545,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.11484856195842744,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.11484856195842744,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 2.184436170558206,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 2.184436170558206,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.7860648507809411,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.7860648507809411,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0012086094305937393,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0012086094305937393,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.003383090551021976,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.003383090551021976,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.11516209696147994,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.11516209696147994,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00020694642853425437,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00020694642853425437,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.6444342905998102,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 1.6444342905998102,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0014015886755196372,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.0014015886755196372,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.18532707693753805,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.18532707693753805,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 2.737756278401296,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 2.737756278401296,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-09",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.03518429957359812,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.03518429957359812,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.03518429957359812,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.03518429957359812,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-09",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.058405889622250226,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.058405889622250226,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-09",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 2.492592754602712e-05,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 2.492592754602712e-05,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.058430827470190586,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.058430827470190586,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-09",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 3.1880138052790777e-06,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 3.1880138052790777e-06,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-09",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0001834417909529284,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.0001834417909529284,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00018662980475820748,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.00018662980475820748,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-09",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.0003853250977556294,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.0003853250977556294,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-09",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.419393075561677,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.419393075561677,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-09",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 1.7851698278881527e-05,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 1.7851698278881527e-05,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-09",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.06721419090021863,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.06721419090021863,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-09",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.48713706091396314,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.48713706091396314,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.5519490879574798,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.5519490879574798,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0015102895358184766,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0015102895358184766,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.08250187510213308,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.08250187510213308,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00011902409110601205,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00011902409110601205,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.7831471707867251,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.7831471707867251,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.000524098930045391,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.000524098930045391,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.0708589916405121,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.0708589916405121,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.4908857599364596,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 1.4908857599364596,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.5991559345264944,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.5991559345264944,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0015102895358184766,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.0015102895358184766,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0023989369435320155,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.0023989369435320155,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0827524403763296,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.0827524403763296,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00011902409110601205,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 0.00011902409110601205,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.0605990034988264,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 1.0605990034988264,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0006996368215409218,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.0006996368215409218,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.12058466062239256,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.12058466062239256,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.8681823858550164,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 1.8681823858550164,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-10",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.028577876043373408,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.028577876043373408,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.028577876043373408,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.028577876043373408,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-10",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.04717050010582715,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.04717050010582715,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-10",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 1.261310075158956e-05,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 1.261310075158956e-05,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.04718312148802718,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.04718312148802718,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-10",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 3.900001612858445e-06,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 3.900001612858445e-06,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-10",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.00018277930128826064,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.00018277930128826064,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0001866793029011191,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0001866793029011191,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-10",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00025056527419652704,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.00025056527419652704,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-10",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.27721522469504656,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.27721522469504656,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-10",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 1.000516905959447e-05,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 1.000516905959447e-05,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-10",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.04830753110838518,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.04830753110838518,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-10",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.32586590119235104,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.32586590119235104,
+   "valid_area_km2": 68109.62268338798
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.4429946823630942,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.4429946823630942,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00114259501541519,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.00114259501541519,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.05570684108294568,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.05570684108294568,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 6.260683523906399e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 6.260683523906399e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.5602867934226339,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.5602867934226339,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.001964358928728296,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.001964358928728296,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.07377097734721243,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.07377097734721243,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 1.1361249697756306,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 1.1361249697756306,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.4932228861650518,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.4932228861650518,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00114259501541519,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.00114259501541519,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.007317908446621269,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.007317908446621269,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.05587694432893885,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.05587694432893885,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 6.260683523906399e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 6.260683523906399e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.7599949245328416,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 0.7599949245328416,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.005279284264129391,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.005279284264129391,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.13896237199457967,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.13896237199457967,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.4621246471741154,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 1.4621246471741154,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-11",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.030907210757741388,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.030907210757741388,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.030907210757741388,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.030907210757741388,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-11",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.05012755185643336,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.05012755185643336,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-11",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0008926878112735932,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.0008926878112735932,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.05102082514642418,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.05102082514642418,
+   "valid_area_km2": 38328.26627990588
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-11",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 4.6292541929649366e-05,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 4.6292541929649366e-05,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-11",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.000786111045054569,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.000786111045054569,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0008324035869842184,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0008324035869842184,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-11",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00017010324599317663,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.00017010324599317663,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-11",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.1995373926168383,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.1995373926168383,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-11",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 9.667259493029352e-05,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 9.667259493029352e-05,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-11",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.05488419357339659,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.05488419357339659,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-11",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.2547539029288816,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.2547539029288816,
+   "valid_area_km2": 68109.62268338799
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.3291536206978604,
+   "region_area_km2": 135570.04033315086,
+   "runoff_km3": 0.3291536206978604,
+   "valid_area_km2": 135575.2424042368
+  },
+  {
+   "country": "China",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.00012310788717806993,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.00012310788717806993,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.04007135594656949,
+   "region_area_km2": 7720.108576651054,
+   "runoff_km3": 0.04007135594656949,
+   "valid_area_km2": 7721.072455905879
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 3.416464230560906e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 3.416464230560906e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.41140018892235475,
+   "region_area_km2": 110614.02915810936,
+   "runoff_km3": 0.41140018892235475,
+   "valid_area_km2": 110664.66308464344
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.004228673439772043,
+   "region_area_km2": 9768.095906935516,
+   "runoff_km3": 0.004228673439772043,
+   "valid_area_km2": 9768.08645690981
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.06367178624557604,
+   "region_area_km2": 21110.041384359207,
+   "runoff_km3": 0.06367178624557604,
+   "valid_area_km2": 21115.759174337218
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "kerki",
+   "negative_km3": 0,
+   "positive_km3": 0.8488242769442222,
+   "region_area_km2": 285859.7034558455,
+   "runoff_km3": 0.8488242769442222,
+   "valid_area_km2": 285967.40139397554
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.37667608758795723,
+   "region_area_km2": 166146.92163508516,
+   "runoff_km3": 0.37667608758795723,
+   "valid_area_km2": 166160.96934748362
+  },
+  {
+   "country": "China",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00012310788717806993,
+   "region_area_km2": 1028.103307589876,
+   "runoff_km3": 0.00012310788717806993,
+   "valid_area_km2": 1020.7347192784314
+  },
+  {
+   "country": "Kazakhstan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.0039353669476214735,
+   "region_area_km2": 78248.01689360997,
+   "runoff_km3": 0.0039353669476214735,
+   "valid_area_km2": 78413.58980476865
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.040198118767375085,
+   "region_area_km2": 7727.468924627958,
+   "runoff_km3": 0.040198118767375085,
+   "valid_area_km2": 7727.4314508549
+  },
+  {
+   "country": "Pakistan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 3.416464230560906e-05,
+   "region_area_km2": 49.28501367566047,
+   "runoff_km3": 3.416464230560906e-05,
+   "valid_area_km2": 33.88189148235294
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.5634121625629791,
+   "region_area_km2": 123056.20924250969,
+   "runoff_km3": 0.5634121625629791,
+   "valid_area_km2": 123118.3564206748
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.00934117657882798,
+   "region_area_km2": 57165.16632052414,
+   "runoff_km3": 0.00934117657882798,
+   "valid_area_km2": 57172.28900119221
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 0.13216294140935556,
+   "region_area_km2": 189101.72037874817,
+   "runoff_km3": 0.13216294140935556,
+   "valid_area_km2": 189303.28694079956
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "domain_A",
+   "negative_km3": 0,
+   "positive_km3": 1.1260758332939949,
+   "region_area_km2": 622522.89147137,
+   "runoff_km3": 1.1260758332939949,
+   "valid_area_km2": 623054.3227412682
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-12",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.028148023768002545,
+   "region_area_km2": 14547.156858966237,
+   "runoff_km3": 0.028148023768002545,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "balkh_khulm",
+   "negative_km3": 0,
+   "positive_km3": 0.028148023768002545,
+   "region_area_km2": 14547.166668300966,
+   "runoff_km3": 0.028148023768002545,
+   "valid_area_km2": 14539.836723074515
+  },
+  {
+   "country": "Afghanistan",
+   "date": "2009-12",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.047364649420895674,
+   "region_area_km2": 30267.650190795684,
+   "runoff_km3": 0.047364649420895674,
+   "valid_area_km2": 30270.14500232158
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-12",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.0015309662217719677,
+   "region_area_km2": 8059.460578956213,
+   "runoff_km3": 0.0015309662217719677,
+   "valid_area_km2": 8055.019806086269
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "sarepul_shirintagab",
+   "negative_km3": 0,
+   "positive_km3": 0.04889662294537635,
+   "region_area_km2": 38327.110749249514,
+   "runoff_km3": 0.04889662294537635,
+   "valid_area_km2": 38328.266279905874
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-12",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 6.0557065305766176e-05,
+   "region_area_km2": 937.9901292723356,
+   "runoff_km3": 6.0557065305766176e-05,
+   "valid_area_km2": 938.3477125960783
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-12",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0016131245968688472,
+   "region_area_km2": 5076.763752053612,
+   "runoff_km3": 0.0016131245968688472,
+   "valid_area_km2": 5078.178841286273
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "kashkadarya",
+   "negative_km3": 0,
+   "positive_km3": 0.0016736816621746133,
+   "region_area_km2": 6014.753881328068,
+   "runoff_km3": 0.0016736816621746133,
+   "valid_area_km2": 6016.526553882351
+  },
+  {
+   "country": "Kyrgyzstan",
+   "date": "2009-12",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00012676282080558655,
+   "region_area_km2": 7.360347976901103,
+   "runoff_km3": 0.00012676282080558655,
+   "valid_area_km2": 6.35899494901961
+  },
+  {
+   "country": "Tajikistan",
+   "date": "2009-12",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.15187755503053676,
+   "region_area_km2": 12442.180084404401,
+   "runoff_km3": 0.15187755503053676,
+   "valid_area_km2": 12445.036137129431
+  },
+  {
+   "country": "Turkmenistan",
+   "date": "2009-12",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.00017936259404025874,
+   "region_area_km2": 2634.2590036710076,
+   "runoff_km3": 0.00017936259404025874,
+   "valid_area_km2": 2629.1495814274504
+  },
+  {
+   "country": "Uzbekistan",
+   "date": "2009-12",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.06319475417383813,
+   "region_area_km2": 52987.07581897421,
+   "runoff_km3": 0.06319475417383813,
+   "valid_area_km2": 53020.44297970194
+  },
+  {
+   "country": "ALL (whole domain)",
+   "date": "2009-12",
+   "domain": "zarafshan",
+   "negative_km3": 0,
+   "positive_km3": 0.21542884914289087,
+   "region_area_km2": 68070.87525501719,
+   "runoff_km3": 0.21542884914289087,
+   "valid_area_km2": 68109.62268338798
+  }
+ ],
+ "expected_images": 12
+}

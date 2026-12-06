@@ -54,6 +54,11 @@
 //              TerraClimate `ro` is millimetres with NO scale factor in the catalog
 //              (the 0.1 scale applies to aet, def, pet, soil, srad, not to ro), so
 //              0.001 converts mm to m. A pilot-year print lets you confirm magnitudes.
+//  C12 [SYNC 2026-12-06] Kept in step with the Python port src/gee_runoff_screening.py (which WAS run):
+//              reduceRegions now passes the native Projection object as crs (no separate scale),
+//              and a positive_km3 band was added. The Python port also delineates domain A and
+//              tributary subtrees and adds whole-domain rows; this JS file still does Kerki only.
+//              This JS file itself has still NOT been run.
 //  UNCHANGED: default outlet is still the approximate Kerki point (65.22, 37.84).
 //             Move it to the agreed gauge and re-check the printed polygon.
 // =============================================================================
@@ -183,13 +188,14 @@ candidates.select(PROPS, null, false).evaluate(function(fc, err) {
           var stack = ee.Image.cat([
             depth.multiply(area).divide(1e9).rename('runoff_km3'),
             depth.min(0).multiply(area).divide(1e9).rename('negative_km3'),
+            depth.max(0).multiply(area).divide(1e9).rename('positive_km3'),
             area.updateMask(depth.mask()).divide(1e6).rename('valid_area_km2')
           ]);
           // Reducer.sum() weights each pixel by its covered fraction, so partially covered
           // pixels contribute proportionally (depth x covered area).
           var red = stack.reduceRegions({
             collection: regions, reducer: ee.Reducer.sum(),
-            crs: proj, scale: scale, tileScale: 4
+            crs: proj, tileScale: 4   // Projection object = native CRS + transform (synced with src/gee_runoff_screening.py)
           });
           return red.map(function(f) {
             return ee.Feature(null, {
@@ -200,6 +206,7 @@ candidates.select(PROPS, null, false).evaluate(function(fc, err) {
               water_year: ee.Number(y).add(ee.Number(m).gte(10)),
               runoff_km3: f.get('runoff_km3'),
               negative_km3: f.get('negative_km3'),
+              positive_km3: f.get('positive_km3'),
               valid_area_km2: f.get('valid_area_km2'),
               native_scale_m: scale
             });
@@ -234,7 +241,7 @@ candidates.select(PROPS, null, false).evaluate(function(fc, err) {
           collection: allRows, description: 'AMU2026_runoff_monthly_screening', folder: CONFIG.driveFolder,
           fileFormat: 'CSV',
           selectors: ['country', 'region_area_km2', 'dataset', 'year', 'month', 'water_year',
-                      'runoff_km3', 'negative_km3', 'valid_area_km2', 'native_scale_m']
+                      'runoff_km3', 'negative_km3', 'positive_km3', 'valid_area_km2', 'native_scale_m']
         });
         Export.table.toDrive({collection: regions, description: 'AMU2026_country_basin_boundaries',
                               folder: CONFIG.driveFolder, fileFormat: 'GeoJSON'});

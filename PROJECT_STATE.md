@@ -1,15 +1,15 @@
 # PROJECT_STATE - AMU-2026
-Last updated: 2026-12-06 (Europe/London). Rule: no gate is marked complete without evidence.
+Last updated: 2026-12-06 ~22:40 (Europe/London). Rule: no gate is marked complete without evidence.
 
 ## Gates
 | # | Gate | Status | Evidence / next step |
 |---|---|---|---|
 | 1 | Computational environment and network capabilities verified | **Complete for terminal/network** (no browser on box) | `logs/gate1_environment.md`, `logs/gate1_network_raw.txt`; claude.ai/code is behind a Cloudflare challenge (B-001) |
-| 2 | Necessary accounts and platform access established | **Not complete** - research done, no sign-ins yet | `config/platform_access.md`; GitHub (`gh`) logged in per parent agent; Claude, Earth Engine, CDS, Earthdata, Gemini/Antigravity pending (BLOCKERS B-001..B-004, B-007) |
+| 2 | Necessary accounts and platform access established | **Partly** - GitHub (private repo, pushed) and Earth Engine (project amu-2026, Python API working) done; Claude, CDS, Earthdata, Gemini/Antigravity pending | `config/platform_access.md`; GitHub (`gh`) logged in per parent agent; Claude, Earth Engine, CDS, Earthdata, Gemini/Antigravity pending (BLOCKERS B-001..B-004, B-007) |
 | 3 | Scientific datasets retrieved and verified | **In progress** | CA-discharge.gpkg downloaded: 24,576,000 bytes, md5 e0ba6664aaec3e0b27138abdfd4ba263 = Zenodo API value (`DATA_MANIFEST.csv` D001, `logs/gpkg_inspection_summary.txt`). Larger archives not downloaded; ERA5-Land, TerraClimate, etc. not yet retrieved |
-| 4 | Geographical catchment delineation completed | **Not started** (pre-work only) | Offline check of Kerki polygon in HydroBASINS v1c (459 polygons, 285,858.6 km2 after removing the Karakul sink link) in `audit/review_amu_runoff_screening.md`; not a delineation deliverable and the GEE asset has not been queried |
-| 5 | Original satellite raster processing completed | Not started | - |
-| 6 | Preliminary national contribution estimates independently calculated | Not started | v2 EE script drafted, **not run** (`gee/amu_runoff_screening_v2.js`) |
+| 4 | Geographical catchment delineation completed | **PRELIMINARY (first pass, SCREENING)** | GEE HydroBASINS lev08: Kerki 459 polygons, 285,858.6 km2 vs UP_AREA 285,860.8; domain A (topographic South-Aral) 965 polygons, 622,520.7 km2 vs 622,506.9; terminal-river subtrees saved separately. `logs/gate4-6_run_log.md`, `data/processed/catchment_*_hybas8.geojson`. Open: agreed gauge position, finer-level/MERIT check, clean 'naturally connected' domain A |
+| 5 | Original satellite raster processing completed | **IN PROGRESS (SCREENING)** | ERA5-Land 1991-01..2026-10 and TerraClimate 1991-01..2024-12 reduced on native grids per country/month; 70 checkpoints; zero negative values; volume closure <=0.12%. Other products (CHIRPS, IMERG, GLDAS, glaciers) not started |
+| 6 | Preliminary national contribution estimates independently calculated | **PRELIMINARY (SCREENING, uncalibrated)** | `data/processed/national_runoff_{monthly,annual,summary}_screening.csv`, `reports/screening_summary_gate4-6.md`. Products disagree strongly on the split; no calibration, validation or independent replication yet |
 | 7 | Glacier-aware hydrological models | Not started | - |
 | 8 | Hydrological calibration | Not started | - |
 | 9 | Independent out-of-sample validation | Not started | Kerki series not in CA-discharge (B-005) |
@@ -29,4 +29,4 @@ Last updated: 2026-12-06 (Europe/London). Rule: no gate is marked complete witho
 * EE script review: top defects are the Karakul endorheic link in the NEXT_DOWN traversal (+4,460 km2), TerraClimate coverage ending 2024-12 versus endYear 2025 (expected crash, untested), calendar-year aggregation, duplicate country features, no closure checks. The 0.001 factor for TerraClimate `ro` is correct per the catalog (mm, no scale).
 
 ## Next actions
-See `TASKS.md`. Highest value next: user completes the Earth Engine registration so v2 can be run and checked; user chooses the Claude Code route.
+See `TASKS.md`. Highest value next: agree the Kerki gauge position; obtain gauge discharge for validation; boundary sensitivity on volumes; decide on terminal-river treatment; choose the Claude Code route for an independent replication.

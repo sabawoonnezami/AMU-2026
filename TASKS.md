@@ -11,12 +11,14 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [x] T07 Platform access research (config/platform_access.md)
 
 ## Next
-- [!] T10 Run v2 in Earth Engine after the EE registration (human) and check printed polygon/area closure first
+- [x] T10 Python port run in Earth Engine: delineation, LSIB/GAUL areas, ERA5-Land + TerraClimate monthly volumes (SCREENING)
 - [ ] T11 Download CA-data-paper-scripts.zip (228 MB) for README, R workflows, afg_discharge_data; skip the 11.8 GB raw zip unless DEM/RGI derivatives are needed
 - [ ] T12 Decide the agreed outlet gauge; compare candidate Kerki polygon (D8 in review)
 - [ ] T13 Obtain independent Kerki/Kelif gauge series (not in CA-discharge); GRDC request or published ICWC data
 - [ ] T14 Second boundary set for sensitivity (geoBoundaries/GADM) vs LSIB; check Pamir/Wakhan alignments
-- [ ] T15 Post-process EE export in Python: 12-month completeness, negatives, water-year aggregation, area closure
+- [x] T15 Aggregation: completeness flags, negatives audit, water years, area/volume closure (src/aggregate_screening.py)
+- [ ] T19 Volume sensitivity to GAUL vs LSIB; terminal-river exclusion variants
+- [ ] T20 Add CHIRPS/IMERG/GLDAS and glacier mass-balance terms; cite ERA5-Land high-mountain bias literature
 - [ ] T16 Resolve Panj/Kokcha/Kunduz attribution discrepancy (brief section 9) using CA-discharge Afghan series
 - [!] T17 Pick and fund a Claude Code route (config/platform_access.md section 1d); user approval needed
 - [ ] T18 Independent red-team assignment once an audit engine is available
