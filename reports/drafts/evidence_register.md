@@ -1,63 +1,69 @@
-# Evidence register: research paper draft (2026-12-07)
-Status codes:
-- **[R]** source read (full text or the relevant part);
-- **[E]** excerpt or abstract only;
-- **[S]** secondary report, original not opened;
-- **[OA]** own analysis (file in this repository).
+# Evidence register: research paper draft (revision 2, 2026-12-07)
 
-All [OA] figures are SCREENING-grade (uncalibrated).
+Every own-analysis claim carries its full trace: script → data file → log → figure or image ID → gauge or independent check (trace identifiers E01–E16 are the rows of Table A1 in Appendix A of the paper). External claims carry the source and the status of our reading.
 
-| # | Claim in draft (section) | Source / file | Status |
-|---|---|---|---|
-| 1 | Kerki HydroBASINS catchment 285,860 km²; Afghan part 135,570 km²; Balkh/Khulm 14,547 km²; Afghan contributing 121,023 km²; Tajik 110,614 km² (§2) | `reports/screening_summary_gate4-6.md`; `data/processed/crosscheck/kerki_split_by_dataset_1991_2020_screening.csv`; `data/processed/addon/addon_regions.json` | [OA] |
-| 2 | Volume closure ≤0.12% (§3.1) | PROJECT_STATE gate 5 | [OA] |
-| 3 | Raw product totals and Afghan shares, Table 2 (§4.1) | `reports/crosscheck_independent.md` §3; `kerki_split_by_dataset_1991_2020_screening.csv` | [OA] |
-| 4 | Gauge ratios, Table 3; Kunduz ratios 1.03 → 1.26 → 1.54 (§4.1) | `crosscheck_independent.md` §4–5; `validation_ratios_by_dataset_screening.csv` | [OA] |
-| 5 | Monthly NSE < 0 at nearly every key gauge (§3.2) | `reports/validation_screening.md` | [OA] |
-| 6 | Khulm at Tangi Tashqurghan 0.08 vs ERA5-L 0.74 km³/yr (§4.1) | `reports/validation_screening.md` | [OA] (gauge data from CA-discharge/USGS DS 529) |
-| 7 | S1 26.77–32.34%, 19.62–22.31 km³, totals 68.98–78.73; components (§4.2, Table 4) | `data/processed/crosscheck/reconciliation_screening.csv`, `afghan_share_ranges_screening.csv` | [OA] |
-| 8 | Nizhniy Pyandzh − Kokcha = 26.83 km³ (5 common years 1965–1978); 12 proxies 0.30–0.51, 7.9–13.8 km³ (median 9.7) (§4.2) | `crosscheck_independent.md` §6; `panj_bank_split_screening.csv` | [OA] |
-| 9 | S2–S4 ranges; "about 4 of 17.6 points"; S4 12.4–13.6%, 8.9–9.4 km³ (§4.3) | `crosscheck_independent.md` §7 | [OA]; S4 is a HYPOTHESIS |
-| 10 | AQUASTAT 11.7 of 78.46 km³ (14.9%); text does not state the bank split (§1, §4.3) | FAO (2012) PDF pp. 5–6, Table 3 | [R] |
-| 11 | SIC ICWC 13–15% (§1, Table 5) | Faizee et al. (2026), quoting SIC ICWC | [R] for Faizee; SIC ICWC original [S] |
-| 12 | Afghan government ~30% (~24 bcm) (§4.3) | Faizee et al. (2026) citing Vinokurov et al. (2023) | [S] (Vinokurov not opened) |
-| 13 | Nathan Associates & Louis Berger (1992): 25–30% (§1, Table 5) | Scite excerpt (REM-11) | [E] |
-| 14 | Klemm & Shobair (2010): 22 of 80 km³ = 27.5%; Afghan use ~7% of basin use (§1, §4.4) | cawater-info PDF (REM-11) | [E] (country table read) |
-| 15 | Ahmad & Wasiq (2004): ~12/~17 km³, ~75 km³ mean; 2.5 (1965) and 5.0 km³ (1980s); 385,000 ha; water duty 13,000 m³/ha; frontier agreements "did not address obligations concerning water allocation"; protocol of 25 June 1958 cited (§4.3, 4.4, 4.9) | `data/raw/addon_docs/wb2004.txt` | [R] |
-| 16 | Karim et al. (2024): 16.0 of 42.7 km³ (37.5%), Panj–Amu domain, 2008–2020 (§1, §4.3) | PLOS Water full text (REM-11) | [R] |
-| 17 | Our share in approximate Karim domain 51.9–58.1%, totals 36.9–42.1 km³ (§4.3) | `panj_amu_domain_share_screening.csv` | [OA] |
-| 18 | Protocol 566 limits and assumed Afghan 2.1 km³ (§4.4, §3.5) | Kuchins et al. (2024) Table 3 | [R] (Protocol 566 text itself not opened) |
-| 19 | CFTNI: Afghanistan withdraws ~2.5 bcm (§4.4) | Kuchins et al. (2024) | [R] |
-| 20 | Irrigated proxy 4,050 km² (dry years), 2,921–5,218 km² across thresholds; trends +6.9%/decade (p = 0.12), +15.0%/decade (p = 0.002) (§4.4) | `data/processed/addon/afghan_irrigated_proxy_trend.csv` | [OA] |
-| 21 | Use 2.1–5.3 km³ = 9.4–26.8% of corrected generation (§4.4, Table 6) | arithmetic on rows 7 and 20 | [OA] |
-| 22 | MODIS cropland −28%/decade treated as artefact (§4.4) | `afghan_cropland_series.csv` | [OA] |
-| 23 | Allocation scenarios, Table 7; Monte Carlo 14.37% and 16.54%; OAT 3.30/6.96/32.91% (§4.5) | `data/processed/addon/fairshare_t33_*.csv` | [OA] |
-| 24 | Factor inputs (population, WDI, Protocol 566, irrigated area) (§3.5) | `fairshare_inputs.csv` (sources per row) | [OA] from [R] sources |
-| 25 | UNWC Art. 6 assigns no weights (§1, §3.5) | United Nations (1997) text | [R] (Art. 6 read in REM-9) |
-| 26 | Gari et al. (2020, 2023) method and range reporting (§3.5, §4.5) | abstracts and excerpts (REM-11) | [E] |
-| 27 | Qosh Tepa signatures 18.5/80/134.5/190.5/188.5 km; water to km 70; 68 km max; 14 km 2026Q3; first water 2022Q3; placebo 0–2.75 km (§4.6) | `reports/qosh_tepa_satellite_watch.md`; `data/processed/qosh_tepa/` | [OA] |
-| 28 | Crosslin (2025): ~206 km Dec 2024, ~230 km Mar 2025 (§4.6) | thesis PDF (REM-11) | [R] partial |
-| 29 | Barrier removal October 2023 (§4.6) | Uzbekcosmos (gov.uz) and Eurasianet via the watch report | [E] (interested-party/secondary) |
-| 30 | Faizee: no delivery to command area by Feb 2026; 7.1 km³ excludes canal losses (§4.6, Table 8) | Faizee et al. (2026) | [R] |
-| 31 | New green 162 km² (122–178) 2025, 191 km² 2026; 0.09–0.55 km³/yr (§4.6) | `qosh_tepa_satellite_watch.md` §1.5–1.6 | [OA] |
-| 32 | Design range 6.37–13.02 km³/yr (§4.6) | Kuchins et al. (2024); Faizee et al. (2026); efficiency review Q01–Q04 | [R] (13.02 traces to an unpublished 2019 AACS study, [S]) |
-| 33 | 10 km³ case: news/policy range, primary source not identified (Table 8) | efficiency review Q03 | [E] |
-| 34 | Unlined loss 22% in first 40 km and 8% after, from the 2019 feasibility study (§3.6) | Kuchins et al. (2024) p. ~45 citing AACS (2019) | [R] for CFTNI; AACS [S] |
-| 35 | Downstream intake 39.5 km³/yr (UZB + TKM, 2010–2015) (§3.6) | Sorokin (2016) PEER Table 1.1 via efficiency review | [R] |
-| 36 | Basin-scale saving fraction f (§3.6) | Törnqvist & Jarsjö (2012), abstract; ⅓–½ band is our assumption | [E] + assumption |
-| 37 | Offset results, Table 8; 55/35/1/0 of 324 (§4.6) | `data/processed/addon/qosh_offset_*.csv` | [OA] |
-| 38 | Population 4.61 → 8.72 M (§4.7) | `population_basin.csv` (GHSL) | [OA] |
-| 39 | IPC 5.22 M (37.3%), 6.38 M (45.6%); national 28%/36% (§4.7) | IPC (2025) via web fetch; `ipc_north_afghanistan.csv` | [R] |
-| 40 | Undernourishment 27.8% AFG, 2.5–8.0% others (§4.7) | WDI SN.ITK.DEFC.ZS | [R] (API) |
-| 41 | Per-resident generation and use 1,082/194; 3,841/1,824/1,390 m³ (§4.7) | `need_vulnerability.csv` | [OA] |
-| 42 | SPI-12 drought months 26.3/4.6/25.3%; others 25.7–32.0% (§4.7) | `spi_drought_frequency.csv` | [OA] |
-| 43 | Trends, Table 9 (§4.8) | `gauge_trends.csv`, `climate_trends.csv` | [OA] |
-| 44 | Nurek from 1972 (§4.8) | gauge metadata note in `gauge_trends.csv` | [S] (date not separately sourced; add a citation) |
-| 45 | 1946 Agreement: no quantity; Kushka and Murghab only (§4.9) | UNTS No. 476, EN and RU texts | [R] |
-| 46 | 1958 Treaty Arts 8 and 16 wording (§4.9) | UNTS No. 4655 | [R] |
-| 47 | 9 km³ chain: Favre & Kamal → FAO → Zonn → Ilkhamov; 1977 6 vs 9 (§4.9) | PDFs in `data/raw/addon_docs/` | [R]; Votrin (2003) not opened |
-| 48 | Horsman (2008): quotas not addressed (§4.9) | horsman.pdf | [R] |
-| 49 | Exclusion of Afghanistan from Protocol 566 institutions (§1) | Kamil (2021); Wegerich (2008) | [E] |
-| 50 | CHIRPS under-catch of high-elevation snowfall (§4.1) | Beck et al. (2017) | [S] (metadata only; author to check the paper supports this exact point) |
-| 51 | Pamir glacier mass loss larger on the Tajik bank (§6) | REM-8 limitation; no citation in the draft | **unsourced; add a citation or delete** |
-| 52 | "To our knowledge… first open, code-published…" (§7) | REM-11 novelty search (Scite, OpenAlex partial, web) | [OA] search; not a Scopus/WoS search |
+Status codes: **[R]** source read (full text or the relevant part); **[E]** excerpt or abstract only; **[S]** secondary report, original not opened; **[OA]** own analysis (file in this repository). All [OA] figures are SCREENING-grade (uncalibrated).
+
+Removed in this revision: the claim that CHIRPS under-catches high-elevation snowfall (Beck et al., 2017, which does not support it as worded; the cause of the CHIRPS shortfall is now stated as untested); the Pamir-glacier limitation without a citation (now quantified from E15); Bamgboye et al. (2026) (no longer cited).
+
+| # | Section | Claim | Source / status | Trace (script → data → log → figure/image ID → gauge check) |
+|---|---|---|---|---|
+| 1 | §4.1 | Catchment 285,860 km²; Afghan 135,570 km²; Balkh/Khulm 14,547; contributing 121,023; Tajik 110,614 (§2.1) | [OA] | **E01**: `src/crosscheck_gee.py`, `src/crosscheck_analyze.py` → `crosscheck/kerki_split_by_dataset_1991_2020_screening.csv` → `logs/crosscheck_gee_run1.txt`, `crosscheck_gee_run2.txt` → none → gauge/check: Table 3 gauge ratios; volume closure ≤0.12% |
+| 2 | §3.1 | Volume closure ≤0.12% (§3.1) | [OA] | **E01**: `src/crosscheck_gee.py`, `src/crosscheck_analyze.py` → `crosscheck/kerki_split_by_dataset_1991_2020_screening.csv` → `logs/crosscheck_gee_run1.txt`, `crosscheck_gee_run2.txt` → none → gauge/check: Table 3 gauge ratios; volume closure ≤0.12% |
+| 3 | §4.1 | Raw totals and Afghan shares 32.5–59.7%, totals 5.18–78.38 km³/yr, factor 15.1; 27–93% less than ERA5-Land (Table 2) | [OA] | **E01**: `src/crosscheck_gee.py`, `src/crosscheck_analyze.py` → `crosscheck/kerki_split_by_dataset_1991_2020_screening.csv` → `logs/crosscheck_gee_run1.txt`, `crosscheck_gee_run2.txt` → none → gauge/check: Table 3 gauge ratios; volume closure ≤0.12% |
+| 4 | §4.1 | Gauge ratios, Table 3 and Table A2; FLDAS 0.17–0.33; GLDAS-2.2 0.05–0.09; CHIRPS-based 0.05–0.19 (Vakhsh); TerraClimate on Kunduz 2.7–4.3 over seven gauges; ERA5-Land 0.85–1.15 at Tajik mountain gauges and Kokcha | [OA] | **E02**: `src/crosscheck_analyze.py`, `src/gee_station_validation.py` → `crosscheck/validation_ratios_by_dataset_screening.csv` → `logs/crosscheck_analyze_run1.txt`, `crosscheck_analyze_run2.txt` → none → gauge/check: 63 gauges from Marti et al. (2023), Bodo (2000), Olson & Williams-Sether (2010) |
+| 5 | §4.1 | Khulm at Tangi Tashqurghan 0.08 vs ERA5-Land 0.74 km³/yr | [OA] (`reports/validation_screening.md`) | **E02**: `src/crosscheck_analyze.py`, `src/gee_station_validation.py` → `crosscheck/validation_ratios_by_dataset_screening.csv` → `logs/crosscheck_analyze_run1.txt`, `crosscheck_analyze_run2.txt` → none → gauge/check: 63 gauges from Marti et al. (2023), Bodo (2000), Olson & Williams-Sether (2010) |
+| 6 | §4.2 | Corrected share 26.77–32.34%; 19.62–22.31 of 68.98–78.73 km³/yr; components (Table 4) | [OA] | **E03**: `src/crosscheck_analyze.py` → `crosscheck/reconciliation_screening.csv`, `afghan_share_ranges_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: Variants A and B against the gauge ratios of E02 |
+| 7 | §4.2 | Nizhniy Panj − Kokcha 26.83 km³/yr, 5 common years 1965–1978; 12 proxies 0.30–0.51, 7.9–13.8 (median 9.7) | [OA] | **E04**: `src/crosscheck_analyze.py` → `crosscheck/panj_bank_split_screening.csv`, `kunduz_correction_scenarios_screening.csv`, `kunduz_gauge_ratios_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: Nizhniy Panj and Kokcha gauges, 5 common years; S4 is a hypothesis |
+| 8 | §4.3 | S2–S4 ranges; about 4 of 17.6 points; S4 12.4–13.6%, 8.9–9.4 km³/yr (HYPOTHESIS) | [OA] | **E04**: `src/crosscheck_analyze.py` → `crosscheck/panj_bank_split_screening.csv`, `kunduz_correction_scenarios_screening.csv`, `kunduz_gauge_ratios_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: Nizhniy Panj and Kokcha gauges, 5 common years; S4 is a hypothesis |
+| 9 | §4.3 | Karim-domain approximation: Afghan 19.62–22.30 km³/yr, total 36.89–42.08, share 51.9–58.1%; 3.6–6.3 km³/yr larger than 16.0 | [OA] | **E05**: `src/crosscheck_analyze.py` → `crosscheck/panj_amu_domain_share_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: approximate domain only |
+| 10 | §4.4 | Irrigated proxy 4,050 km²; 2,921–5,218 km²; +6.9%/decade (p = 0.12); +15.0%/decade (p = 0.002); MODIS cropland −28%/decade treated as artefact | [OA] | **E06**: `src/addon_afghan_use.py`, `src/addon_gee.py` → `addon/afghan_irrigated_proxy_trend.csv`, `afghan_cropland_series.csv`, `afghan_use_vs_contribution.csv` → `logs/addon_gee_cropland_run1.txt`, `addon_gee_cropland_run2.txt`, `addon_run_log.md` → MODIS MOD13Q1 V061 composites (Didan, 2021) → gauge/check: compared with 385,000 ha (Ahmad & Wasiq, 2004); no field validation |
+| 11 | §4.4 | Use 2.1–5.3 km³/yr = 9.4–26.8% of corrected generation (Table 6); arithmetic 2.1/22.31, 5.26/19.62 | [OA] | **E06**: `src/addon_afghan_use.py`, `src/addon_gee.py` → `addon/afghan_irrigated_proxy_trend.csv`, `afghan_cropland_series.csv`, `afghan_use_vs_contribution.csv` → `logs/addon_gee_cropland_run1.txt`, `addon_gee_cropland_run2.txt`, `addon_run_log.md` → MODIS MOD13Q1 V061 composites (Didan, 2021) → gauge/check: compared with 385,000 ha (Ahmad & Wasiq, 2004); no field validation<br>**E03**: `src/crosscheck_analyze.py` → `crosscheck/reconciliation_screening.csv`, `afghan_share_ranges_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: Variants A and B against the gauge ratios of E02 |
+| 12 | §4.5 | Allocation scenarios Table 7; Monte Carlo 14.37% and 16.54% (N = 20,000, seed 20261206); OAT 3.30/6.96/32.91%; equal-weights shift 1.7–2.5 points; status quo 3.30% = 2.1 of 63.6 km³ (2.59 km³ of the 78.46 pool) | [OA] | **E07**: `src/fairshare_t33.py` → `addon/fairshare_t33_scenarios.csv`, `fairshare_t33_montecarlo_summary.csv`, `fairshare_t33_oat_sensitivity.csv`, `fairshare_inputs.csv` → `logs/fairshare_t33_run1.txt` → none → gauge/check: inputs traced to sources in `fairshare_inputs.csv` |
+| 13 | §4.6 | Canal-like signature 18.5/80/134.5/190.5/188.5 km; water to km 70, max 68 km, 14 km 2026Q3; first water 2022Q3; placebo 0–2.75 km | [OA] | **E08**: `src/qosh_tepa_route.py`, `qosh_tepa_progress.py`, `qosh_tepa_analyze_progress.py` → `qosh_tepa/progress_by_year_narrow_screening.csv`, `water_by_quarter_narrow_screening.csv`, `progress_flag_fraction_by_10km_segment_screening.csv` → `logs/qosh_tepa_run_log.md` → `maps/qosh_tepa/qt_construction_water_timeline.png`, `qt_route_overview_2025.png` → gauge/check: placebo lines; Crosslin (2025) lengths |
+| 14 | §4.6 | Spill-site open water 3.01/2.05/6.33/7.94 km² (10 Nov 2023 to 9 Jan 2024); none on 1, 11, 16 Oct 2023 | [OA] | **E09**: `src/qosh_tepa_spill_site.py`, `qosh_tepa_seepage.py` → `qosh_tepa/spill_site_scene_water_screening.csv`, `spill_site_monthly_water_screening.csv`, `panel_scene_ids_screening.csv` → `logs/qosh_tepa_run_log.md` → Table A4; `maps/qosh_tepa/qt_before_after_panels.png` → gauge/check: reported flooded area (Uzbekcosmos Agency, 2023), not comparable |
+| 15 | §4.6 | New green land 162 (122–178) km² 2025, 191 km² 2026; 0.09–0.55 km³/yr = 0.17–1.03% of 53.4 km³/yr; 54 cases 0.05–1.03 (0.09–1.9%); 0.1–0.8% of corrected generation | [OA] | **E10**: `src/qosh_tepa_cropland.py`, `qosh_tepa_cropland_summary.py`, `qosh_tepa_landsat.py` → `qosh_tepa/command_area_summary_screening.csv`, `command_area_greenness_screening.csv`, `landsat_summer_green_screening.csv`, `wateruse_screening.csv` → `logs/qosh_tepa_run_log.md` → `maps/qosh_tepa/qt_greenness_change_chart.png`, `qt_new_summer_green_2025.png`, `qt_landsat_summer_green_2013_2026.png` → gauge/check: north-of-canal control strip; Landsat 8/9 repeat |
+| 16 | §4.6 | Offsets, Table 8; lining saving 1.56–3.19; 12.9–23.0 and 14.9–27.5 points; 55/35/1/0 of 324 | [OA] | **E11**: `src/addon_qosh_offset.py`, `data/processed/efficiency/scenario_calc.py` → `addon/qosh_offset_scenarios.csv`, `qosh_offset_required_gain.csv`, `efficiency/efficiency_scenarios.csv` → `logs/addon_run_log.md` → none → gauge/check: assumptions only; no gauge check possible |
+| 17 | §4.7 | Canal losses 3.47 + 0.78 + 0.46 = 4.71 km³/yr; Karakum 33.7% of 10.29; intake 39.5 km³/yr (Table 9); 2.6–4.7 km³/yr basin-scale at f = 0.4 | [OA] (transcribed from Sorokin, 2016) | **E12**: hand transcription → `efficiency/efficiency_figures.csv` → none → none → gauge/check: sum checked against Sorokin (2016) Tables 1.8–1.10: 3.468 + 0.783 + 0.461 = 4.712<br>**E11**: `src/addon_qosh_offset.py`, `data/processed/efficiency/scenario_calc.py` → `addon/qosh_offset_scenarios.csv`, `qosh_offset_required_gain.csv`, `efficiency/efficiency_scenarios.csv` → `logs/addon_run_log.md` → none → gauge/check: assumptions only; no gauge check possible |
+| 18 | §4.8 | Population 4.61 → 8.72 M; IPC totals summed 5.22 M (37.3%), 6.38 M (45.6%) | [OA] | **E13**: `src/addon_climate_need.py`, `src/addon_gee.py` → `addon/need_vulnerability.csv`, `population_basin.csv`, `ipc_north_afghanistan.csv`, `spi_drought_frequency.csv` → `logs/addon_climate_need_run1.txt`, `addon_gee_population_run1.txt` to `run4.txt` → none → gauge/check: IPC totals summed from the published domain tables |
+| 19 | §4.8 | Per-resident: 1,814–2,062 m³ (corrected); 1,082 (FAO-based); 194 (Protocol 566 ASSUMED use); 194–490; limits 3,841/1,824/1,390; FAO-based generation 119/290/8,698 | [OA] | **E13**: `src/addon_climate_need.py`, `src/addon_gee.py` → `addon/need_vulnerability.csv`, `population_basin.csv`, `ipc_north_afghanistan.csv`, `spi_drought_frequency.csv` → `logs/addon_climate_need_run1.txt`, `addon_gee_population_run1.txt` to `run4.txt` → none → gauge/check: IPC totals summed from the published domain tables |
+| 20 | §4.8 | SPI-12 26.3/4.6/12.5/25.3%; ratio 5.7; others 25.7–32.0% | [OA] | **E13**: `src/addon_climate_need.py`, `src/addon_gee.py` → `addon/need_vulnerability.csv`, `population_basin.csv`, `ipc_north_afghanistan.csv`, `spi_drought_frequency.csv` → `logs/addon_climate_need_run1.txt`, `addon_gee_population_run1.txt` to `run4.txt` → none → gauge/check: IPC totals summed from the published domain tables |
+| 21 | §4.9 | Trends, Table 10 (Kerki −11.5%/decade 1936–85, 53.4 km³/yr) | [OA] | **E14**: `src/addon_trends_gauges.py` → `addon/gauge_trends.csv`, `gauge_annual_series.csv`, `climate_trends.csv` → `logs/addon_run_log.md` → none → gauge/check: Mann–Kendall with Sen slope on gauge series |
+| 22 | §4.10 | Glacier area 9,737 km² (69.4/24.5/5.8/0.2%); mass loss 1.232 km³ w.e./yr = 1.56–1.79% of corrected generation, 2.3% of observed Kerki mean; Tajik 0.778 (63.2%), Afghan 0.382 (31.0%); decades 0.68 → 1.79; error ±0.057/±1.36; largest glacier 11.4% | [OA] | **E15**: `src/glacier_by_country.py`, `src/glacier_compare_runoff.py` → `glacier/glacier_kerki_country_summary.csv`, `glacier_kerki_rgi6_hugonnet_per_glacier.csv` → not saved → none → gauge/check: RGI 7.0 area cross-check (`glacier_kerki_rgi7_area_per_glacier.csv`); no flow gauge |
+| 23 | §4.11 | 9 km³ trace; 1946 and 1958 texts contain no quantity | [OA] (texts read in full; see rows below) | **E16**: document reading → `addon/nine_km3_claim_verification.csv` → none → none → gauge/check: treaty texts read in full; 1958 protocol text not found |
+| 24 | §1, §7 | Novelty claim: "to our knowledge… first open, code-published country attribution…" | [OA] (supporting search record: `logs/rem11_search_log.md`; Scite, OpenAlex and web search, not Scopus or Web of Science) | **E03**: `src/crosscheck_analyze.py` → `crosscheck/reconciliation_screening.csv`, `afghan_share_ranges_screening.csv` → `logs/crosscheck_analyze_run2.txt` → none → gauge/check: Variants A and B against the gauge ratios of E02 |
+| 25 | §1 | FAO 11.7 of 78.46 km³ (14.9%); text does not state the bank split | FAO (2012) pp. 5–6, Table 3 [R] re-opened | n/a (external source) |
+| 26 | §1 | SIC ICWC 13–15% | Faizee, Faqiryar, et al. (2026), quoting SIC ICWC [R] Faizee; SIC ICWC original not seen [S] | n/a (external source) |
+| 27 | §1 | "approximately 25 to 30 percent" | Nathan Associates & Louis Berger (1992) [R] re-checked today | n/a (external source) |
+| 28 | §1 | Klemm & Shobair: 22 of 80 km³ (27.5%); Afghan use about 7% of basin use | Klemm & Shobair (2010) [R] re-checked today | n/a (external source) |
+| 29 | §1 | Karim et al.: 16.0 of 42.7 km³ (37.5%), 2008–2020 | Karim et al. (2024) [R] | n/a (external source) |
+| 30 | §4.3 | Ahmad & Wasiq: about 12 and 17 km³ of 75; 2.5 (1965), 5.0 km³ (1980s); 385,000 ha; 5,200 and 13,000 m³/ha; 9 bcm total northern use; no allocation agreements | Ahmad & Wasiq (2004) [R] | n/a (external source) |
+| 31 | §4.3 | Afghan government about 30% | Faizee, Faqiryar, et al. (2026), citing Vinokurov et al. [S] Vinokurov not opened; attributed in text to Faizee | n/a (external source) |
+| 32 | §3.5, 4.4 | Protocol 566 limits; assumed Afghan use 2.1 km³/yr; 61.5 + 2.1 = 63.6; CFTNI 2.5 km³/yr; 22%/8% seepage; 6.37 and 13.02 km³/yr; 18% Karakum loss | Kuchins et al. (2024) [R]; Protocol 566 text and AACS (2019) study not opened [S] | n/a (external source) |
+| 33 | §4.6 | Canal 206 km Dec 2024; 230 km Mar 2025; lake about 10 km long | Crosslin (2025) [R] re-checked today | n/a (external source) |
+| 34 | §4.6 | Barriers removed 10 Oct 2023; leak 30 m at km 75.6 on 4 Nov 2023; 19.5, 23.8, 30.3 km²; groundwater conclusion; Afghan engineers; Rivers Without Borders | Uzbekcosmos Agency (2023) [R] re-read today (interested party; both views reported) | n/a (external source) |
+| 35 | §4.6 | Evidence insufficient for any definite conclusion on the cause | Eurasianet (2024) [R] re-read today; author not named on the page | n/a (external source) |
+| 36 | §4.6 | "As of February 2026, no water diversion has yet occurred"; 7.1 km³/yr excludes canal losses; canal unlined | Faizee, Faqiryar, et al. (2026) [R] | n/a (external source) |
+| 37 | §4.6 | Design range 6–13 km³/yr; Overland "about 20%" | Overland et al. (2025); Kuchins et al. (2024) [R] abstract level for Overland | n/a (external source) |
+| 38 | §4.6 | 10 km³ case | news and policy range; no primary source identified [S] labelled as such in Table 8 | n/a (external source) |
+| 39 | §4.7 | Intake 19.7 + 19.8 km³/yr; canal losses Tables 1.8–1.10; reservoirs 0.63 | Sorokin (2016) [R] PEER tables re-checked | n/a (external source) |
+| 40 | §4.7 | Karakum "now only delivers half"; 60% conveyance; saving 3,610 → 3,070 Mm³ (539.8 Mm³) | World Bank (2025) paras 8 and 41 [R] re-checked today | n/a (external source) |
+| 41 | §3.6, 4.7 | Basin-scale savings about 60% lower than farm-level | Törnqvist & Jarsjö (2012) [E] abstract only | n/a (external source) |
+| 42 | §4.8 | IPC totals 28%/36% national; 27.8% undernourishment | IPC (2025); World Bank (2026) [R] | n/a (external source) |
+| 43 | §4.9 | Nurek filling began 1972 | Great Soviet Encyclopedia (1979) [R] web entry (reprinted by The Free Dictionary) | n/a (external source) |
+| 44 | §4.10 | Glacier melt 4.4% of Amu runoff; area 268,280 km²; projections +19.6, +24.3, −27.2, −23.4% | Khanal et al. (2021) Table 4 [R] re-checked today | n/a (external source) |
+| 45 | §4.10 | RGI 6.0 outlines; Hugonnet per-glacier rates | RGI Consortium (2017); Hugonnet et al. (2021) [R] data (DOIs verified with Scite) | n/a (external source) |
+| 46 | §2.2 | ICWC founded Feb 1992 by five states; SPECA membership | Ziganshina (2025) [R] | n/a (external source) |
+| 47 | §2.2 | IFAS early 1990s; UNRCCA observer status before 2021 | Faizee, Forss, et al. (2026) [R] | n/a (external source) |
+| 48 | §2.2 | Afghanistan not in the two convention lists; Uzbekistan in both; Turkmenistan in UNECE | United Nations Treaty Collection (2026a, 2026b) [R] lists opened 7 Dec 2026 | n/a (external source) |
+| 49 | §2.2 | "Afghanistan is not included in this action…" (p. 5, note 1) | European Commission (2023) [R] verbatim, re-checked today | n/a (external source) |
+| 50 | §2.2 | GEF 10714 concept approved 11 Dec 2020; cancelled 14 Jun 2023; no reason given | Global Environment Facility (n.d.) [R] page opened 7 Dec 2026 | n/a (external source) |
+| 51 | §2.2 | Allocations calculated on a total including 11.7 km³ from Afghanistan | FAO (2012) [R] | n/a (external source) |
+| 52 | §4.11 | 1946 Agreement: Kushka and Murghab only; no quantity | Frontier Agreement (1946) UNTS 31 No. 476 [R] EN and RU texts | n/a (external source) |
+| 53 | §4.11 | 1958 Treaty Arts 8 and 16 | Treaty concerning the regime… (1958) UNTS No. 4655 [R] | n/a (external source) |
+| 54 | §4.11 | 25 June 1958 protocol | cited by Ahmad & Wasiq (2004) [S] text not located | n/a (external source) |
+| 55 | §4.11 | Votrin (2003) as the earliest source of 9 km³; 1977 offer of 6 vs 9 | Favre & Kamal (2004); Zonn et al. (2018); Ilkhamov (2023) [R] for the citing documents; Votrin thesis not opened (host returned an error) | n/a (external source) |
+| 56 | §2.2 | Reasons for exclusion listed in the literature | Horsman (2008); Kamil (2021); Wegerich (2008) [R] Horsman; [E] Kamil and Wegerich (abstract level) | n/a (external source) |
+| 57 | §3.5, 4.5 | Method style and range reporting | Gari et al. (2020, 2023) [E] abstract level | n/a (external source) |
+| 58 | §3.7 | SPI definition | McKee et al. (1993) [S] not opened | n/a (external source) |
+| 59 | §3.6 | Sentinel-2, GEE, MNDWI | Drusch et al. (2012); Gorelick et al. (2017); Xu (2006) [E] DOIs verified with Scite | n/a (external source) |
