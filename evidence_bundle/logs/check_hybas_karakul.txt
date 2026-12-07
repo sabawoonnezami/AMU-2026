@@ -1,0 +1,10 @@
+{'HYBAS_ID': 4080051940.0, 'NEXT_DOWN': 4080545690.0, 'NEXT_SINK': 4080051940.0, 'MAIN_BAS': 4080050220.0, 'UP_AREA': 4460.3, 'SUB_AREA': 85.3, 'ENDO': 2.0, 'ORDER': 2.0, 'DIST_SINK': 0.0, 'DIST_MAIN': 1616.9}
+NEXT_DOWN row: {'HYBAS_ID': 4080545690, 'NEXT_DOWN': 4080549620, 'NEXT_SINK': 4080050220, 'MAIN_BAS': 4080050220, 'ENDO': 1, 'ORDER': 1} bounds (68.32083333333335, 37.032766045464435, 68.91723395453562, 37.4416666666667)
+polygons upstream of Karakul sink incl itself: 8 area 4460.1
+their MAIN_BAS {4080050220: 8}
+all upstream 467  MAIN_BAS counts {4080050220: 467}
+NEXT_SINK of oid 4080050220 ENDO of upstream except karakul: {1: 459}
+MAIN_BAS filter rows 984  contains all upstream except Karakul? True  contains karakul? True
+Area (SUB_AREA sum) of upstream excluding Karakul: 285858.6  vs UP_AREA 285860.8
+
+V2 RULE: prefilter rows 965  traversed 459  area 285858.6  equals full-karakul set? True

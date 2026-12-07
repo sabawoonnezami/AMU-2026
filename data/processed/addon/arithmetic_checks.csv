@@ -1,0 +1,21 @@
+check_id,description,computed,quoted,tolerance,result,inputs
+A1,"Qosh Tepa implied use, lower bound as % of Kerki mean flow",0.1685,0.17,0.005,AGREES,quoted 0.09 km3; denominator 53.4 (draft)
+A2,"Qosh Tepa implied use, upper bound as % of Kerki mean flow",1.0300,1.03,0.005,AGREES,quoted 0.55 km3; denominator 53.4 (draft)
+A3,Qosh Tepa 54-case maximum as % of Kerki mean flow,1.9245,1.9,0.05,AGREES,wateruse_screening.csv maximum 1.0277 km3
+A4,Qosh Tepa 54-case case count,54.0000,54,0,AGREES,wateruse_screening.csv rows
+B1,"Afghan generation, S1 maximum (km3/yr)",22.3060,22.31,0.005,AGREES,reconciliation_screening.csv
+B2,"Afghan generation, S1 minimum (km3/yr)",19.6217,19.62,0.005,AGREES,reconciliation_screening.csv
+B3,Use 2.1 km3 (Protocol 566 assumption) as % of the highest generation estimate,9.4145,9.4,0.05,AGREES,published input 2.1; reconciliation_screening.csv
+B4,Satellite-proxy upper use 5.26 km3 as % of the lowest generation estimate,26.8071,26.8,0.05,AGREES,"afghan_use_vs_contribution.csv (405 kha x 13,000 m3/ha = 5.26)"
+B5,Lower bound of use range plus lowest allocation sum: 2.1 + 6 km3,8.1000,8.1,0.005,AGREES,published inputs
+B6,Upper bound: 5.3 + 10 km3,15.3000,15.3,0.005,AGREES,published inputs
+B7,8.1 km3 as % of the highest generation estimate,36.3131,36,0.5,AGREES,derived above
+B8,15.3 km3 as % of the lowest generation estimate,77.9749,78,0.5,AGREES,derived above
+C1,FAO 11.7 km3 per Afghan basin resident (m3),1081.5997,1082,0.5,AGREES,need_vulnerability.csv population 10817311
+C2,Lowest generation estimate per resident (m3),1813.9166,1814,0.5,AGREES,population 10817311
+C3,Highest generation estimate per resident (m3),2062.0651,2062,0.5,AGREES,population 10817311
+C4,Use 5.3 km3 per resident (m3),489.9554,490,0.5,AGREES,population 10817311
+D1,Downstream canal losses: Karakum 3.47 + Karshi 0.78 + Amu-Bukhara 0.46 (km3/yr),4.7100,4.7,0.05,AGREES,values as stated in the evidence register; efficiency review
+E1,"Glacier mass loss as % of screening runoff, Kerki catchment (ERA5-Land basis; the papers quote about 1.6%)",1.5500,1.6,0.06,AGREES,glacier_imbalance_vs_screening_runoff.csv
+E2,Same ratio on the TerraClimate basis (for information; the papers quote the ERA5-Land value),2.1000,1.6 (ERA5-Land),,INFO,glacier_imbalance_vs_screening_runoff.csv
+F1,"Offset: required gain range, 6.37 km3 case (all scenario rows that are reachable)",8.2-31.4,12.9-23.0,,SEE NOTE,qosh_offset_required_gain.csv; the quoted range may refer to a defined subset of rows

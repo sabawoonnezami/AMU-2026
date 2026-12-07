@@ -1,0 +1,22 @@
+bundle_arithmetic_checks.py output (inputs: committed data/processed files)
+A1       AGREES    computed 0.1685     quoted 0.17      Qosh Tepa implied use, lower bound as % of Kerki mean flow
+A2       AGREES    computed 1.0300     quoted 1.03      Qosh Tepa implied use, upper bound as % of Kerki mean flow
+A3       AGREES    computed 1.9245     quoted 1.9       Qosh Tepa 54-case maximum as % of Kerki mean flow
+A4       AGREES    computed 54.0000    quoted 54        Qosh Tepa 54-case case count
+B1       AGREES    computed 22.3060    quoted 22.31     Afghan generation, S1 maximum (km3/yr)
+B2       AGREES    computed 19.6217    quoted 19.62     Afghan generation, S1 minimum (km3/yr)
+B3       AGREES    computed 9.4145     quoted 9.4       Use 2.1 km3 (Protocol 566 assumption) as % of the highest generation estimate
+B4       AGREES    computed 26.8071    quoted 26.8      Satellite-proxy upper use 5.26 km3 as % of the lowest generation estimate
+B5       AGREES    computed 8.1000     quoted 8.1       Lower bound of use range plus lowest allocation sum: 2.1 + 6 km3
+B6       AGREES    computed 15.3000    quoted 15.3      Upper bound: 5.3 + 10 km3
+B7       AGREES    computed 36.3131    quoted 36        8.1 km3 as % of the highest generation estimate
+B8       AGREES    computed 77.9749    quoted 78        15.3 km3 as % of the lowest generation estimate
+C1       AGREES    computed 1081.5997  quoted 1082      FAO 11.7 km3 per Afghan basin resident (m3)
+C2       AGREES    computed 1813.9166  quoted 1814      Lowest generation estimate per resident (m3)
+C3       AGREES    computed 2062.0651  quoted 2062      Highest generation estimate per resident (m3)
+C4       AGREES    computed 489.9554   quoted 490       Use 5.3 km3 per resident (m3)
+D1       AGREES    computed 4.7100     quoted 4.7       Downstream canal losses: Karakum 3.47 + Karshi 0.78 + Amu-Bukhara 0.46 (km3/yr)
+E1       AGREES    computed 1.5500     quoted 1.6       Glacier mass loss as % of screening runoff, Kerki catchment (ERA5-Land basis; the papers quote about 1.6%)
+E2       INFO      computed 2.1000     quoted 1.6 (ERA5-Land) Same ratio on the TerraClimate basis (for information; the papers quote the ERA5-Land value)
+F1       SEE NOTE  computed 8.2-31.4   quoted 12.9-23.0 Offset: required gain range, 6.37 km3 case (all scenario rows that are reachable)
+20 checks; 18 agree; 2 for information or note

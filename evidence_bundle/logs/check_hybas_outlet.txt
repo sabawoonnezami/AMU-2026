@@ -1,0 +1,33 @@
+/workspace/AMU-2026/src/check_hybas_outlet.py:36: UserWarning: Geometry is in a geographic CRS. Results from 'centroid' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
+
+  cen['d']=cen.geometry.centroid.distance(Point(65.22,37.84))
+/workspace/AMU-2026/src/check_hybas_outlet.py:36: UserWarning: Geometry is in a geographic CRS. Results from 'distance' are likely incorrect. Use 'GeoSeries.to_crs()' to re-project geometries to a projected CRS before this operation.
+
+  cen['d']=cen.geometry.centroid.distance(Point(65.22,37.84))
+rows 28907 cols ['HYBAS_ID', 'NEXT_DOWN', 'NEXT_SINK', 'MAIN_BAS', 'DIST_SINK', 'DIST_MAIN', 'SUB_AREA', 'UP_AREA', 'PFAF_ID', 'ENDO', 'COAST', 'ORDER', 'SORT', 'geometry'] crs EPSG:4326
+polygons intersecting rectangle [55,32,80,43]: 2560
+
+point (65.22,37.84): polygons containing = 1
+         HYBAS_ID   NEXT_DOWN    MAIN_BAS  SUB_AREA   UP_AREA  ORDER  ENDO  DIST_MAIN   PFAF_ID
+22046  4080517910  4080513510  4080050220    1159.5  285860.8      1     1     1207.7  46173070
+
+upstream of 4080517910 : polygons 467 SUB_AREA sum km2 290319.0 UP_AREA field 285860.8
+ bbox of upstream [65.042 34.483 75.154 39.863]  all within rectangle?  True  polys intersecting rect 467
+ MAIN_BAS values [4080050220]  ENDO {1: 466, 2: 1}
+ ORDER dist {1: 58, 2: 177, 3: 167, 4: 57, 5: 8}
+
+nearest ORDER=1 mainstem polygons to Kerki point (same MAIN_BAS):
+         HYBAS_ID   NEXT_DOWN  SUB_AREA   UP_AREA  DIST_MAIN
+22046  4080517910  4080513510    1159.5  285860.8     1207.7
+22037  4080513510  4080512340     644.0  287671.5     1179.5
+22054  4080523200  4080517910    2390.5  281932.2     1236.1
+22028  4080512340  4080496830     586.7  289572.3     1161.3
+22078  4080531200  4080523200     266.5  255203.5     1298.4
+22091  4080532230  4080531200      63.3  253398.5     1306.6
+(65.19, 37.83) [[4080517910.0, 285860.8, 1.0]]
+(65.25, 37.85) [[4080523030.0, 2769.6, 2.0]]
+(65.15, 37.8) [[4080496830.0, 298325.9, 1.0]]
+(65.22, 37.9) [[4080517910.0, 285860.8, 1.0]]
+(65.22, 37.78) [[4080523200.0, 281932.2, 1.0]]
+
+Main basin rows (MAIN_BAS) of Kerki polygon: count 984

@@ -1,0 +1,110 @@
+2026-12-06 22:30:50 ERA5-Land last image 2026-10-01 native ee.Projection({
+  "functionInvocationValue": {
+    "functionName": "Image.projection",
+    "arguments": {
+      "image": {
+        "functionInvocationValue": {
+          "functionName": "Collection.first",
+          "arguments": {
+            "collection": {
+              "functionInvocationValue": {
+                "functionName": "Collection.map",
+                "arguments": {
+                  "baseAlgorithm": {
+                    "functionDefinitionValue": {
+                      "argumentNames": [
+                        "_MAPPING_VAR_0_0"
+                      ],
+                      "body": {
+                        "functionInvocationValue": {
+                          "functionName": "Image.select",
+                          "arguments": {
+                            "bandSelectors": {
+                              "constantValue": [
+                                "runoff_sum"
+                              ]
+                            },
+                            "input": {
+                              "argumentReference": "_MAPPING_VAR_0_0"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "collection": {
+                    "functionInvocationValue": {
+                      "functionName": "ImageCollection.load",
+                      "arguments": {
+                        "id": {
+                          "constantValue": "ECMWF/ERA5_LAND/MONTHLY_AGGR"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}) {'type': 'Projection', 'crs': 'EPSG:4326', 'transform': [0.1, 0, -180.05, 0, -0.1, 90.05]}
+2026-12-06 22:30:50 TerraClimate last image 2024-12-01 native ee.Projection({
+  "functionInvocationValue": {
+    "functionName": "Image.projection",
+    "arguments": {
+      "image": {
+        "functionInvocationValue": {
+          "functionName": "Collection.first",
+          "arguments": {
+            "collection": {
+              "functionInvocationValue": {
+                "functionName": "Collection.map",
+                "arguments": {
+                  "baseAlgorithm": {
+                    "functionDefinitionValue": {
+                      "argumentNames": [
+                        "_MAPPING_VAR_0_0"
+                      ],
+                      "body": {
+                        "functionInvocationValue": {
+                          "functionName": "Image.select",
+                          "arguments": {
+                            "bandSelectors": {
+                              "constantValue": [
+                                "ro"
+                              ]
+                            },
+                            "input": {
+                              "argumentReference": "_MAPPING_VAR_0_0"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "collection": {
+                    "functionInvocationValue": {
+                      "functionName": "ImageCollection.load",
+                      "arguments": {
+                        "id": {
+                          "constantValue": "IDAHO_EPSCOR/TERRACLIMATE"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}) {'type': 'Projection', 'wkt': 'GEOGCS["unknown", \n  DATUM["unknown", \n    SPHEROID["Spheroid", 6378137.0, 298.257223563]], \n  PRIMEM["Greenwich", 0.0], \n  UNIT["degree", 0.017453292519943295], \n  AXIS["Longitude", EAST], \n  AXIS["Latitude", NORTH]]', 'transform': [0.041666666666666664, 0, -180, 0, -0.041666666666666664, 90]}
+2026-12-06 22:30:50 jobs to run: 3
+2026-12-06 22:31:40 TerraClimate 2022: 12 images, 360 rows, 49.8 s
+2026-12-06 22:31:40 TerraClimate 2023: 12 images, 360 rows, 31.0 s
+2026-12-06 22:31:40 TerraClimate 2024: 12 images, 360 rows, 38.6 s

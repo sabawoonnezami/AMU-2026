@@ -1,0 +1,100 @@
+/workspace/AMU-2026/src/inspect_gpkg.py:6: Pandas4Warning: 'bool' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  g['has_ts']=g['has_ts'].fillna(False).astype(bool) if g['has_ts'].dtype!=bool else g['has_ts']
+gauges rows 297 unique CODE 295 | basins rows 295 unique CODE 295
+duplicated gauge CODEs:
+      CODE           NAME_ENG        RIVER COUNTRY    BASIN        LON        LAT
+98   16070  Small Naryn-Mouth  Small Naryn     KYG    NARYN  76.423698  41.497440
+99   16070  Small Naryn-Mouth  Small Naryn     KYG    NARYN  76.423698  41.497440
+170  17050      Gunt - Khorog         Gunt     TAJ  PYANDZH  71.558719  37.492292
+171  17050      Gunt - Khorog         Gunt     TAJ  PYANDZH  71.558719  37.492292
+gauges w/o basin polygon: Empty DataFrame
+Columns: [CODE, NAME_ENG, RIVER, COUNTRY, BASIN]
+Index: []
+gauges COUNTRY NaN:
+      CODE                          NAME_ENG      RIVER      BASIN        LON        LAT
+120  16133               Kulduk - Cary-Bulak     Kulduk  SYR_DARYA  73.592679  40.789660
+165  16936      Inflow to Toktogul reservoir      Naryn      NARYN  72.637274  41.663102
+248  17461  Inflow to Rovatkhodzha hydrowork  Zeravshan  ZERAFSHAN  67.408471  39.538523
+has_ts counts {False: 161, True: 136}
+gauges by REGION (via basins.CODE join):
+{'AMU_DARYA': 122, 'SYR_DARYA': 115, 'ISSYKUL': 22, 'MURGHAB_HARIRUD': 19, 'CHU_TALAS': 19}
+BASIN x REGION
+REGION        AMU_DARYA  CHU_TALAS  ISSYKUL  MURGHAB_HARIRUD  SYR_DARYA
+BASIN                                                                  
+AKHANGARAN            0          0        0                0          6
+ARYS                  0          0        0                0          6
+BALKH                 4          0        0                0          0
+CHIRCHIK              0          0        0                0         17
+CHU                   0          9        0                0          0
+HARIRUD               0          0        0               12          0
+ISSYKUL               0          0       22                0          0
+KHULM                 2          0        0                0          0
+KOFARNIKHAN          18          0        0                0          0
+KOKCHA                6          0        0                0          0
+KUNDUZ               15          0        0                0          0
+MURGHAB               0          0        0                7          0
+NARYN                 0          0        0                0         41
+PYANDZH              27          0        0                0          0
+QASHQADARYA           7          0        0                0          0
+SHIRINTAGAB           7          0        0                0          0
+SURKHANDARYA          3          0        0                0          0
+SYR_DARYA             0          0        0                0         45
+TALAS                 0         10        0                0          0
+VAKSH                19          0        0                0          0
+ZERAFSHAN            14          0        0                0          0
+ts distinct CODE strings 136 distinct base codes 134
+ts CODE not in gauges.CODE: ['16070d', '16070m', '17050d', '17050m']
+ts base not in gauges.CODE: []
+ts resolution counts {'decade': 153771, 'day': 81872, 'month': 8989} | date 1910-01-25 2021-06-25 | value NaN 2364 neg 0
+
+AMU_DARYA region: gauge rows 122 unique codes 121
+ by COUNTRY {'TAJ': 75, 'AFG': 34, 'UZB': 11, nan: 1, 'KYG': 1}
+ by BASIN {'PYANDZH': 27, 'VAKSH': 19, 'KOFARNIKHAN': 18, 'KUNDUZ': 15, 'ZERAFSHAN': 14, 'SHIRINTAGAB': 7, 'QASHQADARYA': 7, 'KOKCHA': 6, 'BALKH': 4, 'SURKHANDARYA': 3, 'KHULM': 2}
+ has_ts gauge rows 57
+ ts distinct base codes in AMU_DARYA 56 rows 50160 by res {'decade': 22, 'month': 35}
+ ts distinct CODE strings 57
+ ts base codes outside AMU_DARYA 78
+
+name-matched gauges:
+            CODE                          NAME_ENG        RIVER COUNTRY    BASIN        LON        LAT    q_m3s  has_ts    ts_start      ts_end
+1    15-0.000-1M         Kokcha River at Khojaghar       Kokcha     AFG   KOKCHA  69.469752  37.085406   198.00    True  1964-05-15  1978-12-15
+2    15-0.000-3M          Kokcha River near Keshem       Kokcha     AFG   KOKCHA  70.047445  36.958219   160.00    True  1971-01-15  1978-12-15
+3    15-0.000-6M            Kokcha River near Jurm       Kokcha     AFG   KOKCHA  70.856471  36.925792    74.10    True  1971-01-15  1978-12-15
+7    14-0.000-1M       Kunduz River at Kulukh Tepa       Kunduz     AFG   KUNDUZ  68.300523  36.984216   106.00    True  1966-01-15  1978-12-15
+8    14-0.000-2M         Kunduz River at Char Dara       Kunduz     AFG   KUNDUZ  68.824793  36.701284    53.40    True  1964-09-15  1978-12-15
+9    14-0.000-3M            Kunduz River at Gerdab       Kunduz     AFG   KUNDUZ  68.863456  36.361464    65.50    True  1964-05-15  1978-12-15
+10   14-0.000-4M           Kunduz River at Baghlan       Kunduz     AFG   KUNDUZ  68.676055  36.125798    55.00    True  1968-05-15  1978-12-15
+11   14-0.000-5S      Kunduz River at Pul-i-Khumri       Kunduz     AFG   KUNDUZ  68.715654  35.930254    63.60    True  1960-01-15  1968-12-15
+12   14-0.000-6M  Kunduz River at Pul-i-Konda Sang       Kunduz     AFG   KUNDUZ  68.600945  35.592720    32.00    True  1968-01-15  1978-12-15
+13   14-0.000-8M      Kunduz River at Dash-i-Safed       Kunduz     AFG   KUNDUZ  67.916070  35.299987    10.50    True  1968-01-15  1978-12-15
+14   14-1.R00-2A     Taloqan River at Pul-i-Chugha      Taloqan     AFG   KUNDUZ  69.197669  36.729195    65.10    True  1960-05-15  1978-12-15
+22    8-0.000-2M   Hari Rud River at Pul-i-Hashimi     Hari Rud     AFG  HARIRUD  61.935466  34.344565    32.40    True  1973-01-15  1978-12-15
+23    8-0.000-3S        Hari Rud at Pul-i-Pashtoon     Hari Rud     AFG  HARIRUD  62.218529  34.276993    35.00    True  1963-04-15  1977-12-15
+44   13-0.000-1M            Tangi Tashqurghan Gaue        Khulm     AFG    KHULM  67.692450  36.666289     2.42    True  1969-03-15  1978-12-15
+45   13-0.000-2M                       Sayad Gauge        Khulm     AFG    KHULM  67.768684  36.586873     2.02    True  1964-06-15  1978-12-15
+169        17047            Pyandj -Nizhniy Pyandj       Pyandj     TAJ  PYANDZH  68.600092  37.193937  1010.00    True  1965-01-05  1992-02-25
+170        17050                     Gunt - Khorog         Gunt     TAJ  PYANDZH  71.558719  37.492292    79.00    True  1970-01-05  2007-12-25
+171        17050                     Gunt - Khorog         Gunt     TAJ  PYANDZH  71.558719  37.492292    79.00    True  1940-01-31  2020-12-31
+203        17116             Dashtiguron - 8 March  Dashtiguron     TAJ    VAKSH  69.965971  38.861953     0.93   False         NaN         NaN
+
+nearest 8 gauges to (65.22,37.84):
+            CODE                            NAME_ENG            RIVER COUNTRY         BASIN        LON        LAT  q_m3s  has_ts  dist_km_to_outlet_pt
+232        17275  Kichikuryadarya - kishl.  Gumbulak  Kichikuryadarya     UZB   QASHQADARYA  66.433093  38.450113   1.40    True            126.141751
+233        17279      Uryadarya - kischl.  Bazartepa        Uryadarya     UZB   QASHQADARYA  66.475810  38.539341   4.09    True            134.718083
+36   10-0.000-3M                  Shirin Tagab Gauge     Shirin Tagab     AFG   SHIRINTAGAB  64.889374  36.578167   3.98    True            143.241420
+37   10-1.L00-1T                       Maimana Gague         Mainmana     AFG   SHIRINTAGAB  64.890102  36.522341   2.44    True            149.306408
+33   10-0.000-4M                    Daulatabad Gauge     Shirin Tagab     AFG   SHIRINTAGAB  64.878276  36.450766   2.34    True            157.313932
+227        17223                р. Sherabad - Maidan              NaN     UZB  SURKHANDARYA  67.018306  38.209167   4.56    True            163.191814
+229        17236       Qashqadarya village Chirakchi      Qashqadarya     UZB   QASHQADARYA  66.576960  39.043332  21.40    True            178.629076
+38   11-0.000-4M                       Asiabad Gague         Sare Pul     AFG   SHIRINTAGAB  65.947623  36.199083   7.90    True            193.415374
+
+largest Amu basins by area:
+            CODE    BASIN       area_km2   q_m3s     q_km3a
+168        17047  PYANDZH  121053.511465  1010.0  31.851360
+167        17045  PYANDZH   80180.342405   795.0  25.071120
+166        17043  PYANDZH   64637.484428   476.0  15.011136
+7    14-0.000-1M   KUNDUZ   37636.437668   106.0   3.342816
+245        17459    VAKSH   36525.240815   563.0  17.754768
+176        17062  PYANDZH   32557.146720   133.0   4.194288
+189        17089    VAKSH   30965.295438   640.0  20.183040
+175        17061  PYANDZH   29108.222022    76.4   2.409350

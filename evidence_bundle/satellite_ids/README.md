@@ -1,0 +1,3 @@
+# Satellite scene identifiers
+
+Sentinel-2 (COPERNICUS/S2_SR_HARMONIZED) scene identifiers behind the Qosh Tepa results. `panel_scene_ids_screening.csv` lists the scenes combined into each true-colour panel (three summers, four sites); `spill_site_scene_water_screening.csv` lists the 144 scenes measured around the November 2023 spill, with open-water area; `spill_site_monthly_water_screening.csv` gives monthly values. Scenes are identified by acquisition start, acquisition end and tile (for example `20231110T062101_20231110T062056`, tile T42SUG). Imagery may be retrieved from the Copernicus Data Space or Google Earth Engine by these identifiers.
