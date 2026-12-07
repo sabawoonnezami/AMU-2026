@@ -1134,11 +1134,6 @@ def main():
     # 2. register
     rows, external = build_register()
     for r in rows:
-        if re.search(r'7\.5–18\.8|4\.9–5\.6|1\.8–2\.2', r['claim']):
-            if 'script for the ratio calculation' not in r['missing']:
-                r['missing'].append('script for the ratio calculation')
-            r['chain'] = 'Partial: no ' + ', '.join(r['missing'])
-    for r in rows:
         r['claim'] = britishise(r['claim'])
         r['validation'] = [britishise(v) for v in r['validation']]
     register_files(rows)
