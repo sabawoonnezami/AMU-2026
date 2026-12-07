@@ -31,3 +31,7 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [ ] T27 Quantify the non-draining Afghan area (e.g. Dasht-i-Shortepa) inside the HydroBASINS Kerki catchment
 - [x] T28 Qosh Tepa satellite watch (SCREENING): route trace vs OSM, construction/water timeline 2017-2026, command-area-proxy greening vs 2019-21 baseline, rough implied water use, seepage-relevant evidence (reports/qosh_tepa_satellite_watch.md, logs/qosh_tepa_run_log.md)
 - [ ] T29 Qosh Tepa follow-ups: extend trace the last 10-20 km to Andkhoy; obtain very-high-resolution imagery or design documents to resolve lining; official command-area polygon; annual repeat of src/qosh_tepa_*.py; Sentinel-1 for water under cloud/winter artefacts
+- [x] T30 REM-9 add-on analyses (SCREENING): Afghan use vs contribution, 9 km3 claim check (UNVERIFIED), fair-share multi-criteria scenarios + Monte Carlo/OAT, Qosh Tepa offset, need/vulnerability (GHSL, IPC, WDI, SPI), long-term trends (gauges, ERA5-Land, CHIRPS) - reports/addon_use_fairshare_need_trends.md
+- [ ] T31 Locate the 25 June 1958 USSR-Afghan Amu Darya protocol and Votrin (2003) to close the 9 km3 question (U-29)
+- [ ] T32 Validate the summer-NDVI irrigated proxy with Sentinel-2/Landsat samples and MAIL/FAO irrigated-area statistics (U-30)
+- [ ] T33 Re-run fair-share scenarios with REM-8's corrected contribution range (src/addon_fairshare.py)

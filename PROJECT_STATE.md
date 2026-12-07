@@ -1,5 +1,5 @@
 # PROJECT_STATE - AMU-2026
-Last updated: 2026-12-06 ~23:58 (Europe/London). REM-8 cross-check added (reports/crosscheck_independent.md).
+Last updated: 2026-12-07 ~00:40 (Europe/London). REM-9 add-on analyses added (reports/addon_use_fairshare_need_trends.md); REM-8 cross-check (reports/crosscheck_independent.md).
 
 ## Gates
 | # | Gate | Status | Evidence / next step |
@@ -13,11 +13,11 @@ Last updated: 2026-12-06 ~23:58 (Europe/London). REM-8 cross-check added (report
 | 7 | Glacier-aware hydrological models | Not started | - |
 | 8 | Hydrological calibration | **GROUNDWORK (SCREENING)** - no calibration yet; bias ratios computed as a basis | `data/processed/validation/station_validation_metrics_screening.csv`: ERA5-Land ~0.85-1.26 vs gauges in Tajik/Kyrgyz mountains, TerraClimate 0.33-0.78; Kunduz TC 2.5-3.7x. `reports/validation_screening.md`. REM-8: Kunduz ERA5-L ratios 0.85-1.68 (headwater 1.03, upper basin 1.27, mouth 1.54) -> correction scenarios K1-K3 |
 | 9 | Independent out-of-sample validation | **GROUNDWORK (SCREENING)** - 63 gauges compared (pre-1992 mostly); Kerki 1936-1985 monthly obtained from UNH/NEESPI (not naturalised). No out-of-sample design, no post-2000 main-stem data | `logs/gate7-9_run_log.md`; GRDC request drafted `config/grdc_request_draft.md` (not sent). REM-8: 8 products vs gauges (annual); no new product beats ERA5-Land; FLDAS/GLDAS-2.2 too low (0.05-0.39) |
-| 10 | Statistical uncertainty quantified | Not started | register started in `UNCERTAINTY.md` |
+| 10 | Statistical uncertainty quantified | Not started | register started in `UNCERTAINTY.md`; REM-9 adds trend tests (Mann-Kendall/Sen with autocorrelation correction), Monte Carlo weight sensitivity (U-29..U-36) |
 | 11 | All countries independently investigated and compared | Not started | - |
-| 12 | Historical, legal, political, economic research | Not started | - |
-| 13 | Qosh Tepa engineering assessment | Not started | - |
-| 14 | Equitable allocation scenarios | Not started | - |
+| 12 | Historical, legal, political, economic research | **PARTLY (REM-9)** | 1946/1958 USSR-Afghan texts read: no water quantity; ~9 km3 claim UNVERIFIED (`data/processed/addon/nine_km3_claim_verification.csv`) |
+| 13 | Qosh Tepa engineering assessment | **PARTLY (SCREENING)** | REM-9 offset model: lining saves 1.6-3.2 km3/yr; full offset needs +13-23 pp downstream efficiency (low case), not reachable for 13.02 at f<=0.4 (`data/processed/addon/qosh_offset_*.csv`); see also satellite watch |
+| 14 | Equitable allocation scenarios | **ILLUSTRATIVE (SCREENING, REM-9)** | Afghan share: pure contribution 14.9 % (FAO) / 33.4 % (ERA5-L) / 51.7 % (TC); multi-factor 9.9-29.5 %; Monte Carlo median 16.7 % (5-95 % 11.0-26.2 %); `data/processed/addon/fairshare_*.csv`. Weights not legal; re-run with REM-8 contribution range (T33) |
 | 15 | Independent red-team verification | Not started | needs an audit engine (config/platform_access.md) |
 | 16 | Final reproducible research package | Not started | - |
 

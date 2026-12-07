@@ -1,0 +1,43 @@
+S0a pure contribution (FAO 2012) | topographi | Protocol566  | 14.91 % 11.7 km3
+S0b pure contribution (project ERA5-Land, screening) | topographi | Protocol566  | 33.43 % 26.23 km3
+S0c pure contribution (project TerraClimate, screening) | topographi | Protocol566  | 51.69 % 40.55 km3
+S1a equal weights, 7 factors (FAO contribution) | topographi | Protocol566  | 16.12 % 12.65 km3
+S1a equal weights, 7 factors (FAO contribution) | topographi | alt (AFG use | 14.81 % 11.62 km3
+S1a equal weights, 7 factors (FAO contribution) | Amu-served | Protocol566  | 14.56 % 11.43 km3
+S1b equal weights, 7 factors (ERA5-Land contribution) | topographi | Protocol566  | 18.76 % 14.72 km3
+S1b equal weights, 7 factors (ERA5-Land contribution) | topographi | alt (AFG use | 17.45 % 13.69 km3
+S1b equal weights, 7 factors (ERA5-Land contribution) | Amu-served | Protocol566  | 17.21 % 13.5 km3
+S2 physical-geography emphasis (contribution 0.4, area 0.2, population | topographi | Protocol566  | 16.45 % 12.91 km3
+S2 physical-geography emphasis (contribution 0.4, area 0.2, population | topographi | alt (AFG use | 17.44 % 13.68 km3
+S2 physical-geography emphasis (contribution 0.4, area 0.2, population | Amu-served | Protocol566  | 15.33 % 12.02 km3
+S3 existing-use emphasis (use 0.5, others 0.5/6) FAO | topographi | Protocol566  | 10.78 % 8.46 km3
+S3 existing-use emphasis (use 0.5, others 0.5/6) FAO | topographi | alt (AFG use | 12.06 % 9.47 km3
+S3 existing-use emphasis (use 0.5, others 0.5/6) FAO | Amu-served | Protocol566  | 9.87 % 7.74 km3
+S4 needs emphasis (pop 0.25, need 0.2, alternatives 0.2, dependence 0. | topographi | Protocol566  | 29.01 % 22.76 km3
+S4 needs emphasis (pop 0.25, need 0.2, alternatives 0.2, dependence 0. | topographi | alt (AFG use | 29.5 % 23.15 km3
+S4 needs emphasis (pop 0.25, need 0.2, alternatives 0.2, dependence 0. | Amu-served | Protocol566  | 26.27 % 20.61 km3
+S5a contribution-anchored (contribution 0.5, others 0.5/6) FAO | topographi | Protocol566  | 15.62 % 12.25 km3
+S5a contribution-anchored (contribution 0.5, others 0.5/6) FAO | topographi | alt (AFG use | 14.85 % 11.65 km3
+S5a contribution-anchored (contribution 0.5, others 0.5/6) FAO | Amu-served | Protocol566  | 14.71 % 11.54 km3
+S5b contribution-anchored (contribution 0.5, others 0.5/6) ERA5-Land | topographi | Protocol566  | 24.87 % 19.52 km3
+S5b contribution-anchored (contribution 0.5, others 0.5/6) ERA5-Land | topographi | alt (AFG use | 24.11 % 18.92 km3
+S5b contribution-anchored (contribution 0.5, others 0.5/6) ERA5-Land | Amu-served | Protocol566  | 23.97 % 18.8 km3
+Ref status quo: Protocol 566 limits incl. assumed AFG 2.1 | topographi | Protocol566  | 3.3 % 2.59 km3
+MC {'subset': 'all contribution sources', 'country': 'Afghanistan', 'n': 20000, 'p05': np.float64(11.01), 'p25': np.float64(13.91), 'median': np.float64(16.67), 'p75': np.float64(19.99), 'p95': np.float64(26.2), 'median_km3_of_78_46': np.float64(13.08)}
+MC {'subset': 'contribution_FAO2012', 'country': 'Afghanistan', 'n': 6629, 'p05': np.float64(10.3), 'p25': np.float64(12.59), 'median': np.float64(14.43), 'p75': np.float64(16.62), 'p95': np.float64(20.27), 'median_km3_of_78_46': np.float64(11.32)}
+MC {'subset': 'contribution_ERA5L_kerki', 'country': 'Afghanistan', 'n': 6639, 'p05': np.float64(11.45), 'p25': np.float64(14.57), 'median': np.float64(17.15), 'p75': np.float64(19.91), 'p95': np.float64(24.08), 'median_km3_of_78_46': np.float64(13.46)}
+MC {'subset': 'contribution_TC_kerki', 'country': 'Afghanistan', 'n': 6732, 'p05': np.float64(12.12), 'p25': np.float64(15.89), 'median': np.float64(19.23), 'p75': np.float64(23.2), 'p95': np.float64(29.9), 'median_km3_of_78_46': np.float64(15.09)}
+contribution_FAO2012 {'Afghanistan': 11.7, 'Kyrgyzstan': 1.93, 'Tajikistan': 59.45, 'Turkmenistan': 0.68, 'Uzbekistan': 4.7}
+contribution_ERA5L_kerki {'Afghanistan': 26.499, 'Kyrgyzstan': 2.37, 'Tajikistan': 46.024, 'Turkmenistan': 0.046, 'Uzbekistan': 4.329}
+contribution_TC_kerki {'Afghanistan': 30.244, 'Kyrgyzstan': 1.542, 'Tajikistan': 24.35, 'Turkmenistan': 0.265, 'Uzbekistan': 2.116}
+basin_area_FAO {'Afghanistan': 166000, 'Kyrgyzstan': 7800, 'Tajikistan': 125450, 'Turkmenistan': 359730, 'Uzbekistan': 364630}
+basin_population_GHSL2020 {'Afghanistan': 11022847.75, 'Kyrgyzstan': 33948.314, 'Tajikistan': 7280369.514, 'Turkmenistan': 1379816.248, 'Uzbekistan': 13775237.408}
+basin_population_provinces2020 {'Afghanistan': 10817310.882, 'Kyrgyzstan': 33948.314, 'Tajikistan': 6834982.499, 'Turkmenistan': 5727141.38, 'Uzbekistan': 16231937.973}
+pop_dependence_share_provinces {'Afghanistan': 0.278, 'Kyrgyzstan': 0.005, 'Tajikistan': 0.716, 'Turkmenistan': 0.917, 'Uzbekistan': 0.483}
+pop_dependence_share {'Afghanistan': 0.284, 'Kyrgyzstan': 0.005, 'Tajikistan': 0.763, 'Turkmenistan': 0.221, 'Uzbekistan': 0.41}
+existing_use_Protocol566 {'Afghanistan': 2.1, 'Kyrgyzstan': 0.4, 'Tajikistan': 9.5, 'Turkmenistan': 22.0, 'Uzbekistan': 29.6}
+existing_use_alt {'Afghanistan': 5.0, 'Kyrgyzstan': 0.4, 'Tajikistan': 9.8, 'Turkmenistan': 22.0, 'Uzbekistan': 23.6}
+alternatives_IRWR_outside_Amu_per_capita {'Afghanistan': 808.546, 'Kyrgyzstan': 6400.598, 'Tajikistan': 371.753, 'Turkmenistan': 95.159, 'Uzbekistan': 314.141}
+irrigated_area_FAO {'Afghanistan': 1.3, 'Kyrgyzstan': 0.1, 'Tajikistan': 0.5, 'Turkmenistan': 1.8, 'Uzbekistan': 2.3}
+irrigated_area_alt {'Afghanistan': 0.385, 'Kyrgyzstan': 0.1, 'Tajikistan': 0.5, 'Turkmenistan': 1.8, 'Uzbekistan': 2.3}
+need_undernourished_in_basin {'Afghanistan': 3064351.675, 'Kyrgyzstan': 1629.519, 'Tajikistan': 582429.561, 'Turkmenistan': 56572.466, 'Uzbekistan': 344380.935}
