@@ -28,7 +28,7 @@ Uzbekistan 6.61 (9.5), Kyrgyzstan 1.54 (2.2), Turkmenistan 0.83 (1.2), Kazakhsta
 ## Main caveats
 * The two products disagree strongly on the national split (Tajikistan 58% vs 42%; Afghanistan 33% vs 52% at Kerki), so neither split is robust.
 * No calibration or validation against gauges yet (gate 8/9). ERA5-Land's 1991-2020 mean (79 km3) is above the historical gauge means at Kerki
-  (GRDC Kerki mean 1,696 m3/s, about 53.5 km3/yr, 1932-1989, which already includes upstream use), TerraClimate's (59 km3) is closer; neither comparison is like-for-like.
+  (GRDC Kerki mean 1,696 m3/s, about 53.5 km3/yr, 1932-1989, which already includes upstream use; note of 7 December 2026: the GRDC daily data received under request 92084 start in 1936 and give 53.4 km3/yr for the 1936-1985 complete years and 51.9 km3/yr for 1936-1989, see logs/grdc_validation_run_log.md), TerraClimate's (59 km3) is closer; neither comparison is like-for-like.
 * Glacier mass loss is not separated; ERA5-Land/TerraClimate runoff is not a glacier-melt model. ERA5-Land precipitation and runoff biases over
   High Mountain Asia are widely reported but not quantified here (to be sourced).
 * Boundaries: LSIB vs GAUL differ by up to 843 km2 (China/Tajikistan, Pamir); effect on volumes not yet computed.
