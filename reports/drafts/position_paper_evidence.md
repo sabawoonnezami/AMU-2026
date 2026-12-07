@@ -16,7 +16,7 @@ The paper uses "reportedly" or names the outlet wherever the source is a press a
 | Afghanistan not listed as party to UNWC or UNECE Water Convention; Uzbekistan acceded to UNWC 4 Sep 2007 (§1) | UN Treaty Collection, ch. XXVII-12 and XXVII-5, fetched today | [R] |
 | GEF project 10714 concept approved 11 Dec 2020, cancelled 14 Jun 2023; no reason stated (§1) | Global Environment Facility project page | [R] |
 | ICWC subsumed into the Aral Sea Fund structure by 1997 (§1) | Horsman (2008), via participation report | [R] |
-| 7.5–18.8 times; 4.9–5.6 times; 1.8–2.2 times (Exec, §2, §5) | Own arithmetic from Table 1/2 values | [OA] |
+| 7.5–18.8 times; 4.9–5.6 times; 1.8–2.2 times (Exec, §2, §5) | `src/bundle_arithmetic_checks.py` (checks G1–G3); 39.5/5.3 and 39.5/2.1; equal-weight shares 16.26–18.61 over Protocol 566 3.30; 26.77–32.34 over FAO 14.91 | [OA] |
 | Per-person 1,082 vs 1,814–2,062 m³; 194 and 490 m³; limits 1,824/1,390/3,841 (§3) | 1,082 = 11.7 km³ / 10,817,311 (FAO, 2012); corrected range same denominator; `data/processed/addon/fairshare_inputs.csv` | [OA] |
 | 0.09–0.55 km³/yr = 0.17–1.03% of 53.4 km³ (1936–1985 Kerki mean; research paper Table 10, confirmed with GRDC daily data, Table A5) (§6) | `reports/qosh_tepa_satellite_watch.md`; `data/processed/addon/gauge_trends.csv`; `data/derived/grdc_kerki_check.csv`; arithmetic | [OA]. The report's "0.2–1.9%" mixes ranges; see compliance file |
 | Canal losses 4.7 km³ (Karakum 3.47, Karshi 0.78, Amu-Bukhara 0.46), saving 2.6–4.7, lining 1.56–3.19 (§4, §10) | `reports/efficiency_downstream_review.md`; Nezami (2026b) | [OA]. Recoverable fraction ⅓–½ is the project's assumption |
@@ -104,7 +104,7 @@ Status codes:
 | 37 | Unlined loss 22% (first 40 km), 8% beyond (§6) | Kuchins et al. (2024) citing the 2019 feasibility study | [R]/[S] |
 | 38 | Karakum conveyance loss 3.47 km³/yr, 2010–15 (§6) | `reports/efficiency_downstream_review.md`, derived from Sorokin (2016) | [R]/derived |
 | 39 | Other Afghan rivers flow to Iran and Pakistan and are contested (§6) | Ariana News (2026) (Helmand) [E]; benefit-options report Q22/Q37 (Kunar) [E] | [E] |
-| 40 | Lining saves 1.56–3.19 km³/yr; offset 12.9–23.0 points (6.37 case), 14.9–27.5 (7.1 case) (Exec, §7) | `qosh_offset_required_gain.csv`; research draft Table 8 | [OA] |
+| 40 | Lining saves 1.56–3.19 km³/yr; offset 12.9–23.0 points (6.37 case), 14.9–27.5 (7.1 case) (Exec, §7) | `qosh_offset_required_gain.csv`; research draft Table 8; central assumptions only (e0 = 0.40, lined loss 0.05, no return flow, sequential unlined loss, f = ⅓ / 0.4 / ½); `src/bundle_arithmetic_checks.py` F1–F2 | [OA] |
 | 41 | Only Russia formally recognises the Kabul authorities (§7) | Reuters (2025); benefit-options §0.5 (status to 6 Dec 2026) | [E] |
 | 42 | Mekong: China data since 2002; year-round agreement 22 Oct 2020 (§7) | MRC via PreventionWeb (read in REM-10; curl 403 today) | [R] |
 | 43 | Afghan–Tajik data MoU from 2015 (§7) | UNECE (2014) | [E] |

@@ -43,7 +43,7 @@ Every original (own-analysis) claim in both papers gets a row: claim → script 
 4. **Use:** Uzbekistan and Turkmenistan take about 39.5 km³/yr; Afghanistan uses 2.1–5.3 km³/yr. Per-person generation vs use is included.
 5. **Qosh Tepa:** fast construction since 2022; water only in km 0–70; implied use 0.09–0.55 km³/yr (0.17–1.03% of Kerki flow; up to 1.9% across the wider 54-case range); the Nov 2023 spill is visible; lining is unconfirmed or disputed.
 6. **Downstream waste:** the big Soviet-era canals lose about 4.7 km³/yr (Karakum about 3.5); realistic efficiency gains could save several km³.
-7. **Glaciers:** melt is about 1.6% of flow; the future trend is uncertain in both directions.
+7. **Glaciers:** net mass loss is 1.6–1.8% of corrected generation (1.56–1.79% of 68.98–78.73 km³/yr; 2.3% of the observed Kerki mean). Against uncorrected screening runoff the same loss is 1.55% (ERA5-Land) or 2.10% (TerraClimate). The future trend is uncertain in both directions.
 8. **Law:** equitable and reasonable use (UNWC Art. 6 factors). Contribution is recognised but not decisive alone; the scenarios include pure contribution. The status quo (Protocol 566) gives 3.30%.
 9. **Need and trends:** need indicators; drought months 26% (2001–25) vs 4.6% (1981–2000); the Kerki gauge decline (1936–85) fits upstream withdrawals (not proven).
 

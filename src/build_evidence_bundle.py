@@ -231,9 +231,12 @@ SCRIPT_LOG = [  # script -> (run log(s), date(s), raw logs)
     (('fairshare_t33.py',), 'logs/fairshare_t33_run1.txt', '7 Dec 2026'),
     (('grdc_validation.py',), 'logs/grdc_validation_run_log.md', '7 Dec 2026'),
     (('bundle_arithmetic_checks.py',), 'logs/arithmetic_checks_run.txt', 'bundle build (see MANIFEST)'),
+    (('glacier_by_country.py', 'glacier_compare_runoff.py'), 'logs/glacier_run_log.md', '7 Dec 2026'),
+    (('scenario_calc.py',), 'logs/efficiency_run_log.md', '7 Dec 2026'),
 ]
 RERUN_OK = {'validation_compare.py', 'crosscheck_analyze.py', 'aggregate_screening.py', 'fairshare_t33.py', 'addon_fairshare.py', 'addon_qosh_offset.py',
-            'addon_afghan_use.py', 'addon_climate_need.py', 'addon_trends_gauges.py', 'qosh_tepa_cropland_summary.py', 'bundle_arithmetic_checks.py'}
+            'addon_afghan_use.py', 'addon_climate_need.py', 'addon_trends_gauges.py', 'qosh_tepa_cropland_summary.py', 'bundle_arithmetic_checks.py',
+            'glacier_by_country.py', 'glacier_compare_runoff.py', 'scenario_calc.py', 'grdc_validation.py'}
 
 # topic rules: (regex on claim+source text) -> extras. Fields: data (globs), script, validation, fig
 VALID_GAUGE = ('Gauge-corrected against historical records: station_validation_metrics_screening.csv, validation_ratios_by_dataset_screening.csv, '
@@ -745,12 +748,12 @@ def open_items(rows):
         t.append('None.')
     t += ['\n## 2. Points noted while building the bundle\n',
           '- **Denominator for the Qosh Tepa percentage.** The 0.17–1.03% figure divides by the Kerki mean flow of 53.4 km³ a year (1936–1985). The GRDC daily record reproduces it (53.44 km³ a year over 32 complete years) and the UNH/NEESPI series gives 53.4–53.6 km³ depending on the year set (`data_derived/grdc/grdc_kerki_check.csv`). An earlier draft of the satellite-watch report (in `methods_reports/`) quotes 53.5 km³; that rounding does not change the percentage range.',
-          '- **Glacier share.** The rulebook figure of about 1.6% corresponds to the ERA5-Land basis (1.55%); the TerraClimate basis gives 2.10% (`data_derived/glacier/glacier_imbalance_vs_screening_runoff.csv`). The papers should name the basis.',
-          '- **Offset range.** The quoted offset range for the 6.37 km³ case (12.9–23.0 points) does not equal the minimum and maximum over all reachable scenario rows (8.2–31.4); the subset that produces the quoted range should be defined in the paper (`data_derived/addon/arithmetic_checks.csv`, check F1).',
-          '- **Ratio statements.** The “7.5–18.8 times”, “4.9–5.6 times” and “1.8–2.2 times” statements in the position paper have no script behind them yet; their definitions should be added to `code/src/bundle_arithmetic_checks.py`.',
+          '- **Glacier share (closed).** The research paper states the figure as 1.6–1.8% of corrected Kerki generation (1.56–1.79% of 68.98–78.73 km³ a year) and 2.3% of the observed Kerki mean. Against uncorrected screening runoff the same mass loss is 1.55% (ERA5-Land) or 2.10% (TerraClimate) (`data_derived/addon/arithmetic_checks.csv`, checks E1–E2). The position paper does not quote a glacier share.',
+          '- **Offset range (closed).** The 12.9–23.0 point range (and 14.9–27.5 for the 7.1 km³ case) is the Table 8 central-assumption subset: baseline efficiency 0.40, lined loss 0.05, no return flow, sequential unlined loss, and recoverable fractions one-third, 0.4 and one-half (`data_derived/addon/arithmetic_checks.csv`, checks F1–F2). Over all reachable scenario rows the range is wider (8.2–31.4). The position paper now names those assumptions.',
+          '- **Ratio statements (closed).** The “7.5–18.8 times”, “4.9–5.6 times” and “1.8–2.2 times” statements reproduce from their stated inputs (`code/src/bundle_arithmetic_checks.py`, checks G1–G3).',
           '- **GRDC validation.** The GRDC records (request 92084) were obtained on 7 December 2026 and analysed with `code/src/grdc_validation.py`; only derived summary statistics are included (`data_derived/grdc/`), credited to the GRDC. The check is consistent with, and does not narrow, the 26.77–32.34% range. Four small Tajik gauges and Chatly were not compared with gridded runoff, and the corrected shares (Table 4) were not recomputed because GRDC adds no Panj, Vakhsh-Tutkaul or Kafirnigan series.',
-          '- **Registers under revision.** The research-paper register is being revised alongside the paper; this bundle reads the registers as committed and should be rebuilt (`python3 src/build_evidence_bundle.py`) after the revision.',
-          '- **Run logs.** The glacier analysis and the efficiency scenarios have no dedicated run log; their retrieval and parameters are recorded in `DATA_MANIFEST.csv` and the methods reports.',
+          '- **Registers.** The research-paper and position-paper registers were updated on 7 December 2026 (GRDC check as row 21a; glacier and efficiency logs; offset subset and ratio checks). Rebuild this bundle after any later register edit (`python3 src/build_evidence_bundle.py`).',
+          '- **Run logs.** Glacier and efficiency runs are recorded in `logs/glacier_run_log.md` and `logs/efficiency_run_log.md` (7 December 2026). Outputs were unchanged.',
           '\n## 3. Decisions awaiting the author\n',
           '- Approval of the suggested licences (CC BY 4.0 for text and derived data; MIT for code); see `README.md`.',
           '- Confirmation of the HydroSHEDS and FAO GAUL terms before any public archive; see `LICENCE_CHECK.md`.',
@@ -928,7 +931,7 @@ def methods_doc(rows):
          '### 5.6 Gauge trends\n',
          '```\n../gee-venv/bin/python src/addon_trends_gauges.py   # offline ✔, needs the gauge files (7)\n```\n',
          '### 5.7 Offsets, canal losses and glaciers\n',
-         '```\n.venv/bin/python src/addon_qosh_offset.py   # offline ✔\npython3 data/processed/efficiency/scenario_calc.py\npython src/glacier_by_country.py && python src/glacier_compare_runoff.py   # glacier tables need RGI 6.0 and Hugonnet et al. (2021) downloads (see 7)\npython3 src/bundle_arithmetic_checks.py   # canal-loss sum, per-resident figures, use percentages\n```\n',
+         '```\n.venv/bin/python src/addon_qosh_offset.py   # offline ✔\npython3 data/processed/efficiency/scenario_calc.py\n.venv/bin/python src/glacier_by_country.py data/raw/glacier && .venv/bin/python src/glacier_compare_runoff.py   # glacier tables need RGI 6.0 and Hugonnet et al. (2021) downloads (see 7); log: logs/glacier_run_log.md\npython3 src/bundle_arithmetic_checks.py   # canal-loss sum, per-resident figures, use percentages, ratios and offset subset\n```\n',
          '### 5.8 GRDC observed check (Table A5): Kerki 53.4 km³ a year (1936–1985); Afghan share 28.0–36.9% (1965–1977)\n',
          'The raw GRDC files are not part of the bundle. Request the stations from the GRDC (https://grdc.bafg.de; the request used here is 92084), unzip to `data/raw/grdc/grdc_92084/`, then:\n\n```\n../gee-venv/bin/python src/grdc_validation.py   # offline; needs the GRDC files and the validation checkpoints; about 4 s\n```\n'
          'Expected: `data_derived/grdc/grdc_kerki_check.csv` (Kerki 1936–1985: 53.44 km³ a year; GRDC against NEESPI 0.04% mean difference) and `grdc_afghan_contribution.csv`. The derived tables in the bundle can be inspected without the raw files.\n',
