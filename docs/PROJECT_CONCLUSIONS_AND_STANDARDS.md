@@ -18,6 +18,8 @@ Agreed with the author (Sabawoon Nezami) on 6–7 Dec 2026. Every analysis, both
 
 13. **Dignified, diplomatic and respectful voice (added 7 Dec 2026, applies to every file).** Every title, heading, conclusion, demand and sentence, in both papers, the brief, the evidence bundle, emails and translations, is written in an elevated, statesmanlike register: confident and principled, never blunt, colloquial, combative or pleading. Neighbouring states and institutions are referred to with respect. Demands are framed as rightful entitlements under international law, offered in a spirit of partnership. Example: not "we need what we contribute" but "Afghanistan seeks only what it brings to the river: an equitable share commensurate with the waters it contributes."
 
+14. **British English everywhere (added 7 Dec 2026).** All text in every file uses UK spelling and usage (Oxford-neutral -ise spellings, e.g. "analyse", "organisation", "programme", "favour", "centre", "modelling", "licence" (noun), "defence"; single quotation marks optional but consistent; dates as 7 December 2026; units with a space, e.g. 1.6 km³). Exceptions: proper names, quotations and official titles keep their original spelling, and a journal's mandatory house style may override at submission only.
+
 ### Evidence register and bundle
 Every original (own-analysis) claim in both papers gets a row: claim → script → data file → run log (date/version) → figure or satellite image ID → gauge check. The bundle holds the register, code/data/logs/image IDs, a methods appendix, how-to-reproduce steps, validation and uncertainty tables, and a frozen, dated copy with its own DOI.
 
