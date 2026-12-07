@@ -18,7 +18,7 @@ The paper uses "reportedly" or names the outlet wherever the source is a press a
 | ICWC subsumed into the Aral Sea Fund structure by 1997 (§1) | Horsman (2008), via participation report | [R] |
 | 7.5–18.8 times; 4.9–5.6 times; 1.8–2.2 times (Exec, §2, §5) | Own arithmetic from Table 1/2 values | [OA] |
 | Per-person 1,082 vs 1,814–2,062 m³; 194 and 490 m³; limits 1,824/1,390/3,841 (§3) | 1,082 = 11.7 km³ / 10,817,311 (FAO, 2012); corrected range same denominator; `data/processed/addon/fairshare_inputs.csv` | [OA] |
-| 0.09–0.55 km³/yr = 0.17–1.03% of 53.5 km³ (§6) | `reports/qosh_tepa_satellite_watch.md`; arithmetic | [OA]. The report's "0.2–1.9%" mixes ranges; see compliance file |
+| 0.09–0.55 km³/yr = 0.17–1.03% of 53.4 km³ (1936–1985 Kerki mean; research paper Table 10, confirmed with GRDC daily data, Table A5) (§6) | `reports/qosh_tepa_satellite_watch.md`; `data/processed/addon/gauge_trends.csv`; `data/derived/grdc_kerki_check.csv`; arithmetic | [OA]. The report's "0.2–1.9%" mixes ranges; see compliance file |
 | Canal losses 4.7 km³ (Karakum 3.47, Karshi 0.78, Amu-Bukhara 0.46), saving 2.6–4.7, lining 1.56–3.19 (§4, §10) | `reports/efficiency_downstream_review.md`; Nezami (2026b) | [OA]. Recoverable fraction ⅓–½ is the project's assumption |
 | Electricity ~80% imported; Uzbek exports "after domestic demand is fully satisfied" (energy minister, after the 13 Aug 2026 presentation); Tajik 702 million kWh (§9) | Daryo (2026b); Afghanistan International (2026a) | [R] |
 | CASA-1000: 1,300 MW; work resumed Dec 2024; due end-2027; idle until Afghan section is done (§9) | World Bank (2026a), re-fetched today | [R] |
