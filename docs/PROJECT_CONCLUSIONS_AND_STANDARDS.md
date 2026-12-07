@@ -37,7 +37,7 @@ Every original (own-analysis) claim in both papers gets a row: claim → script 
 2. **The low ~15% figure:** reproducible (12.4–13.6%) if the Afghan Panj bank is credited to "the Panj". This is a hypothesis pending the ICWC primary tables.
 3. **Exclusion:** Afghanistan is party to neither UN water convention and has never been a member of ICWC/IFAS; it was left out of the EU's 2023 action; the GEF Panj project was cancelled in 2023.
 4. **Use:** Uzbekistan and Turkmenistan take about 39.5 km³/yr; Afghanistan uses 2.1–5.3 km³/yr. Per-person generation vs use is included.
-5. **Qosh Tepa:** fast construction since 2022; water only in km 0–70; implied use 0.09–0.55 km³/yr (0.2–1.9% of Kerki); the Nov 2023 spill is visible; lining is unconfirmed or disputed.
+5. **Qosh Tepa:** fast construction since 2022; water only in km 0–70; implied use 0.09–0.55 km³/yr (0.17–1.03% of Kerki flow; up to 1.9% across the wider 54-case range); the Nov 2023 spill is visible; lining is unconfirmed or disputed.
 6. **Downstream waste:** the big Soviet-era canals lose about 4.7 km³/yr (Karakum about 3.5); realistic efficiency gains could save several km³.
 7. **Glaciers:** melt is about 1.6% of flow; the future trend is uncertain in both directions.
 8. **Law:** equitable and reasonable use (UNWC Art. 6 factors). Contribution is recognised but not decisive alone; the scenarios include pure contribution. The status quo (Protocol 566) gives 3.30%.
