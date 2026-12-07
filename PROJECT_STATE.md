@@ -19,7 +19,7 @@ Last updated: 2026-12-07 ~00:16 (Europe/London). REM-9 add-on analyses added (re
 | 13 | Qosh Tepa engineering assessment | **PARTLY (SCREENING)** | REM-9 offset model: lining saves 1.6-3.2 km3/yr; full offset needs +13-23 pp downstream efficiency (low case), not reachable for 13.02 at f<=0.4 (`data/processed/addon/qosh_offset_*.csv`); see also satellite watch |
 | 14 | Equitable allocation scenarios | **ILLUSTRATIVE (SCREENING, REM-9)** | Afghan share: pure contribution 14.9 % (FAO) / 33.4 % (ERA5-L) / 51.7 % (TC); multi-factor 9.9-29.5 %; Monte Carlo median 16.7 % (5-95 % 11.0-26.2 %); `data/processed/addon/fairshare_*.csv`. Weights not legal. **T33 (REM-8 range 26.77-32.34%):** pure contribution 26.77-32.34%; equal weights 16.26-18.61%; Monte Carlo median 16.54% (5-95% 11.20-22.72%) vs FAO 14.37% (`fairshare_t33_*.csv`) |
 | 15 | Independent red-team verification | Not started | needs an audit engine (config/platform_access.md) |
-| 16 | Final reproducible research package | Not started | - |
+| 16 | Final reproducible research package | **DRAFT PAPER (REM-7), not submitted** | reports/drafts/research_paper_draft.md (+ .docx, evidence register, reference checklist, submission notes) for author review; code/data package and Zenodo DOI not started |
 
 ## Facts established this session (all from commands/pages run today)
 * CA-discharge.gpkg layers: gauges (Point, 297 rows, EPSG:4326), basins (Polygon, 295), basin_attributes (295), quality_flags (297), basin_attribute_description (135), discharge_time_series (244,632 rows, 1910-01-25 to 2021-06-25).

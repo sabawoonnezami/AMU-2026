@@ -35,3 +35,5 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [ ] T31 Locate the 25 June 1958 USSR-Afghan Amu Darya protocol and Votrin (2003) to close the 9 km3 question (U-29)
 - [ ] T32 Validate the summer-NDVI irrigated proxy with Sentinel-2/Landsat samples and MAIL/FAO irrigated-area statistics (U-30)
 - [x] T33 Re-run fair-share scenarios with REM-8's corrected contribution range (src/fairshare_t33.py; data/processed/addon/fairshare_t33_*.csv; report section 2.1)
+- [x] T34 REM-7 research paper DRAFT for author review (EJRH format; not submitted): reports/drafts/research_paper_draft.md/.docx, evidence_register.md, reference_checklist.md, submission_notes.md
+- [ ] T35 Author review of the draft: CRediT roles, AI tool name, funding, journal choice, open items in reports/drafts/reference_checklist.md
