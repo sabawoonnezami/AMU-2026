@@ -55,7 +55,7 @@ B (position paper) and D (post-publication steps): N/A for this file; see `posit
 
 ## Checks run
 - Abstract: 225 words including labels (limit 225). Highlights: five, longest 82 characters (limit 85).
-- Main text: 8,494 words excluding table cells (9,729 with tables), within the Water International limit of 8,500 (trimmed on 7 December 2026 from 8,582 plus the GRDC additions, by removing repetitions only; no evidence removed); appendices 2,123 with tables (Table A5 added); references about 1,790.
+- Main text: 8,497 words excluding table cells (9,732 with tables), within the Water International limit of 8,500 (trimmed on 7 December 2026 from 8,582 plus the GRDC additions, by removing repetitions only; no evidence removed); appendices 2,123 with tables (Table A5 added); references about 1,790.
 - In-text citations against the reference list: checked programmatically, all resolved except Votrin (2003), cited only as cited in Favre & Kamal (2004).
 - Brackets: no author-to-complete placeholders remain in the paper. The one open item is the Zenodo DOI, which the Data availability text states will be issued before publication.
 - Consistency with the position paper: 1,814–2,062 m³; 194 m³ (assumed); 0.17–1.03%; 9.4–26.8%; 2.6–4.7 km³/yr; 63.6 km³ agree. Kerki observed mean reconciled on 7 December 2026: 53.4 km³/yr (1936–1985, 33 complete years, Table 10) in both papers. The position paper's earlier 53.5 came from a secondary GRDC catalogue figure (1,696 m³/s, "1932–1989") that the GRDC daily data do not reproduce (all valid days 1936–1989 give 1,675.9 m³/s, 52.9 km³/yr); the GRDC data confirm 53.44 km³/yr over the 32 years 1936–1985 complete in both sources. The percentages 0.17–1.03% are unchanged.
