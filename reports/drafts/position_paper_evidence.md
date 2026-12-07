@@ -1,4 +1,54 @@
-# Position paper: evidence trail and reference notes (DRAFT, 2026-12-07)
+# Position paper: evidence trail and reference notes (DRAFT v2, 2026-12-07)
+
+Status codes: **[R]** source read; **[E]** excerpt or search extract only; **[S]** secondary report, original not opened; **[OA]** project analysis. "Re-checked today" means fetched again on 2026-12-07.
+
+## A. The minister's statement: exact wording by source (re-fetched 2026-12-07)
+| Source | What it says | Direct quote? |
+|---|---|---|
+| Kun.uz, 20 Nov 2026 | Water Resources Minister Shavkat Khamraev (Kun.uz: "Hamrayev") at a press conference on 19 Nov 2026: "Afghanistan also has the right to use water from the Amu Darya." Also "The Qosh Tepa Canal is still under construction", "will not take water before 2030", and arrangements will be formalised once construction ends | **Yes**, as an English rendering by the outlet. No transcript or official text seen |
+| UzDaily, 26 Nov 2026 | Paraphrases the right. Reports Afghan preliminary figures of 6–10 km³. "Khamraev said these volumes were possible, but stressed that they would need to be agreed based on the river's actual flow" | Paraphrase and reported speech. **Only source of "possible"** |
+| Jalolova, Times of Central Asia, 2026 | Reports the right in her own words; says the volumes "could be reasonable" | Journalist's paraphrase; "could be reasonable" is TCA's wording and is not attributed to the minister |
+The paper uses "reportedly" or names the outlet wherever the source is a press account.
+
+## B. New or changed claims in v2
+| Claim (v2 section) | Source | Status |
+|---|---|---|
+| Afghanistan not listed as party to UNWC or UNECE Water Convention; Uzbekistan acceded to UNWC 4 Sep 2007 (§1) | UN Treaty Collection, ch. XXVII-12 and XXVII-5, fetched today | [R] |
+| GEF project 10714 concept approved 11 Dec 2020, cancelled 14 Jun 2023; no reason stated (§1) | Global Environment Facility project page | [R] |
+| ICWC subsumed into the Aral Sea Fund structure by 1997 (§1) | Horsman (2008), via participation report | [R] |
+| 7.5–18.8 times; 4.9–5.6 times; 1.8–2.2 times (Exec, §2, §5) | Own arithmetic from Table 1/2 values | [OA] |
+| Per-person 1,082 vs 1,814–2,062 m³; 194 and 490 m³; limits 1,824/1,390/3,841 (§3) | 1,082 = 11.7 km³ / 10,817,311 (FAO, 2012); corrected range same denominator; `data/processed/addon/fairshare_inputs.csv` | [OA] |
+| 0.09–0.55 km³/yr = 0.17–1.03% of 53.5 km³ (§6) | `reports/qosh_tepa_satellite_watch.md`; arithmetic | [OA]. The report's "0.2–1.9%" mixes ranges; see compliance file |
+| Canal losses 4.7 km³ (Karakum 3.47, Karshi 0.78, Amu-Bukhara 0.46), saving 2.6–4.7, lining 1.56–3.19 (§4, §10) | `reports/efficiency_downstream_review.md`; Nezami (2026b) | [OA]. Recoverable fraction ⅓–½ is the project's assumption |
+| Electricity ~80% imported; Uzbek exports "after domestic demand is fully satisfied" (energy minister, after the 13 Aug 2026 presentation); Tajik 702 million kWh (§9) | Daryo (2026b); Afghanistan International (2026a) | [R] |
+| CASA-1000: 1,300 MW; work resumed Dec 2024; due end-2027; idle until Afghan section is done (§9) | World Bank (2026a), re-fetched today | [R] |
+| TAPI ~1,800 km, 33 bcm/yr (§9) | İLKHA (2026) | [R] |
+| Trans-Afghan railway ~760 km, Termez–Mazar–Torkham–Karachi, "35 days to 3–5 days" (§9) | Daryo (2026a) | [R] |
+| Indus Basin fund almost US$900 million (§10) | `reports/precedents_transboundary_review.md` [IWT]; World Bank | [R] |
+| Columbia River Treaty: Canadian Entitlement, half of downstream power benefits, delivered as energy and capacity (§10) | BC Government Columbia River Treaty FAQ via precedents review | [R] |
+| Lesotho Highlands: Art. 12 royalties on net benefit, 56/44; expert hydrologist "final and binding" on inflow data (§10) | Treaty text (South Africa & Lesotho, 1986) read from the box copy | [R] |
+| Mekong: China a dialogue partner, not a party (§10) | Mekong River Commission (2020) | [E] search extract; softened to "dialogue partner" |
+| GCF US$17.2 million UNDP rural-energy project approved 2020; OFAC GL 20 human-needs activity (§10) | Green Climate Fund (2020); U.S. Treasury (2022) | [R] |
+| Helmand 1973 "normal water year" precedent, Syr Darya 1998 agreement (§10) | Precedents review | [R]/[S] as marked there |
+
+## C. Citation sweep (instruction t88u), 2026-12-07
+Method: every sentence in the boxes and §§1–12 containing a figure, date or quotation was listed by script and checked for an in-text citation that resolves to the reference list. Own results cite Nezami (2026) or Nezami (2026b). Legal articles cite the treaty. Advice (what Afghanistan should do) is not a claim and carries no citation. About 30 sentences lacked a citation of their own and were fixed.
+Unsourced, removed or softened:
+- Ariana News Helmand 417 million m³: text not confirmed, **removed**.
+- "Afghanistan, then in civil war": **removed**; Horsman's reasons quoted instead.
+- "Only Russia formally recognises the Taliban": replaced by the cited fact that Russia was first to recognise, July 2025.
+- "The most direct signal yet": **removed**.
+- "No other river is within reach for Qosh Tepa": now tied to Kun.uz's statement that the canal draws from the Amu.
+- Vinokurov et al. (2023) "~30%": not opened; the paper cites Faizee et al. (2026) and says so.
+- Myanmar in the Mekong sentence: **removed**.
+- "Canal losses exceed all Afghan use": **corrected** (about twice 2.1–2.5).
+- Kazakhstan or other third-party comment on the canal: none used.
+- Observer category at ICWC/IFAS: not verified; the paper says it is not.
+- Derouin 2025: not verifiable in Scite, **dropped**.
+- Glacier figures: left out (standard C4).
+Extract-level sources (flagged): UNECE 2014 and CREWS; Mekong; Afghanistan International via search; Reuters, Diplomat, TCA (Pannier), PreventionWeb, IPC and UNECE pages returned HTTP 403 on re-fetch today and were read in earlier runs.
+
+## D. v1 evidence table (retained; section numbers in this table are v1's)
 
 Status codes:
 - **[R]** source read (full or relevant part);
