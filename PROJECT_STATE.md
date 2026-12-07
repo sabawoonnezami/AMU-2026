@@ -1,5 +1,5 @@
 # PROJECT_STATE - AMU-2026
-Last updated: 2026-12-07 ~00:40 (Europe/London). REM-9 add-on analyses added (reports/addon_use_fairshare_need_trends.md); REM-8 cross-check (reports/crosscheck_independent.md).
+Last updated: 2026-12-07 ~00:16 (Europe/London). REM-9 add-on analyses added (reports/addon_use_fairshare_need_trends.md); REM-8 cross-check (reports/crosscheck_independent.md).
 
 ## Gates
 | # | Gate | Status | Evidence / next step |
