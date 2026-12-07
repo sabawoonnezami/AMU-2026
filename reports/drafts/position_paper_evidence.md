@@ -1,8 +1,8 @@
-# Position paper: evidence trail and reference notes (DRAFT v2, 2026-12-07)
+# Position paper: evidence trail and reference notes (DRAFT v2, 7 December 2026)
 
-Status codes: **[R]** source read; **[E]** excerpt or search extract only; **[S]** secondary report, original not opened; **[OA]** project analysis. "Re-checked today" means fetched again on 2026-12-07.
+Status codes: **[R]** source read; **[E]** excerpt or search extract only; **[S]** secondary report, original not opened; **[OA]** project analysis. "Re-checked today" means fetched again on 7 December 2026.
 
-## A. The minister's statement: exact wording by source (re-fetched 2026-12-07)
+## A. The minister's statement: exact wording by source (re-fetched 7 December 2026)
 | Source | What it says | Direct quote? |
 |---|---|---|
 | Kun.uz, 20 Nov 2026 | Water Resources Minister Shavkat Khamraev (Kun.uz: "Hamrayev") at a press conference on 19 Nov 2026: "Afghanistan also has the right to use water from the Amu Darya." Also "The Qosh Tepa Canal is still under construction", "will not take water before 2030", and arrangements will be formalised once construction ends | **Yes**, as an English rendering by the outlet. No transcript or official text seen |
@@ -31,7 +31,7 @@ The paper uses "reportedly" or names the outlet wherever the source is a press a
 | GCF US$17.2 million UNDP rural-energy project approved 2020; OFAC GL 20 human-needs activity (§10) | Green Climate Fund (2020); U.S. Treasury (2022) | [R] |
 | Helmand 1973 "normal water year" precedent, Syr Darya 1998 agreement (§10) | Precedents review | [R]/[S] as marked there |
 
-## C. Citation sweep (instruction t88u), 2026-12-07
+## C. Citation sweep (instruction t88u), 7 December 2026
 Method: every sentence in the boxes and §§1–12 containing a figure, date or quotation was listed by script and checked for an in-text citation that resolves to the reference list. Own results cite Nezami (2026) or Nezami (2026b). Legal articles cite the treaty. Advice (what Afghanistan should do) is not a claim and carries no citation. About 30 sentences lacked a citation of their own and were fixed.
 Unsourced, removed or softened:
 - Ariana News Helmand 417 million m³: text not confirmed, **removed**.
@@ -48,6 +48,11 @@ Unsourced, removed or softened:
 - Glacier figures: left out (standard C4).
 Extract-level sources (flagged): UNECE 2014 and CREWS; Mekong; Afghanistan International via search; Reuters, Diplomat, TCA (Pannier), PreventionWeb, IPC and UNECE pages returned HTTP 403 on re-fetch today and were read in earlier runs.
 
+
+## E. British English sweep (standard C14, 7 December 2026)
+A regex sweep was run for common US forms (-ize/-yze, -or for -our, center, program as a non-computer word, defense, license as a noun, modeling, labeled, month-first dates). Running text in this file and in the paper was already in British English (analyse/organise/recognise, programme, centre, favour, modelling, cancelled, standardised, utilisation, emphasised, modernising, neighbouring, metres). No running-text spelling had to be changed.
+Eighteen reference-list dates in the paper were converted from month–day order (APA US, e.g. 20 November written as November 20) to day–month order (e.g. 20 November). Quotations, proper names and official titles were left unchanged, including: Kun.uz "formalized"; Food and Agriculture Organization of the United Nations; Center for the National Interest; Scientific Information Center of the Interstate Commission for Water Coordination; the US Treasury's General License 20 and the title of its 2022 press release; the Daryo headline "prioritize"; and the Gari et al. (2023) article title "utilization". Measuring devices remain "meter" (the SI unit is written "metre"). "Practice" is used only as a noun.
+
 ## D. v1 evidence table (retained; section numbers in this table are v1's)
 
 Status codes:
@@ -56,7 +61,7 @@ Status codes:
 - **[S]** secondary report, original not opened;
 - **[OA]** project analysis (see `reports/drafts/research_paper_draft.md` and the files named).
 
-"Re-checked today" means the page was fetched again on 2026-12-07.
+"Re-checked today" means the page was fetched again on 7 December 2026.
 
 | # | Claim (section) | Source | Status |
 |---|---|---|---|
