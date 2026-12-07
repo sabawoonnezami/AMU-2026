@@ -17,7 +17,7 @@ Last updated: 2026-12-07 ~00:16 (Europe/London). REM-9 add-on analyses added (re
 | 11 | All countries independently investigated and compared | Not started | - |
 | 12 | Historical, legal, political, economic research | **PARTLY (REM-9)** | 1946/1958 USSR-Afghan texts read: no water quantity; ~9 km3 claim UNVERIFIED (`data/processed/addon/nine_km3_claim_verification.csv`) |
 | 13 | Qosh Tepa engineering assessment | **PARTLY (SCREENING)** | REM-9 offset model: lining saves 1.6-3.2 km3/yr; full offset needs +13-23 pp downstream efficiency (low case), not reachable for 13.02 at f<=0.4 (`data/processed/addon/qosh_offset_*.csv`); see also satellite watch |
-| 14 | Equitable allocation scenarios | **ILLUSTRATIVE (SCREENING, REM-9)** | Afghan share: pure contribution 14.9 % (FAO) / 33.4 % (ERA5-L) / 51.7 % (TC); multi-factor 9.9-29.5 %; Monte Carlo median 16.7 % (5-95 % 11.0-26.2 %); `data/processed/addon/fairshare_*.csv`. Weights not legal; re-run with REM-8 contribution range (T33) |
+| 14 | Equitable allocation scenarios | **ILLUSTRATIVE (SCREENING, REM-9)** | Afghan share: pure contribution 14.9 % (FAO) / 33.4 % (ERA5-L) / 51.7 % (TC); multi-factor 9.9-29.5 %; Monte Carlo median 16.7 % (5-95 % 11.0-26.2 %); `data/processed/addon/fairshare_*.csv`. Weights not legal. **T33 (REM-8 range 26.77-32.34%):** pure contribution 26.77-32.34%; equal weights 16.26-18.61%; Monte Carlo median 16.54% (5-95% 11.20-22.72%) vs FAO 14.37% (`fairshare_t33_*.csv`) |
 | 15 | Independent red-team verification | Not started | needs an audit engine (config/platform_access.md) |
 | 16 | Final reproducible research package | Not started | - |
 

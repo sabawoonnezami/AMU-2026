@@ -34,4 +34,4 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [x] T30 REM-9 add-on analyses (SCREENING): Afghan use vs contribution, 9 km3 claim check (UNVERIFIED), fair-share multi-criteria scenarios + Monte Carlo/OAT, Qosh Tepa offset, need/vulnerability (GHSL, IPC, WDI, SPI), long-term trends (gauges, ERA5-Land, CHIRPS) - reports/addon_use_fairshare_need_trends.md
 - [ ] T31 Locate the 25 June 1958 USSR-Afghan Amu Darya protocol and Votrin (2003) to close the 9 km3 question (U-29)
 - [ ] T32 Validate the summer-NDVI irrigated proxy with Sentinel-2/Landsat samples and MAIL/FAO irrigated-area statistics (U-30)
-- [ ] T33 Re-run fair-share scenarios with REM-8's corrected contribution range (src/addon_fairshare.py)
+- [x] T33 Re-run fair-share scenarios with REM-8's corrected contribution range (src/fairshare_t33.py; data/processed/addon/fairshare_t33_*.csv; report section 2.1)

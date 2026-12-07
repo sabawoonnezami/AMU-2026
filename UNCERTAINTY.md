@@ -38,3 +38,4 @@
 | U-34 | Qosh Tepa offset: lined-canal loss (5-10 %), return fraction (0-20 %) and basin recoverable factor (1/3-1/2) are assumptions; annual volumes only, no seasonality | open (REM-9) |
 | U-35 | Long-term trends: Kerki gauge not naturalised; ERA5-Land pre-1979 inhomogeneity risk; ERA5-Land post-1991 precipitation decline (-7.4 %/decade) not confirmed by CHIRPS (-3.2 %, n.s.); CHIRPS 1981-2000 implausibly dry in Afghan mountains | open (REM-9) |
 | U-36 | GHSL population is modelled; IPC figures cover whole provinces (partly outside the Amu basin) | flagged (REM-9) |
+| U-37 | T33: the non-Afghan REM-8 corrected total is split among TJK/KGZ/UZB/TKM by raw ERA5-Land ratios (REM-8 corrects only AFG vs non-AFG); affects other riparians' scenario shares, not Afghanistan's contribution share | flagged (T33) |

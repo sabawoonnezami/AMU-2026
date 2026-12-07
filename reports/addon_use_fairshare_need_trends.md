@@ -10,7 +10,7 @@ AI-assistance disclosure: searches, extraction, code and drafting were done with
 |---|---|---|
 | 1 | Afghan current use | Published Afghan withdrawals from Amu-feeding rivers: **2.1-2.5 km³/yr** (Protocol 566 assumption; CFTNI 2024), **5 km³/yr** in the 1980s (Ahmad & Wasiq 2004). Satellite proxy of summer-irrigated land in the Afghan Kerki catchment, excluding Balkh/Khulm: **about 405,000 ha in dry years 2021-25** (threshold range about 270,000-550,000 ha), close to the World Bank's 385,000 ha. With published water duties this implies **about 2.1-5.3 km³/yr**. That is **8-21% of Afghanistan's generated runoff on the project's ERA5-Land estimate (25.5 km³/yr)** and **18-45% of FAO's 11.7 km³/yr**. No significant trend in the irrigated proxy at the 0.4 threshold (+6.9%/decade, p = 0.12); denser green area (NDVI ≥ 0.5) rose +15%/decade (p = 0.002). |
 | 1b | "9 km³" Soviet-era entitlement | **Unverified.** Not in the 1946 Frontier Agreement (UNTS No. 476, English and Russian texts read in full), and not in the water articles of the 1958 Frontier Regime Treaty (UNTS No. 4655). The earliest traced source is Votrin (2003), via Favre & Kamal (2004). It was then repeated by FAO (2012), Zonn et al. (2018) and Ilkhamov (2023). The 25 June 1958 Amu Darya protocol was not located. |
-| 2 | Fair-share scenarios (share of 78.46 km³) | Pure contribution: **14.9% (FAO), 33.4% (ERA5-Land), 51.7% (TerraClimate)**. Multi-factor weightings: **9.9-29.5%**. Monte Carlo over random weights (20,000 draws): Afghan median **16.7%** (5-95%: 11.0-26.2%), about **13 km³/yr**. Contribution-anchored (50% weight, ERA5-Land): **24-25%** (about 19-20 km³). Status quo (Protocol 566): **3.3%**. Existing use and "alternative sources" pull Afghanistan's share down; contribution, basin population and need push it up. |
+| 2 | Fair-share scenarios (share of 78.46 km³; **see 2.1 for the T33 update on the REM-8 range**) | Pure contribution: **14.9% (FAO), 33.4% (ERA5-Land), 51.7% (TerraClimate)**. Multi-factor weightings: **9.9-29.5%**. Monte Carlo over random weights (20,000 draws): Afghan median **16.7%** (5-95%: 11.0-26.2%), about **13 km³/yr**. Contribution-anchored (50% weight, ERA5-Land): **24-25%** (about 19-20 km³). Status quo (Protocol 566): **3.3%**. Existing use and "alternative sources" pull Afghanistan's share down; contribution, basin population and need push it up. |
 | 3 | Qosh Tepa offset | Lining Qosh Tepa (unlined loss 28% → lined 5%) would save **1.6-3.2 km³/yr** at constant delivery. With downstream efficiency +10 pp (central 0.40 baseline) and the basin-scale factor ⅓-½, total offset is **66-87% of the low Qosh Tepa case (6.37)** and **45-55% of full development (13.02)**. A **full offset needs about +13-23 pp** (low case) or **+40 pp at f = ½** (full development; not reachable at f ≤ 0.4). Full offset is achievable on paper only for the low-to-medium cases, with large, sustained, enforced efficiency gains. |
 | 4 | Need and vulnerability | Basin population (GHSL 2020, topographic domain A): AFG **11.0 M**, UZB 13.8 M, TJK 7.3 M, TKM 1.4 M (5.7 M with Karakum-served provinces), KGZ 0.03 M. Population of the Afghan Kerki catchment roughly doubled 2000→2020 (4.6 → 8.7 M). Northern Afghan IPC Phase 3+: **5.2 M (37%) in Sep-Oct 2025, 6.4 M (46%) projected for Nov 2025-Mar 2026**, against 28%/36% nationally. Undernourishment 27.8% (AFG) vs 2.5-8% elsewhere. ERA5-Land SPI-12 drought months in the Afghan Kerki part: **26% in 2001-25 vs 4.6% in 1981-2000**. |
 | 5 | Long-term trends | Observed Kerki annual flow 1936-85 (33 complete years): **-11.5%/decade (p < 0.001)**, but the gauge is not naturalised. Near-natural headwater gauges show no significant trend: Gunt-Khorog 1940-2020, -1.1%/decade (p = 0.14); Kofarnihon 1934-91 (p = 0.86). ERA5-Land runoff over the Kerki catchment, 1951-2025: **no trend (-0.4%/decade, p = 0.78)**; +6.8%/decade over 1951-90 and **-11.4%/decade over 1991-2025 (p = 0.002)**. CHIRPS precipitation does not confirm the post-1991 decline (-3.2%/decade, p = 0.19). |
@@ -100,6 +100,39 @@ Afghanistan's share (`fairshare_scenarios.csv`; km³ = share × 78.46):
 | Monte Carlo (Dirichlet weights, all variants) | median 16.7; 5-95% 11.0-26.2 | median 13.1 |
 
 One-at-a-time sensitivity (`fairshare_oat_sensitivity.csv`): raising the weight on existing use or alternatives lowers Afghanistan's share, down to 3.3% and 7.0% at full weight. Raising the weight on contribution (ERA5-Land), basin population or irrigated area raises it, up to 33.4%, 32.9% and 21.7%. **A contribution-only allocation is the single most favourable rule for Afghanistan only if the project's contribution estimate (about 33%) is accepted. On FAO's 15% it is no better than equal weights.** The result therefore depends first on resolving the 15%-vs-33% contribution question (REM-8 cross-checks).
+
+### 2.1 Update T33 (2026-12-07): re-run on the REM-8 gauge-corrected contribution range
+Script `src/fairshare_t33.py`; outputs `data/processed/addon/fairshare_t33_*.csv`; log `logs/fairshare_t33_run1.txt`. These **supersede the ERA5-Land and TerraClimate raw-contribution rows above** for reporting. The REM-9 files are kept for provenance.
+
+**Contribution input.** The six REM-8 S1 estimates (gauge-corrected generation; three products × two correction variants; `data/processed/crosscheck/reconciliation_screening.csv`) give an Afghan share of **26.77-32.34%**, that is **19.62-22.31 km³** of Kerki totals of **68.98-78.73 km³**. The low end is GLDAS-2.0 variant A; the high end is ERA5-Land variant A. FAO 2012 (11.7 of 78.46 km³, 14.91%) is kept as the comparison. *Assumption:* REM-8 corrects Afghan versus non-Afghan generation only, so the non-Afghan total is split among TJK/KGZ/UZB/TKM by the raw ERA5-Land country ratios. This does not affect Afghanistan's contribution share.
+
+Afghanistan's share. The variants are use/irrigated × population basis, as in section 2. km³ = share × 78.46.
+
+| Scenario | FAO 2012 (comparison) | REM-8 low (26.77%) | REM-8 high (32.34%) |
+|---|---|---|---|
+| S0 pure contribution | 14.91% (11.70 km³) | 26.77% (21.00 km³; 19.62 of its own Kerki total) | 32.34% (25.37 km³; 22.31 of its own Kerki total) |
+| S1 equal weights, 7 factors | 14.56-16.12% (11.43-12.65) | 16.26-17.81% (12.76-13.97) | 17.05-18.61% (13.38-14.60) |
+| S2 physical-geography emphasis | 15.33-17.44% (12.02-13.68) | 20.07-22.18% (15.75-17.40) | 22.30-24.41% (17.49-19.15) |
+| S3 existing-use emphasis | 9.87-12.06% (7.74-9.47) | 10.86-13.05% (8.52-10.24) | 11.32-13.52% (8.88-10.60) |
+| S4 needs emphasis | 26.27-29.50% (20.61-23.15) | 28.05-31.28% (22.01-24.54) | 28.89-32.11% (22.66-25.20) |
+| S5 contribution-anchored (0.5) | 14.71-15.62% (11.54-12.25) | 20.64-21.54% (16.19-16.90) | 23.42-24.33% (18.38-19.09) |
+| Ref. status quo (Protocol 566) | 3.30% (2.59) | n/a | n/a |
+
+**Monte Carlo** (Dirichlet(1) weights over 7 factors, N = 20,000, seed 20261207):
+
+| Contribution set | Median | 5-95% | Median km³ |
+|---|---|---|---|
+| REM-8 corrected (6 estimates) | 16.54% | 11.20-22.72% | 12.97 |
+| FAO 2012 | 14.37% | 10.29-19.93% | 11.27 |
+
+**One-at-a-time:**
+* With all weight on contribution, the share is 26.77-32.34% (REM-8) against 14.91% (FAO).
+* With all weight on existing use, it is 3.30%; on alternatives, 6.96%; on basin population, 32.91%. These three do not depend on the contribution source.
+
+**Reading.**
+* Replacing FAO with the REM-8 range raises Afghanistan's share by about 1-2 points under equal weights, about 5-7 points under the physical-geography and contribution-anchored weightings, and about 12-17 points under pure contribution.
+* Under random weights the median moves by about 2 points (14.37% → 16.54%), because contribution is one of seven factors.
+* Rules that weight existing use stay low (about 11-14%) whichever contribution estimate is used.
 
 ## 3. Can Qosh Tepa be offset? (`qosh_offset_scenarios.csv`, `qosh_offset_required_gain.csv`)
 Assumptions:

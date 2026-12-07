@@ -1,0 +1,64 @@
+REM-8 S1 Afghan contribution shares: {'contribution_REM8_ERA5Land_A': 32.34, 'contribution_REM8_ERA5Land_B': 31.59, 'contribution_REM8_GLDAS20_A': 26.77, 'contribution_REM8_GLDAS20_B': 27.34, 'contribution_REM8_TerraClimate_A': 28.45, 'contribution_REM8_TerraClimate_B': 28.25}
+S0 pure contribution                     | FAO 2012 (comparison)                    | 14.91-14.91 % | 11.7-11.7 km3
+S0 pure contribution                     | REM-8 low (contribution_REM8_GLDAS20_A)  | 26.77-26.77 % | 21.0-21.0 km3
+S0 pure contribution                     | REM-8 high (contribution_REM8_ERA5Land_A | 32.34-32.34 % | 25.37-25.37 km3
+S1 equal weights, 7 factors              | FAO 2012 (comparison)                    | 14.56-16.12 % | 11.43-12.65 km3
+S1 equal weights, 7 factors              | REM-8 low (contribution_REM8_GLDAS20_A)  | 16.26-17.81 % | 12.76-13.97 km3
+S1 equal weights, 7 factors              | REM-8 high (contribution_REM8_ERA5Land_A | 17.05-18.61 % | 13.38-14.6 km3
+S2 physical-geography emphasis (contribu | FAO 2012 (comparison)                    | 15.33-17.44 % | 12.02-13.68 km3
+S2 physical-geography emphasis (contribu | REM-8 low (contribution_REM8_GLDAS20_A)  | 20.07-22.18 % | 15.75-17.4 km3
+S2 physical-geography emphasis (contribu | REM-8 high (contribution_REM8_ERA5Land_A | 22.3-24.41 % | 17.49-19.15 km3
+S3 existing-use emphasis (use 0.5, other | FAO 2012 (comparison)                    | 9.87-12.06 % | 7.74-9.47 km3
+S3 existing-use emphasis (use 0.5, other | REM-8 low (contribution_REM8_GLDAS20_A)  | 10.86-13.05 % | 8.52-10.24 km3
+S3 existing-use emphasis (use 0.5, other | REM-8 high (contribution_REM8_ERA5Land_A | 11.32-13.52 % | 8.88-10.6 km3
+S4 needs emphasis (pop 0.25, need 0.2, a | FAO 2012 (comparison)                    | 26.27-29.5 % | 20.61-23.15 km3
+S4 needs emphasis (pop 0.25, need 0.2, a | REM-8 low (contribution_REM8_GLDAS20_A)  | 28.05-31.28 % | 22.01-24.54 km3
+S4 needs emphasis (pop 0.25, need 0.2, a | REM-8 high (contribution_REM8_ERA5Land_A | 28.89-32.11 % | 22.66-25.2 km3
+S5 contribution-anchored (contribution 0 | FAO 2012 (comparison)                    | 14.71-15.62 % | 11.54-12.25 km3
+S5 contribution-anchored (contribution 0 | REM-8 low (contribution_REM8_GLDAS20_A)  | 20.64-21.54 % | 16.19-16.9 km3
+S5 contribution-anchored (contribution 0 | REM-8 high (contribution_REM8_ERA5Land_A | 23.42-24.33 % | 18.38-19.09 km3
+Ref status quo (Protocol 566 limits incl | FAO 2012 (comparison)                    | 3.3-3.3 % | 2.59-2.59 km3
+MC {'subset': 'REM-8 corrected (6 S1 estimates)', 'country': 'Afghanistan', 'n': 20000, 'p05': np.float64(11.2), 'p25': np.float64(14.15), 'median': np.float64(16.54), 'p75': np.float64(19.07), 'p95': np.float64(22.72), 'median_km3_of_78_46': np.float64(12.97)}
+MC {'subset': 'FAO 2012 (comparison)', 'country': 'Afghanistan', 'n': 20000, 'p05': np.float64(10.29), 'p25': np.float64(12.49), 'median': np.float64(14.37), 'p75': np.float64(16.53), 'p95': np.float64(19.93), 'median_km3_of_78_46': np.float64(11.27)}
+OAT FAO 2012 (co contribution 0.0 16.32
+OAT FAO 2012 (co contribution 1.0 14.91
+OAT FAO 2012 (co basin_area 0.0 16.1
+OAT FAO 2012 (co basin_area 1.0 16.22
+OAT FAO 2012 (co basin_population 0.0 13.32
+OAT FAO 2012 (co basin_population 1.0 32.91
+OAT FAO 2012 (co pop_dependence 0.0 15.99
+OAT FAO 2012 (co pop_dependence 1.0 16.85
+OAT FAO 2012 (co existing_use 0.0 18.25
+OAT FAO 2012 (co existing_use 1.0 3.3
+OAT FAO 2012 (co alternatives 0.0 17.64
+OAT FAO 2012 (co alternatives 1.0 6.96
+OAT FAO 2012 (co irrigated_area 0.0 15.19
+OAT FAO 2012 (co irrigated_area 1.0 21.67
+OAT REM-8 low (c contribution 0.0 16.32
+OAT REM-8 low (c contribution 1.0 26.77
+OAT REM-8 low (c basin_area 0.0 18.08
+OAT REM-8 low (c basin_area 1.0 16.22
+OAT REM-8 low (c basin_population 0.0 15.29
+OAT REM-8 low (c basin_population 1.0 32.91
+OAT REM-8 low (c pop_dependence 0.0 17.97
+OAT REM-8 low (c pop_dependence 1.0 16.85
+OAT REM-8 low (c existing_use 0.0 20.23
+OAT REM-8 low (c existing_use 1.0 3.3
+OAT REM-8 low (c alternatives 0.0 19.62
+OAT REM-8 low (c alternatives 1.0 6.96
+OAT REM-8 low (c irrigated_area 0.0 17.17
+OAT REM-8 low (c irrigated_area 1.0 21.67
+OAT REM-8 high ( contribution 0.0 16.32
+OAT REM-8 high ( contribution 1.0 32.34
+OAT REM-8 high ( basin_area 0.0 19.0
+OAT REM-8 high ( basin_area 1.0 16.22
+OAT REM-8 high ( basin_population 0.0 16.22
+OAT REM-8 high ( basin_population 1.0 32.91
+OAT REM-8 high ( pop_dependence 0.0 18.9
+OAT REM-8 high ( pop_dependence 1.0 16.85
+OAT REM-8 high ( existing_use 0.0 21.16
+OAT REM-8 high ( existing_use 1.0 3.3
+OAT REM-8 high ( alternatives 0.0 20.55
+OAT REM-8 high ( alternatives 1.0 6.96
+OAT REM-8 high ( irrigated_area 0.0 18.1
+OAT REM-8 high ( irrigated_area 1.0 21.67
