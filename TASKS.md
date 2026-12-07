@@ -37,3 +37,4 @@ Legend: [x] done with evidence, [~] partly, [ ] open, [!] blocked on a human (se
 - [x] T33 Re-run fair-share scenarios with REM-8's corrected contribution range (src/fairshare_t33.py; data/processed/addon/fairshare_t33_*.csv; report section 2.1)
 - [x] T34 REM-7 research paper DRAFT for author review (EJRH format; not submitted): reports/drafts/research_paper_draft.md/.docx, evidence_register.md, reference_checklist.md, submission_notes.md
 - [ ] T35 Author review of the draft: CRediT roles, AI tool name, funding, journal choice, open items in reports/drafts/reference_checklist.md
+- [x] T36 REM-6 position paper DRAFT (Output B; not published): reports/drafts/position_paper_draft.md/.docx and position_paper_evidence.md
