@@ -49,7 +49,7 @@ Status: **C** = carried; **C+** = carried and strengthened in this revision; **N
 ## Later decisions
 | Item | Status |
 |---|---|
-| Byline: name, "Independent Researcher, United Kingdom", ORCID, corresponding-email placeholder | C+. The email placeholder `[author email]` was missing and is now added. No degrees, schools or nationality in the byline. |
+| Byline: name, "Independent Researcher, United Kingdom", ORCID, corresponding email (sabawoon.nezami@gmail.com) | C+. Email filled in (7 Dec 2026). No degrees, schools or nationality in the byline. |
 | One-line author note (University of Essex, MA International Relations) | C. At the end, as one line. |
 | Essex in an affiliation only if a title is granted in writing | N/A. It appears only in the author note. |
 | Competing interests: "The author declares no competing interests." | C+. Added. |

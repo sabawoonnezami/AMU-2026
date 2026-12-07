@@ -7,7 +7,7 @@
 **Sabawoon Nezami**\
 Independent Researcher, United Kingdom\
 ORCID: [0009-0001-9520-3876](https://orcid.org/0009-0001-9520-3876)\
-Corresponding author: [author email]
+Corresponding author: sabawoon.nezami@gmail.com
 
 *This is a position paper. It argues a case for Afghanistan. The hydrological figures come from a separate, neutral research paper (Nezami, 2026) that sets out the data, methods and uncertainties in full. Code, data and logs: [Zenodo DOI to be added].*
 
