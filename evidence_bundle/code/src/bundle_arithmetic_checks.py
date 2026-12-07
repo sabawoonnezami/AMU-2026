@@ -46,23 +46,58 @@ chk('C2', 'Lowest generation estimate per resident (m3)', afg_lo * 1e9 / pop, 18
 chk('C3', 'Highest generation estimate per resident (m3)', afg_hi * 1e9 / pop, 2062, 0.5, 'population %d' % pop)
 chk('C4', 'Use 5.3 km3 per resident (m3)', 5.3e9 / pop, 490, 0.5, 'population %d' % pop)
 chk('D1', 'Downstream canal losses: Karakum 3.47 + Karshi 0.78 + Amu-Bukhara 0.46 (km3/yr)', 3.47 + 0.78 + 0.46, 4.7, 0.05, 'values as stated in the evidence register; efficiency review')
+# Glacier: the papers quote 1.6–1.8% (1.56–1.79%) of corrected Kerki generation (68.98–78.73 km3), not of screening runoff.
+tot = [float(r['total_km3']) for r in sh.values()]
+loss = 1.232  # Table 11 total, km3 we/yr
+chk('E1a', 'Glacier mass loss as % of highest corrected Kerki generation', loss / max(tot) * 100, 1.56, 0.005, 'Table 11 total 1.232 km3; reconciliation_screening.csv S1 totals')
+chk('E1b', 'Glacier mass loss as % of lowest corrected Kerki generation', loss / min(tot) * 100, 1.79, 0.005, 'Table 11 total 1.232 km3; reconciliation_screening.csv S1 totals')
+chk('E1c', 'Glacier mass loss as % of observed Kerki mean 53.4 km3', loss / DEN * 100, 2.3, 0.05, 'Table 11; denominator %.1f' % DEN)
 gl = [r for r in rd('glacier/glacier_imbalance_vs_screening_runoff.csv') if r['country'].startswith('ALL')]
 for r in gl:
-    if r['dataset'] == 'ERA5-Land':
-        chk('E1', 'Glacier mass loss as % of screening runoff, Kerki catchment (ERA5-Land basis; the papers quote about 1.6%)', float(r['imbalance_pct_of_screening_runoff']), 1.6, 0.06, 'glacier_imbalance_vs_screening_runoff.csv')
-    else:
-        rows.append(dict(check_id='E2', description='Same ratio on the TerraClimate basis (for information; the papers quote the ERA5-Land value)', computed='%.4f' % float(r['imbalance_pct_of_screening_runoff']),
-                         quoted='1.6 (ERA5-Land)', tolerance='', result='INFO', inputs='glacier_imbalance_vs_screening_runoff.csv'))
-og = [r for r in rd('addon/qosh_offset_required_gain.csv') if r['qt_case'].startswith('QT_low_6.37')]
-vals = []
-for r in og:
-    try:
-        vals.append(float(r['required_gain_pp']))
-    except ValueError:
-        pass
-rows.append(dict(check_id='F1', description='Offset: required gain range, 6.37 km3 case (all scenario rows that are reachable)', computed='%.1f-%.1f' % (min(vals), max(vals)),
-                 quoted='12.9-23.0', tolerance='', result='AGREES' if (round(min(vals), 1), round(max(vals), 1)) == (12.9, 23.0) else 'SEE NOTE',
-                 inputs='qosh_offset_required_gain.csv; the quoted range may refer to a defined subset of rows'))
+    tag = 'E2a' if r['dataset'] == 'ERA5-Land' else 'E2b'
+    q = 1.55 if r['dataset'] == 'ERA5-Land' else 2.10
+    chk(tag, 'Same mass loss as %% of uncorrected %s screening runoff (named for comparison; not the paper headline)' % r['dataset'],
+        float(r['imbalance_pct_of_screening_runoff']), q, 0.005, 'glacier_imbalance_vs_screening_runoff.csv')
+
+# Offset: the quoted 12.9–23.0 (and 14.9–27.5) points are the central-assumption rows of Table 8, not every reachable scenario.
+def offset_gain(prefix):
+    out = []
+    for r in rd('addon/qosh_offset_required_gain.csv'):
+        if (r['qt_case'].startswith(prefix) and r['e0'] == '0.4' and r['lined_loss'] == '0.05'
+                and r['return_frac'] == '0.0' and r['unlined_loss'].startswith('sequential')
+                and r['recoverable_f'] in ('1/3', '0.4', '1/2')):
+            out.append(float(r['required_gain_pp']))
+    return out
+
+def chk_range(cid, desc, vals, quoted, inputs):
+    comp = '%.1f-%.1f' % (min(vals), max(vals))
+    ok = (round(min(vals), 1), round(max(vals), 1)) == quoted
+    rows.append(dict(check_id=cid, description=desc, computed=comp, quoted='%.1f-%.1f' % quoted, tolerance='',
+                     result='AGREES' if ok else 'DIFFERS', inputs=inputs))
+
+chk_range('F1', 'Offset required-gain range, 6.37 km3 case, Table 8 central assumptions (e0=0.40, lined loss 0.05, no return flow, sequential unlined loss, f=1/3, 0.4, 1/2)',
+          offset_gain('QT_low_6.37'), (12.9, 23.0),
+          'qosh_offset_required_gain.csv; the same filter on all reachable rows would give a wider range (documented previously as 8.2–31.4)')
+chk_range('F2', 'Offset required-gain range, 7.1 km3 case, same central assumptions',
+          offset_gain('QT_Faizee_2026_7.1'), (14.9, 27.5), 'qosh_offset_required_gain.csv; Table 8')
+
+# Position-paper ratios (PP-B-04), from their stated inputs.
+downstream = 39.5  # Turkmenistan 19.7 + Uzbekistan 19.8, 2010–2015, Sorokin (2016) as derived
+chk('G1a', 'Downstream intake versus Afghan use, lower ratio (39.5 / 5.3)', downstream / 5.3, 7.5, 0.05, 'Sorokin 2016 derived 39.5 km3; use upper bound 5.3 km3')
+chk('G1b', 'Downstream intake versus Afghan use, upper ratio (39.5 / 2.1)', downstream / 2.1, 18.8, 0.05, 'Sorokin 2016 derived 39.5 km3; use lower bound 2.1 km3')
+s1eq = [float(r['share_pct']) for r in rd('addon/fairshare_t33_scenarios.csv')
+        if r['country'] == 'Afghanistan' and r['scenario'].startswith('S1 equal') and r['contribution_source'].startswith('REM-8')]
+p566 = [float(r['share_pct']) for r in rd('addon/fairshare_t33_scenarios.csv')
+        if r['country'] == 'Afghanistan' and r['scenario'].startswith('Ref')][0]
+chk('G2a', 'Equal-weight share versus Protocol 566, lower ratio', min(s1eq) / p566, 4.9, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, min %.2f; Protocol 566 %.2f' % (min(s1eq), p566))
+chk('G2b', 'Equal-weight share versus Protocol 566, upper ratio', max(s1eq) / p566, 5.6, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, max %.2f; Protocol 566 %.2f' % (max(s1eq), p566))
+s1_pct = [float(r[k]) for r in sh.values() for k in r if 'share' in k.lower() or k.endswith('_pct')]
+# fallback: from km3
+if not s1_pct:
+    s1_pct = [float(r['afg_km3']) / float(r['total_km3']) * 100 for r in sh.values()]
+fao = 11.7 / 78.46 * 100
+chk('G3a', 'Corrected generation share versus FAO 14.91%, lower ratio', min(s1_pct) / fao, 1.8, 0.05, 'S1 share min %.2f; FAO 11.7 of 78.46 km3 = %.2f' % (min(s1_pct), fao))
+chk('G3b', 'Corrected generation share versus FAO 14.91%, upper ratio', max(s1_pct) / fao, 2.2, 0.05, 'S1 share max %.2f; FAO 11.7 of 78.46 km3 = %.2f' % (max(s1_pct), fao))
 with open(os.path.join(P, 'addon', 'arithmetic_checks.csv'), 'w', newline='') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
     w.writeheader()

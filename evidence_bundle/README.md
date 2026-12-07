@@ -8,7 +8,7 @@
 
 A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of 47 own-analysis claims to its script, data file, log, figure or scene, and gauge check. It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.
 
-**Status: draft v0.1, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 7 December 2026 from repository commit 2122d2e (7 December 2026); working copy had uncommitted changes to the inputs.
+**Status: draft v0.1, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 7 December 2026 from repository commit b2928fe (7 December 2026).
 
 ## Author
 
@@ -49,7 +49,7 @@ The e-mail archive `AMU-2026_evidence_bundle_v0.1.zip` is 16.5 MB (within a typi
 
 ## What is not included
 
-Restricted or unlicensed source data are not redistributed: the raw GRDC daily records (only derived summary statistics are included; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany), raw downloads, copyrighted documents, UNH/NEESPI row-level series and one per-glacier table (1 file(s) excluded). `LICENCE_CHECK.md` explains how to obtain each. The author's private notes are not part of the bundle. A scan of 1282 text files for keys, tokens and credentials found nothing.
+Restricted or unlicensed source data are not redistributed: the raw GRDC daily records (only derived summary statistics are included; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany), raw downloads, copyrighted documents, UNH/NEESPI row-level series and one per-glacier table (1 file(s) excluded). `LICENCE_CHECK.md` explains how to obtain each. The author's private notes are not part of the bundle. A scan of 1284 text files for keys, tokens and credentials found nothing.
 
 ## Licence (suggestion, pending the author's approval)
 

@@ -1,6 +1,6 @@
 # Validation and uncertainty
 
-Status: draft v0.1, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 2122d2e (7 December 2026); working copy had uncommitted changes to the inputs.
+Status: draft v0.1, not peer reviewed; every modelled figure is screening-grade. Built from repository commit b2928fe (7 December 2026).
 
 ## 1. Approach
 
