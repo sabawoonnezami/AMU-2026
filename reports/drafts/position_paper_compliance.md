@@ -1,11 +1,11 @@
-# Position paper: compliance with the binding rulebook (draft v2, 2026-12-07)
-Rulebook: `docs/PROJECT_CONCLUSIONS_AND_STANDARDS.md` (commit 3e77bed). Paper: `position_paper_draft.md`.
+# Position paper: compliance with the binding rulebook (draft v2, revised for standard C13, 2026-12-07)
+Rulebook: `docs/PROJECT_CONCLUSIONS_AND_STANDARDS.md` (commit 3e05b5d). Paper: `position_paper_draft.md`.
 Status: **C** = carried; **C+** = carried and strengthened in this revision; **N/A** = not applicable, with the reason.
 
 ## B. Position-paper must-carry items
 | Item | Where in the paper | Change in this revision |
 |---|---|---|
-| B1 Core demand: "we need what we contribute" | Exec summary (anchor demand, in those words); §5 final paragraphs; §11 Afghan rec 1; §12 | C+. The slogan is now stated verbatim. §5 adds that contribution is not decisive alone and does not claim it is (A8). |
+| B1 Core demand (elevated under C13) | Principal findings; executive summary; §5; §11, recommendation 1 to the authorities of Afghanistan; §12 | C+. The blunt wording "we need what we contribute" has been replaced, consistently, by: "Afghanistan seeks only what it brings to the river: an equitable share commensurate with the waters it contributes." §5 still states that contribution is not decisive alone (A8). |
 | B2 Framing: excluded from the start, fair share overdue | Title of §1 ("Excluded from the start"); §1 closes "A fair share is overdue"; exec summary opening | C+. Added the concrete exclusion facts (A3). |
 | B3 Minister, 19 Nov 2026 (right; 6–10 km³ "possible" by actual flow) | Principal findings; §7 (new section "What downstream has already said"); §11 downstream rec 1; §12 | **Added/fixed.** The minister is named (Shavkat Khamraev; Kun.uz spells it Hamrayev). The "right" sentence is quoted exactly from Kun.uz, which carries it as a direct quote; UzDaily and the Times of Central Asia paraphrase it. "Possible" is attributed only to UzDaily; the Times of Central Asia's own words ("could be reasonable") are labelled as theirs. Every place carries a citation. |
 | B3 President, 8 Oct 2026 (monitoring, dialogue) | Principal findings; §4; §7; §10 step 1; §12 | C+. Exact quotes with date, venue (Awaza) and source (Gazeta.uz; Afghanistan International concurs). |
@@ -30,7 +30,7 @@ Status: **C** = carried; **C+** = carried and strengthened in this revision; **N
 | A8 Law: contribution not decisive; status quo 3.30% | §5 | C+. "Contribution is not decisive on its own" is now explicit. |
 | A9 Need and trends: drought 26% vs 4.6%; Kerki decline fits withdrawals | §3 | **Added** the Kerki/headwater comparison, with the ERA5-Land post-1991 decline stated as unconfirmed (so nothing is overstated). |
 
-## C. Standards (all 12)
+## C. Standards (all 13)
 | # | Standard | How the paper meets it |
 |---|---|---|
 | 1 | Afghanistan at the centre | Every section asks what the point means for Afghanistan; recommendations lead with the Afghan authorities. |
@@ -45,6 +45,7 @@ Status: **C** = carried; **C+** = carried and strengthened in this revision; **N
 | 10 | Strategic and creative | Reciprocal-data chip, public application, bundle, lining-for-water with three precedents, dashboard, pilot, joint accounting. |
 | 11 | Novelty stated honestly | No "first" claim in this paper. "The most direct signal yet" was removed. |
 | 12 | Author approval first | Header reads "DRAFT for the author's review"; nothing published. |
+| 13 | Dignified, diplomatic and respectful voice | Applied throughout this revision (7 Dec 2026). The core demand is restated in an elevated form (see B1). Every section heading, the principal-findings labels, the recommendation audience lines and the conclusion have been recast in a statesmanlike register. Neighbouring states, their ministers and presidents, and the present authorities of Afghanistan are referred to respectfully. Colloquial or combative phrasing ("we need what we contribute", "weak hand", "residue", "plainly", "Strategy, not enmity", "Downstream waste", "Taliban government" in the body) has been removed or recast, without changing figures or citations. Bibliographic titles that contain the word "Taliban" are left as published. The corresponding-author email is present; the only remaining placeholder is the Zenodo DOI, which is flagged as such. |
 
 ## Later decisions
 | Item | Status |
