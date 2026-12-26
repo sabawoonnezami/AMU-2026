@@ -1,0 +1,198 @@
+                          product                                         stac_units                      stac_scale           stac_end images_per_year  kerki_mean_depth_mm
+0                       ERA5-Land                                                  m                            None         2026-10-01           12-12           270.359080
+1                    TerraClimate                                                 mm                            None         2024-12-01           12-12           198.596565
+2                      FLDAS Noah                                 kg/m^2/s; kg/m^2/s                      None; None         2026-10-01           12-12            67.772020
+3                  GLDAS-2.0 Noah                                     kg/m^2; kg/m^2                      None; None         2014-12-31       2920-2928           180.573319
+4                  GLDAS-2.1 Noah                                     kg/m^2; kg/m^2                      None; None         2026-11-16       2920-2928           141.455205
+5         GLDAS-2.2 CLSM GRACE-DA                                 kg/m^2/s; kg/m^2/s                      None; None         2026-09-30         365-366            16.878214
+6     CHIRPS (P of both balances)                                          mm/pentad                            None         2026-09-26           72-72           342.832596
+7  MOD16A2GF (ET of CHIRPS-MOD16)                                        kg/m^2/8day                             0.1         2025-12-27           46-46           219.085015
+8  PML-V2.2a (ET of CHIRPS-PML22)  not in saved STAC set; run log: int, mm/day x 100  0.01 (EE catalog, per run log)  2024-12 (run log)           46-46           249.530509
+             product  first_year_available  last_year_available  years_in_1991_2020_window window_used
+0          ERA5-Land                  1951                 2025                         30   1991-2020
+1       TerraClimate                  1958                 2024                         30   1991-2020
+2              FLDAS                  1982                 2025                         30   1991-2020
+3          GLDAS-2.0                  1950                 2014                         24   1991-2014
+4          GLDAS-2.1                  2001                 2025                         20   2001-2020
+5  GLDAS-2.2 CLSM-DA                  2004                 2025                         17   2004-2020
+6       CHIRPS-MOD16                  2001                 2025                         20   2001-2020
+7       CHIRPS-PML22                  2001                 2024                         20   2001-2020
+         dataset variant                      period_label years_used     afg     tot   share
+0      ERA5-Land       A  nominal 1991-2020 (as published)  1991-2020  22.306  68.980  32.337
+1      ERA5-Land       A                  common 1991-2014  1991-2014  22.630  69.928  32.361
+2      ERA5-Land       A                  common 2001-2014  2001-2014  20.553  65.161  31.542
+3      ERA5-Land       B  nominal 1991-2020 (as published)  1991-2020  21.916  69.375  31.590
+4      ERA5-Land       B                  common 1991-2014  1991-2014  22.225  70.317  31.607
+5      ERA5-Land       B                  common 2001-2014  2001-2014  20.252  65.608  30.869
+6      GLDAS-2.0       A  nominal 1991-2020 (as published)  1991-2014  19.622  73.293  26.772
+7      GLDAS-2.0       A                  common 1991-2014  1991-2014  19.622  73.293  26.772
+8      GLDAS-2.0       A                  common 2001-2014  2001-2014  18.144  72.072  25.175
+9      GLDAS-2.0       B  nominal 1991-2020 (as published)  1991-2014  20.050  73.330  27.343
+10     GLDAS-2.0       B                  common 1991-2014  1991-2014  20.050  73.330  27.343
+11     GLDAS-2.0       B                  common 2001-2014  2001-2014  18.515  72.045  25.700
+12  TerraClimate       A  nominal 1991-2020 (as published)  1991-2020  20.918  73.537  28.446
+13  TerraClimate       A                  common 1991-2014  1991-2014  21.071  74.872  28.143
+14  TerraClimate       A                  common 2001-2014  2001-2014  20.451  74.833  27.329
+15  TerraClimate       B  nominal 1991-2020 (as published)  1991-2020  22.238  78.727  28.247
+16  TerraClimate       B                  common 1991-2014  1991-2014  22.421  80.168  27.967
+17  TerraClimate       B                  common 2001-2014  2001-2014  21.767  80.066  27.186
+reproduction max abs share diff vs published reconciliation: 4.551138852448844e-05
+         station                                     name                               river     country  complete_years_total  first_complete  last_complete  complete_years_from_1993 years_from_1993  complete_years_to_1992  has_region
+0          16223                                     Kirk                              Sanzar         UZB                    65            1949           2015                        23       1993-2015                      42       False
+1          17050                            Gunt - Khorog                                Gunt         TAJ                    78            1940           2020                        25       1993-2020                      53        True
+2          17089             Vakhsh - Tutkaul (Sariguzar)                              Vakhsh         TAJ                    45            1968           2015                        20       1993-2015                      25        True
+3          17194               Tupalang - kishl.  Zarchob                            Tupalang         UZB                    23            1993           2015                        23       1993-2015                       0        True
+4          17211            Sangardak - kishl. King Guzar                           Sangardak         UZB                    79            1929           2015                        23       1993-2015                      56        True
+5          17223                     р. Sherabad - Maidan                                 NaN         UZB                    77            1929           2015                        23       1993-2015                      54        True
+6          17231             Qashqadarya village Varganza                         Qashqadarya         UZB                    88            1927           2015                        23       1993-2015                      65        True
+7          17236            Qashqadarya village Chirakchi                         Qashqadarya         UZB                    79            1927           2015                        23       1993-2015                      56        True
+8          17257            Tanhizidarya village Qattagan                        Tanhizidarya         UZB                    83            1927           2015                        23       1993-2015                      60        True
+9          17260           Yakkabagdarya - kishl. Tataren                       Yakkabagdarya         UZB                    85            1931           2015                        23       1993-2015                      62        True
+10         17275       Kichikuryadarya - kishl.  Gumbulak                     Kichikuryadarya         UZB                    43            1959           2015                        23       1993-2015                      20        True
+11         17279           Uryadarya - kischl.  Bazartepa                           Uryadarya         UZB                    81            1929           2015                        23       1993-2015                      58        True
+12         17288                Zeravshan - Dupuli bridge                                 NaN         TAJ                    35            1960           1994                         2       1993-1994                      33        True
+13         17344                    Magiyandarya - Sudzhi                                 NaN         TAJ                    72            1915           1995                         3       1993-1995                      69        True
+14         17461         Inflow to Rovatkhodzha hydrowork                           Zeravshan         NaN                    25            1991           2015                        23       1993-2015                       2        True
+15         17462            Kysylsuu West - Daraut-Korgan                        Kysylsu West         KYG                     9            2002           2017                         9       2002-2017                       0        True
+16         17464       Akdarya (Ak-Su) - kischl.  Hisarak                                 NaN         UZB                    86            1927           2015                        22       1993-2015                      64        True
+17  NEESPI_17189          R.SURKHANDAR'YA - KISHL.SHURCHI  Amu Darya/Panj/Vakhsh/Surkhandarya  Uzbekistan                    37            1970           2006                        14       1993-2006                      23        True
+18  NEESPI_17193         R.SURKHANDAR'YA - KISHL.MANGUZAR  Amu Darya/Panj/Vakhsh/Surkhandarya  Uzbekistan                    56            1936           2006                        11       1993-2006                      45       False
+19  NEESPI_17403  R.SURKHANDAR'YA - N.UZHNOSURKHAN.VDKHR.  Amu Darya/Panj/Vakhsh/Surkhandarya  Uzbekistan                    24            1978           2006                        14       1993-2006                      10       False
+         station       dataset  n_early  n_late  ratio_early  ratio_late  change_pct  change_pct_lo95  change_pct_hi95
+0          17050     ERA5-Land       42      25        1.156       1.133      -1.943          -10.041            6.554
+1          17050  TerraClimate       35      25        0.685       0.688       0.426          -11.283           14.721
+2          17050         FLDAS       11      25        0.229       0.381      66.571           35.882          106.612
+3          17050     GLDAS-2.0       43      19        1.377       1.339      -2.786          -13.344            8.747
+4          17089     ERA5-Land       25      20        1.061       0.972      -8.385          -14.383           -1.891
+5          17089  TerraClimate       25      20        0.488       0.510       4.506           -9.688           19.766
+6          17089         FLDAS       11      20        0.205       0.151     -26.095          -34.191          -18.325
+7          17089     GLDAS-2.0       25      19        0.459       0.455      -0.914          -13.827           14.281
+8          17211     ERA5-Land       40      23        1.497       1.554       3.811           -6.722           17.641
+9          17211  TerraClimate       34      23        0.420       0.483      14.774           -2.786           36.164
+10         17211         FLDAS       11      23        0.142       0.198      39.035            6.685           82.599
+11         17211     GLDAS-2.0       41      22        0.162       0.201      24.436            1.673           53.568
+12         17223     ERA5-Land       37      23        1.085       1.532      41.180           23.126           64.803
+13         17223  TerraClimate       31      23        0.983       1.491      51.722           29.272           76.019
+14         17223         FLDAS       11      23        0.181       0.246      36.142           -1.985           89.336
+15         17223     GLDAS-2.0       38      22        0.242       0.456      88.150           54.679          130.037
+16         17231     ERA5-Land       42      23        0.622       0.540     -13.258          -21.914           -3.038
+17         17231  TerraClimate       35      23        0.469       0.514       9.729           -4.746           25.982
+18         17231         FLDAS       11      23        0.137       0.157      14.188          -11.553           45.239
+19         17231     GLDAS-2.0       43      22        0.122       0.159      30.200           -0.636           69.703
+20         17236     ERA5-Land       40      23        2.028       2.320      14.440           -1.860           35.383
+21         17236  TerraClimate       33      23        1.132       1.612      42.507           24.273           66.660
+22         17236         FLDAS       11      23        0.688       0.934      35.897            1.077           79.020
+23         17236     GLDAS-2.0       41      22        0.335       0.515      53.796           31.020           82.447
+24         17257     ERA5-Land       38      23        1.878       1.787      -4.848          -17.440            8.607
+25         17257  TerraClimate       31      23        0.837       0.982      17.320            2.721           34.948
+26         17257         FLDAS       10      23        0.685       0.778      13.576          -19.374           51.170
+27         17257     GLDAS-2.0       39      22        0.341       0.395      15.918           -4.221           40.198
+28         17260     ERA5-Land       42      23        1.880       2.088      11.066            0.299           24.470
+29         17260  TerraClimate       35      23        0.795       0.975      22.717            7.658           38.969
+30         17260         FLDAS       11      23        0.577       0.844      46.292           14.028           84.797
+31         17260     GLDAS-2.0       43      22        0.254       0.331      30.115            5.294           60.014
+32         17275     ERA5-Land       20      23        3.520       2.660     -24.427          -46.038           -0.484
+33         17275  TerraClimate       20      23        5.856       6.263       6.952          -27.795           49.174
+34         17275         FLDAS       10      23        0.913       0.678     -25.800          -59.496           17.451
+35         17275     GLDAS-2.0       20      22        1.312       1.653      26.026           -6.183           68.753
+36         17279     ERA5-Land       39      23        2.646       2.706       2.282          -10.356           18.462
+37         17279  TerraClimate       32      23        1.964       2.349      19.625            2.313           41.352
+38         17279         FLDAS       10      23        0.606       0.921      51.942            3.519          114.135
+39         17279     GLDAS-2.0       40      22        0.338       0.520      53.708           26.446           91.507
+40         17464     ERA5-Land       41      22        1.190       1.178      -0.973           -9.058            8.356
+41         17464  TerraClimate       34      22        0.514       0.575      12.009           -0.434           25.832
+42         17464         FLDAS       11      22        0.464       0.575      24.076            2.324           49.862
+43         17464     GLDAS-2.0       42      21        0.258       0.291      12.844           -6.110           34.923
+44  NEESPI_17189     ERA5-Land       23      14        2.125       2.247       5.775           -8.187           24.628
+45  NEESPI_17189  TerraClimate       23      14        0.510       0.696      36.368           17.708           61.486
+46  NEESPI_17189         FLDAS       11      14        0.250       0.362      44.850            8.666           94.291
+47  NEESPI_17189     GLDAS-2.0       23      14        0.332       0.494      48.578           24.692           81.595
+                           design            dataset  n_stations  median_abs_corrected_bias_pct  max_abs_corrected_bias_pct  median_abs_uncorrected_bias_pct
+0    T1 first half -> second half       CHIRPS-MOD16          14                          20.58                      780.80                            66.53
+1    T1 first half -> second half       CHIRPS-PML22          14                          24.56                      101.85                            56.31
+2    T1 first half -> second half          ERA5-Land          56                          10.64                       60.36                            37.52
+3    T1 first half -> second half              FLDAS          21                          32.52                       76.06                            62.41
+4    T1 first half -> second half          GLDAS-2.0          56                          12.11                       76.56                            53.94
+5    T1 first half -> second half          GLDAS-2.1          14                          24.67                       65.70                            72.77
+6    T1 first half -> second half  GLDAS-2.2 CLSM-DA          13                          26.14                       37.13                            93.96
+7    T1 first half -> second half       TerraClimate          56                          12.18                       56.09                            58.12
+8   T1b second half -> first half       CHIRPS-MOD16          14                          25.93                     2921.70                            62.16
+9   T1b second half -> first half       CHIRPS-PML22          14                          32.75                     5513.92                            51.04
+10  T1b second half -> first half          ERA5-Land          56                           9.62                       37.64                            24.65
+11  T1b second half -> first half              FLDAS          21                          30.89                       86.42                            74.87
+12  T1b second half -> first half          GLDAS-2.0          56                          12.92                      100.90                            47.84
+13  T1b second half -> first half          GLDAS-2.1          14                          23.76                       39.65                            71.10
+14  T1b second half -> first half  GLDAS-2.2 CLSM-DA          13                          35.40                       59.07                            92.78
+15  T1b second half -> first half       TerraClimate          56                          11.15                       61.77                            56.88
+16            T2 <=1992 -> >=1993          ERA5-Land          13                           7.37                       41.18                            78.71
+17            T2 <=1992 -> >=1993              FLDAS          13                          35.90                       66.57                            56.91
+18            T2 <=1992 -> >=1993          GLDAS-2.0          13                          28.44                       88.15                            54.54
+19            T2 <=1992 -> >=1993       TerraClimate          13                          16.44                       51.72                            48.56
+          dataset       station  n_cal  n_test  ratio_cal  ratio_test  corrected_volume_bias_pct
+176     ERA5-Land         17050     42      25      1.156       1.133                     -1.943
+179  TerraClimate         17050     35      25      0.685       0.688                      0.426
+182         FLDAS         17050     11      25      0.229       0.381                     66.571
+185     GLDAS-2.0         17050     43      19      1.377       1.339                     -2.786
+196     ERA5-Land         17089     25      20      1.061       0.972                     -8.385
+199  TerraClimate         17089     25      20      0.488       0.510                      4.506
+202         FLDAS         17089     11      20      0.205       0.151                    -26.095
+205     GLDAS-2.0         17089     25      19      0.459       0.455                     -0.914
+248     ERA5-Land         17211     40      23      1.497       1.554                      3.811
+251  TerraClimate         17211     34      23      0.420       0.483                     14.774
+254         FLDAS         17211     11      23      0.142       0.198                     39.035
+257     GLDAS-2.0         17211     41      22      0.162       0.201                     24.436
+268     ERA5-Land         17223     37      23      1.085       1.532                     41.180
+271  TerraClimate         17223     31      23      0.983       1.491                     51.722
+274         FLDAS         17223     11      23      0.181       0.246                     36.142
+277     GLDAS-2.0         17223     38      22      0.242       0.456                     88.150
+288     ERA5-Land         17231     42      23      0.622       0.540                    -13.258
+291  TerraClimate         17231     35      23      0.469       0.514                      9.729
+294         FLDAS         17231     11      23      0.137       0.157                     14.188
+297     GLDAS-2.0         17231     43      22      0.122       0.159                     30.200
+308     ERA5-Land         17236     40      23      2.028       2.320                     14.440
+311  TerraClimate         17236     33      23      1.132       1.612                     42.507
+314         FLDAS         17236     11      23      0.688       0.934                     35.897
+317     GLDAS-2.0         17236     41      22      0.335       0.515                     53.796
+328     ERA5-Land         17257     38      23      1.878       1.787                     -4.848
+331  TerraClimate         17257     31      23      0.837       0.982                     17.320
+334         FLDAS         17257     10      23      0.685       0.778                     13.576
+337     GLDAS-2.0         17257     39      22      0.341       0.395                     15.918
+348     ERA5-Land         17260     42      23      1.880       2.088                     11.066
+351  TerraClimate         17260     35      23      0.795       0.975                     22.717
+354         FLDAS         17260     11      23      0.577       0.844                     46.292
+357     GLDAS-2.0         17260     43      22      0.254       0.331                     30.115
+368     ERA5-Land         17275     20      23      3.520       2.660                    -24.427
+371  TerraClimate         17275     20      23      5.856       6.263                      6.952
+374         FLDAS         17275     10      23      0.913       0.678                    -25.800
+377     GLDAS-2.0         17275     20      22      1.312       1.653                     26.026
+388     ERA5-Land         17279     39      23      2.646       2.706                      2.282
+391  TerraClimate         17279     32      23      1.964       2.349                     19.625
+394         FLDAS         17279     10      23      0.606       0.921                     51.942
+397     GLDAS-2.0         17279     40      22      0.338       0.520                     53.708
+416     ERA5-Land         17344     42       3      2.979       2.760                     -7.366
+419  TerraClimate         17344     35       3      0.871       1.014                     16.436
+422         FLDAS         17344     11       3      0.626       0.431                    -31.184
+425     GLDAS-2.0         17344     43       3      0.856       1.099                     28.444
+466     ERA5-Land         17464     41      22      1.190       1.178                     -0.973
+469  TerraClimate         17464     34      22      0.514       0.575                     12.009
+472         FLDAS         17464     11      22      0.464       0.575                     24.076
+475     GLDAS-2.0         17464     42      21      0.258       0.291                     12.844
+524     ERA5-Land  NEESPI_17189     23      14      2.125       2.247                      5.775
+527  TerraClimate  NEESPI_17189     23      14      0.510       0.696                     36.368
+530         FLDAS  NEESPI_17189     11      14      0.250       0.362                     44.850
+533     GLDAS-2.0  NEESPI_17189     23      14      0.332       0.494                     48.578
+        dataset variant  r_tut_all  r_tut_early  r_tut_late  share_base  share_tut_late  share_tut_early
+0     ERA5-Land       A      1.020        1.061       0.972      32.337          31.867           32.713
+1     ERA5-Land       B      1.020        1.061       0.972      31.590          31.134           31.956
+2     GLDAS-2.0       A      0.457        0.459       0.455      26.772          26.732           26.803
+3     GLDAS-2.0       B      0.457        0.459       0.455      27.343          27.302           27.375
+4  TerraClimate       A      0.498        0.488       0.510      28.446          28.648           28.268
+5  TerraClimate       B      0.498        0.488       0.510      28.247          28.435           28.082
+Traceback (most recent call last):
+  File "/workspace/AMU-2026/src/r2_products_calibration_uncertainty.py", line 352, in <module>
+    k1, k2 = boot_kunduz(ds)
+             ~~~~~~~~~~~^^^^
+  File "/workspace/AMU-2026/src/r2_products_calibration_uncertainty.py", line 333, in boot_kunduz
+    rr = np.stack([H[i, 0][:, idx].mean(2) / H[i, 1][:, idx].mean(2) for i in range(3)])
+                   ~~~~~~~^^^^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
