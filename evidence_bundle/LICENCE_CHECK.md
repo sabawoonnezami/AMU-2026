@@ -38,6 +38,8 @@ Derived aggregates only (no rasters). Files marked “email zip” are in the zi
 | national_runoff_summary_screening.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | negative_runoff_audit_screening.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | negative_runoff_worst_months_screening.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| published_estimates.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| published_estimates_decomposition.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | terminal_tributary_subtrees.json | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | volume_closure_screening.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | addon/addon_regions.geojson | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
@@ -110,6 +112,54 @@ Derived aggregates only (no rasters). Files marked “email zip” are in the zi
 | qosh_tepa/water_by_quarter_narrow_screening.csv | Derived from Sentinel-2 and Landsat 8/9 (open licences) and ESA WorldCover (CC BY 4.0) | email zip |
 | qosh_tepa/water_by_quarter_screening.csv | Derived from Sentinel-2 and Landsat 8/9 (open licences) and ESA WorldCover (CC BY 4.0) | email zip |
 | qosh_tepa/wateruse_screening.csv | Derived from Sentinel-2 and Landsat 8/9 (open licences) and ESA WorldCover (CC BY 4.0) | email zip |
+| r1/boundary_areas.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/boundary_overlaps.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/boundary_rerun_meta.json | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/components_by_fao_basin.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/corrected_volumes_by_boundary_period.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/fao_panj_amu_parts.json | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/karim_volume_depth_decomposition.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_leave_one_out.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_meta.json | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_method_summary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_methods_by_proxy.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_share_propagation.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_bank_share_propagation_summary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_reach_increments_observed.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_reach_proxy_shares.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/panj_upstream_proxy_shares.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/raw_volumes_by_boundary_period.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/tc_v11_annual_by_boundary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/tc_v11_fao_fraction_by_component.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/tc_v11_vs_gee_tc_annual.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r1/tc_v11_vs_gee_tc_summary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item5_period_coverage.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item5_units_scale_audit.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item5_water_balance_and_masks.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item6_out_of_sample_summary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item6_out_of_sample_tests.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item6_post1992_gauge_inventory.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item6_ratio_stationarity.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item6_s1_sensitivity_post1992_vakhsh.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item7_gauge_ratio_bootstrap.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item7_proxy_fraction_propagation.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item7_s1_bootstrap_intervals.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/item7_stationarity_sensitivity.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/proxy_transfer_across_border.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/s1_reproduction_and_common_period.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/glacier_centroid_t2m_clim_2000_2019.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item10_degree_day_sensitivity.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item10_glacier_components_by_country.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item10_snowmelt_era5land.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_basin_definitions.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_drought_index.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_drought_scenarios.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_environmental_flow_scenarios.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_paired_contribution_volumes.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item11_smakhtin_ewr_kerki.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item8_peer_balance.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item8_recoverable_fraction.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r3/r3_item8_use_components.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | validation/afghanistan_kerki_excl_blind_rivers_screening.csv | Derived statistics; observed series only from CA-discharge v1.0 (CC BY 4.0) | email zip |
 | validation/kerki_subperiods_screening.csv | Derived statistics; observed series only from CA-discharge v1.0 (CC BY 4.0) | email zip |
 | validation/station_annual_pairs_screening.csv | Observed annual values from CA-discharge v1.0 stations only (CC BY 4.0); UNH/NEESPI and GRDC series are not included | email zip |
@@ -137,6 +187,7 @@ Derived aggregates only (no rasters). Files marked “email zip” are in the zi
 | validation/station_catchments_hybas12.geojson | HydroSHEDS-derived catchments for CA-discharge and UNH/NEESPI gauge locations | full zip only |
 | validation/station_catchments_hybas12_neespi.geojson | HydroSHEDS-derived catchments for CA-discharge and UNH/NEESPI gauge locations | full zip only |
 | glacier/glacier_kerki_rgi6_hugonnet_per_glacier.csv | Derived from Hugonnet et al. (2021) per-glacier rates; redistribution licence NOT VERIFIED (DATA_MANIFEST GLA02) | EXCLUDED |
+| r1/r1_boundaries.geojson | Derived from FAO/AIMS polygon (licence unconfirmed); excluded — regenerate with src/r1_boundaries.py | EXCLUDED |
 
 Checkpoint files (`checkpoints/`, `crosscheck/checkpoints/`, `validation/checkpoints/`, `addon/checkpoints/`): yearly Earth Engine aggregates of ERA5-Land (Copernicus licence, attribution required), TerraClimate (public domain), CHIRPS (public domain), GLDAS/FLDAS/MODIS (NASA open data), GHSL, WorldCover and GFSAD (open licences); no source rasters.
 

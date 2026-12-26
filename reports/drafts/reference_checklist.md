@@ -66,3 +66,19 @@ Verification methods used in this run:
 - **AACS (2019) feasibility study (22% and 8% seepage; 13.02 km³/yr):** via Kuchins et al. (2024).
 - **Removed:** the Beck et al. (2017) claim on CHIRPS snowfall; the Pohl, Armstrong and World Bank (2015) glacier figures; the NDC "lining works" report; the ADB 0.30 km³/yr project figure (only the World Bank project is cited); Bamgboye et al. (2026) and the "6–13 km³" range attributed to it (the introduction now uses Kuchins et al., Faizee et al. and Overland et al.).
 - **Kunduz mouth-flow correction (Section 3.11):** the wording follows the project's own earlier summary and could not be re-found in the earlier draft; the author should confirm it.
+
+## Revision 3 additions (verified 26 December 2026)
+
+*Note: On 26 December 2026 the Scite MCP service returned a paid-subscription requirement. Journal DOIs added in this pass were verified directly against Crossref (https://api.crossref.org/works) and primary PDFs; references without DOIs were verified against the primary documents.*
+
+- **Armstrong et al. (2019)** — *Regional Environmental Change*, 19(5), 1249–1261. DOI `10.1007/s10113-018-1429-0` verified via Crossref and primary text (`data/raw/R3_sources/armstrong2019_springer.txt`).
+- **Dukhovny (Ed.) (2008)** — *Vodnye resursy Afganistana*, SIC ICWC / CAREWIB. Verified against primary PDF on CAWater-Info (7 December 2026).
+- **Dukhovny & Sokolov (2003)** — UNESCO IHP PC-CP Series No. 11. Verified against primary PDF on CAWater-Info (7 December 2026).
+- **Miles et al. (2021)** — *Nature Communications*, 12(1), Article 2868. DOI `10.1038/s41467-021-23073-4` verified via Crossref and supplement (`data/raw/R3_sources/miles2021_esm1.txt`).
+- **Protocol (1958)** — 25 June 1958 USSR–Afghanistan Protocol, FAOLEX `LEX-FAOC054537`. Verified against primary English and Russian texts (FAOLEX, ECOLEX `TRE-149847`, CAWater-Info); technical survey annex not reproduced in published compilations.
+- **Rakhimov & Kamolidinov (2014)** — *Central Asia and the Caucasus*, 15(1), 159–177. Verified against primary PDF (7 December 2026).
+- **Ruziev (2026)** — SIC ICWC Policy Brief No. 13 (January 2026). Verified against primary PDF (`data/raw/R3_sources/sic_icwc_policy_brief_13_2026.pdf`).
+- **SIC ICWC (n.d.-a)** & **Sokolov (2000)** — CAWater-Info `water_e.htm` opened 7 December 2026; original 2000 paper not located online.
+- **Smakhtin, Revenga, & Döll (2004)** — *Water International*, 29(3), 307–317. DOI `10.1080/02508060408691785` verified via Crossref and primary text (`data/raw/R3_sources/smakhtin_carr2.txt`).
+- **UNEP, GRID-Arendal, & Zoï Environment Network (2011)** — *Environment and security in the Amu Darya basin*. Verified against primary PDF (7 December 2026).
+- **Vinokurov et al. (2023)** — EDB Report 23/4. Verified against primary PDF (7 December 2026).

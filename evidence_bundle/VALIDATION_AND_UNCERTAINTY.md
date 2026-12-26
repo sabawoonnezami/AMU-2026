@@ -1,6 +1,6 @@
 # Validation and uncertainty
 
-Status: draft v0.1, not peer reviewed; every modelled figure is screening-grade. Built from repository commit b2928fe (7 December 2026).
+Status: draft v0.1, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## 1. Approach
 
@@ -214,7 +214,7 @@ Reproduced unchanged from `UNCERTAINTY.md` in the repository. “Open” means n
 | U-20 | TerraClimate underestimates Pamir/Vakhsh runoff (ratio 0.33-0.78) and overestimates Hindu Kush (Kunduz 2.5-3.7x); ERA5-Land 0.85-1.26 in mountains but +54 % at lower Kunduz | quantified (screening) |
 | U-21 | Monthly timing: model peaks ~1 month early; monthly NSE < 0 at most gauges | open; T26 |
 | U-22 | Afghan area in HydroBASINS Kerki catchment (~121,000 km2 excl. Balkh/Khulm) vs ~90,700 km2 actively drained (unverified figure) | open; T27 |
-| U-23 | Afghan bank of the Panj outside the Kokcha (29,419 km2) is ungauged; estimated 8-14 km3/yr (median 9.7) by obs-apportioned proxies; proxies transfer within ~15 % between TJK (Gunt) and AFG (Kokcha) gauges except snow-cover area | quantified (screening), REM-8; needs a gauge or SIC-ICWC tables |
+| U-23 | Afghan bank of the Panj outside the Kokcha (29,419 km2) is ungauged; 12 proxies give 0.2948-0.5141 (7.91-13.79 km3/yr, median 9.69); only the 3 ERA5-Land proxies transfer within 15% between Gunt and Afghan gauges (13.5-14.8%), while the other 9 differ by 18.2-86.4%; alternative methods span 0.21-0.50 (Kerki share 23.7-37.4%); Sokolov (2000) summary table located on CAWater-Info (credits 3.200 km3/yr) | quantified (screening), REM-8 & R1/R2; needs an Afghan Panj gauge or original 2000 paper |
 | U-24 | How AQUASTAT/SIC-ICWC attribute Panj flow by bank is unknown; crediting the Afghan Panj bank to the Panj reproduces 12-14 % vs published 14.9 % (numerical consistency only) | open, HYPOTHESIS (REM-8); read SIC-ICWC flow-formation source |
 | U-25 | Gauge-ratio corrections assume 1950s-1992 model/obs ratios hold for 1991-2020; single-gauge ratios applied to large regions (Kafirnigan for "other non-AFG") | open (REM-8) |
 | U-26 | FLDAS (0.17-0.39) and GLDAS-2.2 CLSM-DA (0.05-0.09) far below observed; CHIRPS-ET 0.05-0.19 in Vakhsh; only ERA5-Land, GLDAS-2.0, TerraClimate anchor the corrected range | quantified (REM-8) |

@@ -233,6 +233,13 @@ SCRIPT_LOG = [  # script -> (run log(s), date(s), raw logs)
     (('bundle_arithmetic_checks.py',), 'logs/arithmetic_checks_run.txt', 'bundle build (see MANIFEST)'),
     (('glacier_by_country.py', 'glacier_compare_runoff.py'), 'logs/glacier_run_log.md', '7 Dec 2026'),
     (('scenario_calc.py',), 'logs/efficiency_run_log.md', '7 Dec 2026'),
+    (('published_estimates_decomposition.py',), 'logs/published_estimates_decomposition_run_log.md', '7 Dec 2026'),
+    (('r1_*',), 'logs/r1/r1_run_log.txt', '26 Dec 2026'),
+    (('r2_*',), 'logs/r2/r2_run4.txt', '26 Dec 2026'),
+    (('r3_use_components.py',), 'logs/r3/r3_use_run.txt', '26 Dec 2026'),
+    (('r3_glacier_*',), 'logs/r3/r3_glacier_run.txt', '26 Dec 2026'),
+    (('r3_allocation_scenarios.py',), 'logs/r3/r3_allocation_run.txt', '26 Dec 2026'),
+    (('audit_recompute.py',), 'reports/audit/audit_numbers_checked.csv', '26 Dec 2026'),
 ]
 RERUN_OK = {'validation_compare.py', 'crosscheck_analyze.py', 'aggregate_screening.py', 'fairshare_t33.py', 'addon_fairshare.py', 'addon_qosh_offset.py',
             'addon_afghan_use.py', 'addon_climate_need.py', 'addon_trends_gauges.py', 'qosh_tepa_cropland_summary.py', 'bundle_arithmetic_checks.py',
@@ -574,6 +581,7 @@ LIC = [  # (glob, licence / handling note, action) first match wins; action: lea
     ('data/processed/addon/ipc_north_afghanistan.csv', 'Province figures transcribed from IPC (2025); the IPC report is cited, not redistributed', 'lean'),
     ('data/processed/addon/checkpoints/*', 'ERA5-Land (Copernicus licence), CHIRPS (public domain), MODIS/GHSL/WorldCover/GFSAD open licences; aggregates only', 'lean'),
     ('data/processed/checkpoints/*', 'ERA5-Land (Copernicus licence, attribution required); TerraClimate (public domain/CC0); aggregates only', 'lean'),
+    ('data/processed/r1/r1_boundaries.geojson', 'Derived from FAO/AIMS polygon (licence unconfirmed); excluded — regenerate with src/r1_boundaries.py', 'exclude'),
     ('data/processed/*', 'Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md', 'lean'),
 ]
 OWN_REPORTS = ['screening_summary_gate4-6.md', 'crosscheck_independent.md', 'validation_screening.md', 'qosh_tepa_satellite_watch.md',
@@ -674,6 +682,8 @@ def copy_data():
 def copy_misc():
     for f in sorted(glob.glob(R('figures', 'grdc_*.png'))):
         copy_file(f, O('figures', os.path.basename(f)))
+    for f in sorted(glob.glob(R('figures', 'r1', '*.png'))):
+        copy_file(f, O('figures', 'r1', os.path.basename(f)))
     for f in sorted(glob.glob(R('maps', 'qosh_tepa', '*.png'))):
         copy_file(f, O('figures', os.path.basename(f)))
     for f in ('panel_scene_ids_screening.csv', 'spill_site_scene_water_screening.csv', 'spill_site_monthly_water_screening.csv'):
@@ -681,18 +691,27 @@ def copy_misc():
     write(O('satellite_ids', 'README.md'), '# Satellite scene identifiers\n\nSentinel-2 (COPERNICUS/S2_SR_HARMONIZED) scene identifiers behind the Qosh Tepa results. `panel_scene_ids_screening.csv` lists the scenes combined into each true-colour panel '
           '(three summers, four sites); `spill_site_scene_water_screening.csv` lists the 144 scenes measured around the November 2023 spill, with open-water area; `spill_site_monthly_water_screening.csv` gives monthly values. '
           'Scenes are identified by acquisition start, acquisition end and tile (for example `20231110T062101_20231110T062056`, tile T42SUG). Imagery may be retrieved from the Copernicus Data Space or Google Earth Engine by these identifiers.\n')
-    for f in sorted(glob.glob(R('logs', '*'))):
-        if os.path.isfile(f):
-            copy_file(f, O('logs', os.path.basename(f)))
-    for f in OWN_REPORTS:
+    for dp, dn, fn in os.walk(R('logs')):
+        dn.sort()
+        for f in sorted(fn):
+            src = os.path.join(dp, f)
+            rel = os.path.relpath(src, R('logs'))
+            copy_file(src, O('logs', rel))
+    for f in OWN_REPORTS + ['published_estimates_comparison.md']:
         t = readtext(R('reports', f))
         write(O('methods_reports', f), britishise(t, LANG_REPORT, 'methods_reports/' + f))
+    for f in sorted(glob.glob(R('reports', 'revisions', 'R*.md'))):
+        t = readtext(f)
+        write(O('methods_reports', os.path.basename(f)), britishise(t, LANG_REPORT, 'methods_reports/' + os.path.basename(f)))
+    if os.path.exists(R('reports', 'audit', 'audit_numbers_checked.csv')):
+        copy_file(R('reports', 'audit', 'audit_numbers_checked.csv'), O('data_derived', 'audit', 'audit_numbers_checked.csv'))
     write(O('methods_reports', 'README.md'), '# Methods reports\n\nThe project\'s own analysis reports, copied from `reports/` with spelling standardised to British English (no figure or quotation altered). They give the full reasoning behind each analysis; every number is screening-grade.\n')
     cap = ('# Figure captions\n\n'
            '- `brief_fig1_afghan_contribution_map.png`: Afghan sub-regions and their modelled runoff generation within the Kerki catchment (1991–2020, ERA5-Land, gauge-corrected step S1, km³ a year). Balkh–Khulm is not counted. Data: `data_derived/crosscheck/reconciliation_screening.csv`, `data_derived/addon/addon_regions.geojson`, `data_derived/country_parts_kerki_LSIB2017.geojson`.\n'
            '- `brief_fig2_estimates_vs_published_range.png`: the six step-S1 estimates and sensitivity steps beside published estimates (values as cited in the evidence register). Data: `data_derived/crosscheck/afghan_share_ranges_screening.csv`.\n'
            '- `brief_fig3_qosh_tepa_sentinel2.png`: Sentinel-2 summer composites at the intake and the spill site; excavation signature and water presence along the traced canal. Data: `data_derived/qosh_tepa/progress_by_year_narrow_screening.csv`, `water_by_quarter_narrow_screening.csv`; scenes in `satellite_ids/`.\n'
            '- `qt_*.png`: original figures from the Qosh Tepa satellite watch (`methods_reports/qosh_tepa_satellite_watch.md`).\n'
+           '- `r1/r1_overlay_boundaries.png`, `r1/r1_overlay_difference_classes.png`, `r1/r1_panj_banks_reaches.png`: catchment boundary reconciliation overlays and Panj-bank reach maps (`code/src/r1_maps.py`).\n'
            '- `brief_numbers.json`: the numbers used in the research brief, written by `code/src/build_research_brief.py`.\n')
     write(O('figures', 'FIGURE_CAPTIONS.md'), cap)
 

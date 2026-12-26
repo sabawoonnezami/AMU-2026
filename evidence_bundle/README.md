@@ -6,9 +6,9 @@
 
 ## What this bundle is
 
-A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of 47 own-analysis claims to its script, data file, log, figure or scene, and gauge check. It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.
+A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of 53 own-analysis claims to its script, data file, log, figure or scene, and gauge check. It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.
 
-**Status: draft v0.1, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 7 December 2026 from repository commit b2928fe (7 December 2026).
+**Status: draft v0.1, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 26 December 2026 from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## Author
 
@@ -29,7 +29,7 @@ E-mail: sabawoon.nezami@gmail.com
 |---|---|
 | `README.md` | This file |
 | `AMU-2026_research_brief.pdf` | Two-page brief with figures |
-| `EVIDENCE_REGISTER.pdf` / `.md` / `.csv` | Combined register of own-analysis claims from both papers (47 rows) |
+| `EVIDENCE_REGISTER.pdf` / `.md` / `.csv` | Combined register of own-analysis claims from both papers (53 rows) |
 | `EXTERNAL_SOURCE_STATUS.md` | Claims that rest on published sources, with the reading status of each |
 | `METHODS_AND_REPRODUCTION.md` | Sources, licences, access dates, environment, reproduction steps, re-run record |
 | `VALIDATION_AND_UNCERTAINTY.md` | Gauge validation tables, uncertainty log, corrections |
@@ -37,7 +37,7 @@ E-mail: sabawoon.nezami@gmail.com
 | `LICENCE_CHECK.md` | What is and is not redistributed, and why |
 | `MANIFEST_SHA256.txt` | SHA-256 checksum of every file in the archive |
 | `code/` | Analysis scripts (`src/`, `gee/`) and package versions |
-| `data_derived/` | Derived statistics and checkpoints (1156 files in this archive; 11 larger files in the full archive) |
+| `data_derived/` | Derived statistics and checkpoints (1206 files in this archive; 11 larger files in the full archive) |
 | `logs/` | Run logs and raw run outputs |
 | `figures/` | Brief figures and Qosh Tepa satellite-watch figures, with captions |
 | `satellite_ids/` | Sentinel-2 scene identifiers |
@@ -45,11 +45,11 @@ E-mail: sabawoon.nezami@gmail.com
 
 ## Archive sizes
 
-The e-mail archive `AMU-2026_evidence_bundle_v0.1.zip` is 16.5 MB (within a typical e-mail attachment limit). The full archive `AMU-2026_evidence_bundle_v0.1_full.zip` (28.3 MB) adds the larger derived files; it is intended for the Zenodo deposit.
+The e-mail archive `AMU-2026_evidence_bundle_v0.1.zip` is 17.9 MB (within a typical e-mail attachment limit). The full archive `AMU-2026_evidence_bundle_v0.1_full.zip` (29.6 MB) adds the larger derived files; it is intended for the Zenodo deposit.
 
 ## What is not included
 
-Restricted or unlicensed source data are not redistributed: the raw GRDC daily records (only derived summary statistics are included; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany), raw downloads, copyrighted documents, UNH/NEESPI row-level series and one per-glacier table (1 file(s) excluded). `LICENCE_CHECK.md` explains how to obtain each. The author's private notes are not part of the bundle. A scan of 1284 text files for keys, tokens and credentials found nothing.
+Restricted or unlicensed source data are not redistributed: the raw GRDC daily records (only derived summary statistics are included; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany), raw downloads, copyrighted documents, UNH/NEESPI row-level series and one per-glacier table (2 file(s) excluded). `LICENCE_CHECK.md` explains how to obtain each. The author's private notes are not part of the bundle. A scan of 1364 text files for keys, tokens and credentials found nothing.
 
 ## Licence (suggestion, pending the author's approval)
 

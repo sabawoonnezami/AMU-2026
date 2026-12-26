@@ -16,8 +16,8 @@ The paper uses "reportedly" or names the outlet wherever the source is a press a
 | Afghanistan not listed as party to UNWC or UNECE Water Convention; Uzbekistan acceded to UNWC 4 Sep 2007 (§1) | UN Treaty Collection, ch. XXVII-12 and XXVII-5, fetched today | [R] |
 | GEF project 10714 concept approved 11 Dec 2020, cancelled 14 Jun 2023; no reason stated (§1) | Global Environment Facility project page | [R] |
 | ICWC subsumed into the Aral Sea Fund structure by 1997 (§1) | Horsman (2008), via participation report | [R] |
-| 7.5–18.8 times; 4.9–5.6 times; 1.8–2.2 times (Exec, §2, §5) | `src/bundle_arithmetic_checks.py` (checks G1–G3); 39.5/5.3 and 39.5/2.1; equal-weight shares 16.26–18.61 over Protocol 566 3.30; 26.77–32.34 over FAO 14.91 | [OA] |
-| Per-person 1,082 vs 1,814–2,062 m³; 194 and 490 m³; limits 1,824/1,390/3,841 (§3) | 1,082 = 11.7 km³ / 10,817,311 (FAO, 2012); corrected range same denominator; `data/processed/addon/fairshare_inputs.csv` | [OA] |
+| 7.5–18.8 times; 6.1–7.0 times; 1.8–2.2 times (Exec, §2, §5) | `src/bundle_arithmetic_checks.py` (checks G1–G3); 39.5/5.3 and 39.5/2.1; equal-weight shares 16.26–18.61 over Protocol 566 3.30; 26.77–32.34 over FAO 14.91 | [OA] |
+| Per-person 1,082 vs 1,814–2,062 m³; 194 and 487 m³; limits 1,824/1,390/3,841 (§3) | 1,082 = 11.7 km³ / 10,817,311 (FAO, 2012); corrected range same denominator; `data/processed/addon/fairshare_inputs.csv` | [OA] |
 | 0.09–0.55 km³/yr = 0.17–1.03% of 53.4 km³ (1936–1985 Kerki mean; research paper Table 10, confirmed with GRDC daily data, Table A5) (§6) | `reports/qosh_tepa_satellite_watch.md`; `data/processed/addon/gauge_trends.csv`; `data/derived/grdc_kerki_check.csv`; arithmetic | [OA]. The report's "0.2–1.9%" mixes ranges; see compliance file |
 | Canal losses 4.7 km³ (Karakum 3.47, Karshi 0.78, Amu-Bukhara 0.46), saving 2.6–4.7, lining 1.56–3.19 (§4, §10) | `reports/efficiency_downstream_review.md`; Nezami (2026b) | [OA]. Recoverable fraction ⅓–½ is the project's assumption |
 | Electricity ~80% imported; Uzbek exports "after domestic demand is fully satisfied" (energy minister, after the 13 Aug 2026 presentation); Tajik 702 million kWh (§9) | Daryo (2026b); Afghanistan International (2026a) | [R] |
@@ -77,14 +77,14 @@ Status codes:
 | 10 | "could be reasonable" (§7) | Jalolova (2026), Times of Central Asia, re-checked today. Journalist's paraphrase | [R] |
 | 11 | Kun.uz does **not** carry the "possible" wording. It reports the volumes as preliminary Afghan estimates, not formalised | Kun.uz (2026) | [R]. Noted so that the paper does not over-attribute the wording |
 | 12 | Mirziyoyev 8 Oct 2026 quotes; Uzbek IFAS chair "next year" (§7) | Gazeta.uz (2026), re-checked today; Afghanistan International (9 Oct 2026) concurs | [R] |
-| 13 | 9 km³: no quantity in the 1946/1958 texts; untraceable (§1) | research draft §4.9 | [R]/[OA] |
-| 14 | Published range 13–38%; FAO 11.7 of 78.46 km³; SIC ICWC 13–15% (via Faizee); Nathan/Berger 25–30%; Klemm & Shobair 27.5%; Karim 37.5% (§2) | research draft §4.3 and its evidence register | as in that register (SIC ICWC [S]; Nathan/Berger [E]) |
+| 13 | 9 km³: no quantity in the 1946 agreement, 18 Jan 1958 treaty, or 25 Jun 1958 protocol (Art. 3 defers volumes); untraceable (§1) | research draft §4.11; Protocol (1958) FAOLEX LEX-FAOC054537 | [R]/[OA] |
+| 14 | Published range 13–38%; FAO 11.7 of 78.46 km³; Sokolov (2000) SIC ICWC table 11.593/79.280 (14.5% printed; 3.2 km³ Afghan Panj → 28.3–37.1% re-split); Nathan/Berger 25–30%; Klemm & Shobair 27.5%; Karim 37.5% (§2) | research draft §4.3 and its evidence register | as in that register (SIC ICWC [S]; Nathan/Berger [E]) |
 | 15 | 40–60% datasets fail at Tajik gauges (§2) | research draft §4.1 | [OA] |
 | 16 | Panj-bank bookkeeping, presented as a hypothesis (§2) | research draft §4.2–4.3 | [OA], HYPOTHESIS |
 | 17 | Use 2.1–5.3 km³; 9.4–26.8%; 405,000 ha; Kuchins 2.5; Ahmad & Wasiq 2.5/5.0 and 385,000 ha (§3) | research draft §4.4 | [OA]/[R] |
 | 18 | Per-person generation 1,814–2,062 m³ = 19.62–22.31 km³ ÷ 10,817,311 (§3) | `data/processed/addon/need_vulnerability.csv` (population) | [OA] (arithmetic) |
 | 19 | Allotment per basin resident: AFG 194, UZB 1,824, TJK 1,390, TKM 3,841 m³ (§3) | `need_vulnerability.csv` | [OA] |
-| 20 | Upper use per person ≈ 490 m³ = 5.3 km³ ÷ 10.82 M (§3) | arithmetic | [OA] |
+| 20 | Upper use per person 487 m³ = 5.265 km³ ÷ 10,817,311 (490 using rounded 5.3) (§3) | arithmetic | [OA] |
 | 21 | Population 4.61 → 8.72 M (§3) | `population_basin.csv` (GHSL) | [OA] |
 | 22 | IPC 5.22 M (37.3%), 6.38 M (45.6%); 28%/36% nationally (§3) | IPC (2025); `ipc_north_afghanistan.csv` | [R] (curl 403 today; read earlier) |
 | 23 | Undernourishment 27.8% vs 2.5–8.0% (Findings, §3) | WDI SN.ITK.DEFC.ZS; `need_vulnerability.csv` | [R] |

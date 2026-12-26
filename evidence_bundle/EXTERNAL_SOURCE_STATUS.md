@@ -36,7 +36,7 @@ The papers also rely on published sources. They are not our own analysis, so the
 | RP-51 | Allocations calculated on a total including 11.7 km³ from Afghanistan | FAO (2012) [R] — FAO (2012) [R] |
 | RP-52 | 1946 Agreement: Kushka and Murghab only; no quantity | Frontier Agreement (1946) UNTS 31 No. 476 [R] EN and RU texts — Frontier Agreement (1946) UNTS 31 No. 476 [R] EN and RU texts |
 | RP-53 | 1958 Treaty Arts 8 and 16 | Treaty concerning the regime… (1958) UNTS No. 4655 [R] — Treaty concerning the regime… (1958) UNTS No. 4655 [R] |
-| RP-54 | 25 June 1958 protocol | cited by Ahmad & Wasiq (2004) [S] text not located — cited by Ahmad & Wasiq (2004) [S] text not located |
+| RP-54 | 25 June 1958 Protocol: 7 articles, joint left-bank survey near Kelif 1958–1959 (Art. 1), volumes deferred to later agreement (Art. 3), no 9 km³; technical survey annex omitted in published compilations | Protocol (1958) FAOLEX LEX-FAOC054537 [R] EN & RU texts read in full — Protocol (1958) FAOLEX LEX-FAOC054537 [R] EN & RU texts read in full |
 | RP-55 | Votrin (2003) as the earliest source of 9 km³; 1977 offer of 6 vs 9 | Favre & Kamal (2004); Zonn et al. (2018); Ilkhamov (2023) [R] for the citing documents; Votrin thesis not opened (host returned an error) — Favre & Kamal (2004); Zonn et al. (2018); Ilkhamov (2023) [R] for the citing documents; Votrin thesis not opened (host returned an error) |
 | RP-56 | Reasons for exclusion listed in the literature | Horsman (2008); Kamil (2021); Wegerich (2008) [R] Horsman; [E] Kamil and Wegerich (abstract level) — Horsman (2008); Kamil (2021); Wegerich (2008) [R] Horsman; [E] Kamil and Wegerich (abstract level) |
 | RP-57 | Method style and range reporting | Gari et al. (2020, 2023) [E] abstract level — Gari et al. (2020, 2023) [E] abstract level |
@@ -73,7 +73,7 @@ The papers also rely on published sources. They are not our own analysis, so the
 | PP-D-10 | "could be reasonable" (§7) | Jalolova (2026), Times of Central Asia, re-checked today. Journalist's paraphrase — [R] |
 | PP-D-11 | Kun.uz does not carry the "possible" wording. It reports the volumes as preliminary Afghan estimates, not formalised | Kun.uz (2026) — [R]. Noted so that the paper does not over-attribute the wording |
 | PP-D-12 | Mirziyoyev 8 Oct 2026 quotes; Uzbek IFAS chair "next year" (§7) | Gazeta.uz (2026), re-checked today; Afghanistan International (9 Oct 2026) concurs — [R] |
-| PP-D-14 | Published range 13–38%; FAO 11.7 of 78.46 km³; SIC ICWC 13–15% (via Faizee); Nathan/Berger 25–30%; Klemm & Shobair 27.5%; Karim 37.5% (§2) | research draft §4.3 and its evidence register — as in that register (SIC ICWC [S]; Nathan/Berger [E]) |
+| PP-D-14 | Published range 13–38%; FAO 11.7 of 78.46 km³; Sokolov (2000) SIC ICWC table 11.593/79.280 (14.5% printed; 3.2 km³ Afghan Panj → 28.3–37.1% re-split); Nathan/Berger 25–30%; Klemm & Shobair 27.5%; Karim 37.5% (§2) | research draft §4.3 and its evidence register — as in that register (SIC ICWC [S]; Nathan/Berger [E]) |
 | PP-D-22 | IPC 5.22 M (37.3%), 6.38 M (45.6%); 28%/36% nationally (§3) | IPC (2025); `ipc_north_afghanistan.csv` — [R] (curl 403 today; read earlier) |
 | PP-D-23 | Undernourishment 27.8% vs 2.5–8.0% (Findings, §3) | WDI SN.ITK.DEFC.ZS; `need_vulnerability.csv` — [R] |
 | PP-D-25 | UNWC Arts 6, 6(3), 7, 10 wording (§4, §6) | United Nations (1997), re-checked today — [R] |

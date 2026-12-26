@@ -89,8 +89,9 @@ s1eq = [float(r['share_pct']) for r in rd('addon/fairshare_t33_scenarios.csv')
         if r['country'] == 'Afghanistan' and r['scenario'].startswith('S1 equal') and r['contribution_source'].startswith('REM-8')]
 p566 = [float(r['share_pct']) for r in rd('addon/fairshare_t33_scenarios.csv')
         if r['country'] == 'Afghanistan' and r['scenario'].startswith('Ref')][0]
-chk('G2a', 'Equal-weight share versus Protocol 566, lower ratio', min(s1eq) / p566, 4.9, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, min %.2f; Protocol 566 %.2f' % (min(s1eq), p566))
-chk('G2b', 'Equal-weight share versus Protocol 566, upper ratio', max(s1eq) / p566, 5.6, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, max %.2f; Protocol 566 %.2f' % (max(s1eq), p566))
+chk('G2a', 'Equal-weight volume (on 78.46 km3) versus Protocol 566 (2.1 km3), lower ratio', (min(s1eq) / 100.0 * 78.46) / 2.1, 6.1, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, min %.2f%% of 78.46 = %.2f km3 vs 2.1 km3' % (min(s1eq), min(s1eq)/100*78.46))
+chk('G2b', 'Equal-weight volume (on 78.46 km3) versus Protocol 566 (2.1 km3), upper ratio', (max(s1eq) / 100.0 * 78.46) / 2.1, 7.0, 0.05, 'fairshare_t33_scenarios.csv S1 equal weights, REM-8 sources, max %.2f%% of 78.46 = %.2f km3 vs 2.1 km3' % (max(s1eq), max(s1eq)/100*78.46))
+chk('G4', 'Upper satellite gross diversion per resident of Amu-served Afghan provinces', 5.265e9 / 10817311.0, 487.0, 0.5, '405,000 ha x 13,000 m3/ha = 5.265 km3 divided by 10,817,311 residents')
 s1_pct = [float(r[k]) for r in sh.values() for k in r if 'share' in k.lower() or k.endswith('_pct')]
 # fallback: from km3
 if not s1_pct:

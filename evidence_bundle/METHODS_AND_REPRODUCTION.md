@@ -1,6 +1,6 @@
 # Methods and reproduction
 
-Status: draft v0.1, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit b2928fe (7 December 2026).
+Status: draft v0.1, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## 1. Purpose and scope
 
@@ -99,7 +99,7 @@ Earth Engine collections were queried on 6–7 December 2026. The aggregated res
 | `FAO/GAUL` | FAO GAUL 2015 boundaries | FAO terms (to be confirmed) | build_evidence_bundle.py |
 | `FAO/GAUL/2015/level0` | FAO GAUL 2015 boundaries | FAO terms (to be confirmed) | gee_runoff_screening.py |
 | `FAO/GAUL/2015/level1` | FAO GAUL 2015 boundaries | FAO terms (to be confirmed) | addon_gee.py |
-| `IDAHO_EPSCOR/TERRACLIMATE` | TerraClimate (University of Idaho) | CC0 / public domain as recorded in DATA_MANIFEST D009 | crosscheck_gee.py, gee_runoff_screening.py, gee_station_validation.py |
+| `IDAHO_EPSCOR/TERRACLIMATE` | TerraClimate (University of Idaho) | CC0 / public domain as recorded in DATA_MANIFEST D009 | crosscheck_gee.py, gee_runoff_screening.py, gee_station_validation.py, r2_produc |
 | `JRC/GHSL` | GHSL population grid (EU JRC) | CC BY 4.0 | build_evidence_bundle.py |
 | `JRC/GHSL/P2023A/GHS_POP` | GHSL population grid (EU JRC) | CC BY 4.0 | addon_gee.py |
 | `JRC/GSW` | Global Surface Water (EU JRC) | Copernicus open licence | build_evidence_bundle.py |
@@ -109,25 +109,26 @@ Earth Engine collections were queried on 6–7 December 2026. The aggregated res
 | `MODIS/061/MCD12Q1` | MODIS products (NASA) | NASA open data | addon_gee.py |
 | `MODIS/061/MOD10A1` | MODIS products (NASA) | NASA open data | crosscheck_gee.py |
 | `MODIS/061/MOD13Q1` | MODIS products (NASA) | NASA open data | addon_gee.py |
-| `MODIS/061/MOD16A2GF` | MODIS products (NASA) | NASA open data | crosscheck_gee.py |
+| `MODIS/061/MOD16A2GF` | MODIS products (NASA) | NASA open data | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
 | `NASA/FLDAS` | FLDAS (NASA) | NASA open data | build_evidence_bundle.py |
-| `NASA/FLDAS/NOAH01/C/GL/M/V001` | FLDAS (NASA) | NASA open data | crosscheck_gee.py |
+| `NASA/FLDAS/NOAH01/C/GL/M/V001` | FLDAS (NASA) | NASA open data | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
 | `NASA/GLDAS` | GLDAS land-surface models (NASA) | NASA open data | build_evidence_bundle.py |
-| `NASA/GLDAS/V021/NOAH/G025/T3H` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py |
-| `NASA/GLDAS/V022/CLSM/G025/DA1D` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py |
-| `NASA/GLDAS/V20/NOAH/G025/T3H` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py |
-| `UCSB-CHG/CHIRPS/PENTAD` | CHIRPS precipitation (Climate Hazards Group) | public domain | addon_gee.py, crosscheck_gee.py |
+| `NASA/GLDAS/V021/NOAH/G025/T3H` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
+| `NASA/GLDAS/V022/CLSM/G025/DA1D` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
+| `NASA/GLDAS/V20/NOAH/G025/T3H` | GLDAS land-surface models (NASA) | NASA open data | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
+| `UCSB-CHG/CHIRPS/PENTAD` | CHIRPS precipitation (Climate Hazards Group) | public domain | addon_gee.py, crosscheck_gee.py, r2_products_calibration_uncertainty.py |
 | `USDOS/LSIB` | LSIB 2017 boundaries (US Department of State) | public domain | build_evidence_bundle.py |
 | `USDOS/LSIB_SIMPLE/2017` | LSIB 2017 boundaries (US Department of State) | public domain | gee_runoff_screening.py |
 | `USGS/GFSAD` | GFSAD1000 cropland (USGS) | public domain | build_evidence_bundle.py |
 | `USGS/GFSAD1000_V1` | GFSAD1000 cropland (USGS) | public domain | addon_gee.py |
+| `USGS/GMTED2010_FULL` |  | see DATA_MANIFEST | r3_glacier_degree_day_gee.py |
 | `USGS/SRTM` | SRTM elevation (USGS) | public domain | build_evidence_bundle.py |
 | `USGS/SRTMGL1_003` | SRTM elevation (USGS) | public domain | addon_gee.py |
 | `WWF/HydroSHEDS` | HydroBASINS catchments (WWF/HydroSHEDS) | HydroSHEDS licence | build_evidence_bundle.py |
 | `WWF/HydroSHEDS/v1/Basins/hybas_12` | HydroBASINS catchments (WWF/HydroSHEDS) | HydroSHEDS licence | crosscheck_gee.py, gee_station_validation.py |
 | `WWF/HydroSHEDS/v1/Basins/hybas_8` | HydroBASINS catchments (WWF/HydroSHEDS) | HydroSHEDS licence | gee_runoff_screening.py |
 | `projects/pml` | PML-V2 evapotranspiration | to be confirmed (see DATA_MANIFEST) | build_evidence_bundle.py |
-| `projects/pml_evapotranspiration/PML/OUTPUT/PML_V22a` | PML-V2 evapotranspiration | to be confirmed (see DATA_MANIFEST) | crosscheck_gee.py |
+| `projects/pml_evapotranspiration/PML/OUTPUT/PML_V22a` | PML-V2 evapotranspiration | to be confirmed (see DATA_MANIFEST) | crosscheck_gee.py, r2_products_calibration_uncertainty.py |
 | `projects/sat-io` | RGI 7.0 glacier outlines (community asset) | CC BY 4.0 (not re-verified) | build_evidence_bundle.py |
 | `projects/sat-io/open-datasets/RGI/RGI_VECTOR_MERGED_V7` | RGI 7.0 glacier outlines (community asset) | CC BY 4.0 (not re-verified) | glacier_by_country.py |
 
@@ -245,7 +246,7 @@ The script reads the registers, regenerates every document in the bundle, scans 
 
 ## 6. Independent re-run record
 
-On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit b2928fe (7 December 2026)) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
+On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
 
 ## 7. What cannot be repeated from the bundle alone
 
