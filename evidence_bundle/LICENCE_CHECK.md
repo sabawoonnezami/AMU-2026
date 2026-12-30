@@ -145,8 +145,12 @@ Derived aggregates only (no rasters). Files marked “email zip” are in the zi
 | r2/item7_proxy_fraction_propagation.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r2/item7_s1_bootstrap_intervals.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r2/item7_stationarity_sensitivity.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/karim_like_for_like_2008_2020.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r2/proxy_transfer_across_border.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r2/s1_reproduction_and_common_period.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/split_sample_skill_by_gauge.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/split_sample_skill_folds.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
+| r2/split_sample_skill_summary.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r3/glacier_centroid_t2m_clim_2000_2019.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r3/r3_item10_degree_day_sensitivity.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
 | r3/r3_item10_glacier_components_by_country.csv | Derived statistics; sources and licences in DATA_MANIFEST.csv and LICENCE_CHECK.md | email zip |
