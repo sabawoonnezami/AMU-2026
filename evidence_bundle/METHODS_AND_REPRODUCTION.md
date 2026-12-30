@@ -1,6 +1,6 @@
 # Methods and reproduction
 
-Status: author-review version, 30 December 2026, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit 328e7a4 (30 December 2026); working copy had uncommitted changes to the inputs.
+Status: author-review version, 30 December 2026, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit e35b3a7 (30 December 2026).
 
 ## 1. Purpose and scope
 
@@ -246,7 +246,7 @@ The script reads the registers, regenerates every document in the bundle, scans 
 
 ## 6. Independent re-run record
 
-On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit 328e7a4 (30 December 2026); working copy had uncommitted changes to the inputs) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
+On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit e35b3a7 (30 December 2026)) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
 
 ## 7. What cannot be repeated from the bundle alone
 
