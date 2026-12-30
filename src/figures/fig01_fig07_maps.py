@@ -138,20 +138,35 @@ def fig1():
         "17047": ("Panj, Nizhniy Pyandzh", (4000, -17000), "left"),
         "17045": ("Panj, Khirmandzho", (8000, 9000), "left"),
         "17050": ("Gunt, Khorog", (8000, -4000), "left"),
-        "17089": ("Vakhsh, Tutkaul", (8000, 3000), "left"),
-        "17137": ("Kafirnigan, Tartki", (-6000, 11000), "right"),
+        "17089": ("Vakhsh, Tutkaul", (10000, 22000), "left"),
+        "17137": ("Kafirnigan, Tartki", (-20000, 40000), "center"),
+    }
+    # The three close western gauges are labelled separately below.
+    separated = {
+        "17047": ("Panj,\nNizhniy Pyandzh", 69.40, 37.60),
+        "14-0.000-1M": ("Kunduz,\nKulukh Tepa", 68.95, 36.48),
+        "15-0.000-1M": ("Kokcha,\nKhojaghar", 70.85, 37.02),
     }
     for code, (t, (dx, dy), ha) in lab_off.items():
+        if code in separated:
+            continue
         x, y = xy(code)
-        ax.annotate(t, (x, y), xytext=(x + dx, y + dy), fontsize=6.6, ha=ha, va="center", color="#111111", zorder=10,
-                    arrowprops=dict(arrowstyle="-", lw=0.4, color="#333333") if abs(dx) + abs(dy) > 12000 else None,
-                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75))
+        ax.annotate(t, (x, y), xytext=(x + dx, y + dy), fontsize=6.6, ha=ha, va="center", color="#111111", zorder=11,
+                    arrowprops=dict(arrowstyle="-", lw=0.4, color="#333333", shrinkA=1.5, shrinkB=4) if abs(dx) + abs(dy) > 12000 else None,
+                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85))
+    for code, (t, lon, lat) in separated.items():
+        x, y = xy(code)
+        pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(CRS).iloc[0]
+        ax.annotate(t, (x, y), xytext=(pt.x, pt.y), fontsize=6.6, ha="center", va="center", multialignment="center",
+                    color="#111111", zorder=11,
+                    arrowprops=dict(arrowstyle="-", lw=0.5, color="#333333", shrinkA=1.5, shrinkB=4),
+                    bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.9))
 
     # river names (positions chosen along each river; labels only)
     riv_lab = [
-        ("Panj", 71.25, 37.30, 18), ("Panj", 73.0, 37.55, 5), ("Amu Darya", 66.95, 37.2, 12),
-        ("Kokcha", 70.35, 36.55, 70), ("Kunduz", 68.75, 36.05, 80), ("Vakhsh", 69.45, 38.15, 70),
-        ("Kafirnigan", 68.62, 38.35, 75),
+        ("Panj", 71.95, 37.18, 0), ("Panj", 73.15, 37.60, 5), ("Amu Darya", 67.05, 37.36, 8),
+        ("Kokcha", 70.20, 36.55, 70), ("Kunduz", 69.35, 35.85, 75), ("Vakhsh", 68.98, 38.22, 65),
+        ("Kafirnigan", 68.52, 38.55, 75),
     ]
     pts = gpd.GeoSeries([Point(a, b) for _, a, b, _ in riv_lab], crs=4326).to_crs(CRS)
     for (t, _, _, rot), pt in zip(riv_lab, pts):
@@ -159,9 +174,9 @@ def fig1():
                 bbox=dict(boxstyle="round,pad=0.1", fc="white", ec="none", alpha=0.6))
 
     # country labels
-    for t, lon, lat, col in [("TAJIKISTAN", 70.6, 38.95, "#6b5a33"), ("AFGHANISTAN", 68.3, 34.8, "#1f4e63"),
-                             ("UZBEKISTAN", 66.9, 38.35, "#666666"), ("TURKMENISTAN", 64.35, 37.05, "#666666"),
-                             ("KYRGYZSTAN", 73.55, 39.62, "#666666")]:
+    for t, lon, lat, col in [("TAJIKISTAN", 70.6, 38.95, "#6b5a33"), ("AFGHANISTAN", 67.55, 35.05, "#1f4e63"),
+                             ("UZBEKISTAN", 66.9, 38.35, "#666666"), ("TURKMENISTAN", 64.95, 37.10, "#666666"),
+                             ("KYRGYZSTAN", 72.45, 39.95, "#666666")]:
         pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(CRS).iloc[0]
         ax.text(pt.x, pt.y, t, fontsize=8, color=col, ha="center", va="center", fontweight="bold", alpha=0.85, zorder=10)
 
@@ -206,7 +221,7 @@ def fig1():
         Line2D([], [], marker="o", color="none", markerfacecolor=NAVY, markeredgecolor="white", ms=7, label="Kerki gauge (catchment outlet)"),
         Line2D([], [], marker="^", color="none", markerfacecolor="white", markeredgecolor="#111111", ms=6, label="Other key gauges"),
     ]
-    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=6.6, frameon=False, bbox_to_anchor=(0.5, -0.08))
+    ax.legend(handles=handles, loc="upper center", ncol=2, fontsize=6.6, frameon=False, bbox_to_anchor=(0.5, -0.075), borderaxespad=0)
     ax.set_title("The Amu Darya basin above the Kerki gauge", loc="right")
     locator(fig, ax.inset_axes([0.012, 0.69, 0.18, 0.29]))
     save(fig, "fig01_study_area_map")
@@ -239,13 +254,19 @@ def fig7():
     draw_rivers(ax, G(g["NP"]).geometry.iloc[0].buffer(500), min_upland=3000)
     gs = gauges()
     gs[gs.code.isin(["17047", "17045", "15-0.000-1M", "17050"])].plot(ax=ax, marker="^", color="white", edgecolor="#111111", markersize=26, linewidth=0.7, zorder=8)
-    for code, t, dx, dy, ha in [("17047", "Nizhniy Pyandzh", -7000, -9000, "right"), ("17045", "Khirmandzho", 6000, 8000, "left"),
-                               ("15-0.000-1M", "Kokcha, Khojaghar", 6000, -9000, "left"), ("17050", "Gunt, Khorog", 6000, 3000, "left")]:
+    for code, t, lon, lat, ha in [
+        ("17047", "Nizhniy Pyandzh", 68.05, 36.65, "left"),
+        ("17045", "Khirmandzho", 70.30, 38.05, "left"),
+        ("15-0.000-1M", "Kokcha, Khojaghar", 69.75, 37.30, "center"),
+        ("17050", "Gunt, Khorog", 71.70, 37.60, "left"),
+    ]:
         r = gs[gs.code == code].iloc[0]
-        ax.annotate(t, (r.geometry.x, r.geometry.y), xytext=(r.geometry.x + dx, r.geometry.y + dy), fontsize=6.6, ha=ha,
-                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75), zorder=9)
-    for t, lon, lat in [("Afghan bank of the Panj\noutside the Kokcha (ungauged)", 72.55, 37.12), ("Kokcha\n(gauged)", 70.45, 36.35),
-                        ("Tajik bank of the Panj", 72.3, 38.25)]:
+        pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(CRS).iloc[0]
+        ax.annotate(t, (r.geometry.x, r.geometry.y), xytext=(pt.x, pt.y), fontsize=6.6, ha=ha, va="center",
+                    arrowprops=dict(arrowstyle="-", lw=0.5, color="#333333", shrinkA=1.5, shrinkB=4),
+                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.9), zorder=9)
+    for t, lon, lat in [("Afghan bank of the Panj\noutside the Kokcha (ungauged)", 72.55, 37.12), ("Kokcha\n(gauged)", 70.70, 36.40),
+                        ("Tajik bank of the Panj", 72.30, 38.65)]:
         pt = gpd.GeoSeries([Point(lon, lat)], crs=4326).to_crs(CRS).iloc[0]
         ax.text(pt.x, pt.y, t, fontsize=7.2, ha="center", va="center", color="#17324f", fontweight="bold",
                 bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.6))
@@ -266,7 +287,7 @@ def fig7():
     h += [Line2D([], [], color="#222222", lw=1.0, label="Catchment above Nizhniy Pyandzh"),
           Line2D([], [], color="#444444", lw=0.6, ls=":", label="Country boundaries (LSIB 2017)"),
           Line2D([], [], color="#2b6f9c", lw=1.0, label="Rivers (HydroRIVERS)")]
-    ax.legend(handles=h, loc="lower left", fontsize=6.4, frameon=True, framealpha=0.93, edgecolor="#bbbbbb")
+    ax.legend(handles=h, loc="upper center", ncol=2, fontsize=6.4, frameon=False, bbox_to_anchor=(0.5, -0.09), borderaxespad=0)
     x0, y0 = ax.get_xlim()[0], ax.get_ylim()[0]
     scalebar(ax, ax.get_xlim()[1] - 135000, y0 + 18000, 100)
     north_arrow(ax, ax.get_xlim()[1] - 30000, ax.get_ylim()[1] - 75000, 30000)
