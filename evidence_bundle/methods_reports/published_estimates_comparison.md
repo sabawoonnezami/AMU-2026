@@ -195,3 +195,40 @@ Scite status: [S] verified by Scite (DOI matched); [P] no DOI or not in Scite, v
 - Sokolov, V. I. (2000). Opredelenie granits vodosbornykh basseinov transgranichnykh, mestnykh i smeshannogo tipa poverkhnostnykh vodnykh resursov v basseine Aral'skogo morya i ikh kolichestvennaya otsenka [Delineation of the boundaries of transboundary, local and mixed-type surface water catchments in the Aral Sea basin and their quantitative assessment]. In *Razrabotka osnovnykh komponentov politiki MKVK* (Collected papers of SIC ICWC, Issue 2). SIC ICWC. [T; cited from CAWater-Info, original not seen]
 - United Nations Environment Programme, GRID-Arendal, & Zoï Environment Network. (2011). *Environment and security in the Amu Darya basin*. ENVSEC. https://zoinet.org/wp-content/uploads/2018/02/AmuDarya-EN-Web.pdf [P]
 - Vinokurov, E. (Ed.), Ahunbaev, A., Chuyev, S., Adakhayev, A., & Sarsembekov, T. (2023). *Efficient irrigation and water conservation in Central Asia* (Reports and Working Papers 23/4). Eurasian Development Bank. https://vinokurov.info/wp-content/uploads/2023/11/EDB_2023_Report-4_Irrigation_eng_compressed.pdf [P]
+
+---
+
+## Global literature search additions (30 December 2026)
+
+A systematic global literature search (English, Russian and regional grey literature; archived in `/workspace/amu_publication_prep/global_estimates_search.md`) identified 14 additional country-share or Panj-bank sources not in the original ten-source table, bringing the total to **24 earlier published estimates**. All 14 are scored below on the same seven criteria: 1 = method documented; 2 = data sources named; 3 = Panj split stated; 4 = checked against gauges; 5 = uncertainty quantified; 6 = code and data open; 7 = period stated (Y = 1, P = 0.5, N or – = 0).
+
+| Source | Afghan figure | 1 | 2 | 3 | 4 | 5 | 6 | 7 | Score (of 7) | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sirozhiddinov (2015), afghanistan.ru / Polpred (opinion, Russian) | Panj only: 11.04 of 31.2 km³ (35.4%) | Y | P | Y | P | P | N | P | 4.0 | Tajik tributary gauges (17.36) + hydropower survey (2.80); Afghan side by difference (Kokcha 5.48, Wakhan ~2.0, other 3.56); '3–5%' uncertainty; observations from 1960. |
+| SIC ICWC / CAREWIB (2011), Russian | 13.25–18 km³ | – | – | – | – | P | N | – | 0.5 | Compilation of 'various sources'; also reprints and criticises Klemm & Shobair (27.5%). |
+| OECD (2020), prepared with SIC ICWC | 13–20 km³ (11–15 km³ small Amu) | – | – | – | – | P | N | – | 0.5 | Range 'according to different sources'; method not stated. |
+| hydrosolutions GmbH (2023), web note | 14.9 km³/yr ('~30%') | – | – | – | – | N | N | – | 0 | Headline ~30% is 14.9 of a drought-reduced 50.7 km³ supply; about 21% of a normal ~70 km³ year. |
+| Micklin (2005), *Arid Ecosystems* | 8% | – | P | – | – | N | N | – | 0.5 | Cites McKinney & Akmansoy (1998) and ICAS (1996); no method stated. |
+| Nasyrov (2005), *Arid Ecosystems* | 10% | – | – | – | – | N | N | – | 0 | Flow from Afghanistan; no method or source stated. |
+| Pöyry Energy / World Bank Rogun ESIA (2014) | 7–8% (7.9% BVO table) | – | P | – | – | N | N | – | 0.5 | Attributed to BVO; matches 1996 Main Provisions (6.18 of 78.46 km³ = 7.88%). |
+| CAWater-Info policy brief (n.d., PDF Dec 2012) | 21.5% | – | – | – | – | N | N | – | 0 | Anonymous policy brief; no method or source stated. |
+| Rahmatzai (2021; Crossref 2025), *J. Nat. Sci. Kabul Univ.* | 30% | – | – | – | – | – | N | – | 0 | Abstract only (full text behind journal login); method and data not seen. |
+| Ibragimova (2025), Carnegie Politika (commentary) | ~30% | – | – | – | – | N | N | – | 0 | Commentary; no method or source stated. |
+| Zhupankhan, Tussupova & Berndtsson (2017), *Water* | 22 km³ (27.5%) | – | P | – | – | N | N | – | 0.5 | Repeats Klemm & Shobair (2010). |
+| Mohseni (2024), *Studencheskiy forum* | 27.5% (table); ~14% (text) | – | P | – | – | N | N | – | 0.5 | Repeats Klemm & Shobair table while quoting ~14% from MEW in text without reconciling the conflict. |
+| Hussain (2026), *Daily Pakistan* (opinion) | ~23% (17 of ~75 km³) | – | – | – | – | N | N | – | 0 | Opinion article; no method or source stated. |
+| Taraky (2023), *IJWEMIER* | ~19 km³ | – | P | – | – | N | N | – | 0.5 | Misattributed to Ahmad & Wasiq (2004), who give ~12 km³ (Amu-reaching) and ~17 km³ (all northern rivers). |
+
+### Independent check of the Afghan Panj bank on a common Panj total
+
+Because the Afghan bank of the Panj outside the Kokcha is ungauged, we compared our 12-proxy attribution (0.295–0.514 of the non-Kokcha Panj; median 0.361) against Sirozhiddinov (2015), Antonov (1994, as cited in Dukhovny, 2008), Sokolov (2000) and the gauged Kokcha (6.11 km³/yr, GRDC 1964–1978) on two common Panj totals: Sirozhiddinov's 31.20 km³/yr and our observed Nizhniy Pyandzh mean of 32.32 km³/yr (CA-discharge, 1965–1991).
+
+| Estimate | Afghan Panj total (km³/yr) | Share of 31.20 km³ (%) | Share of 32.32 km³ (%) | Implied non-Kokcha Afghan bank |
+|---|---:|---:|---:|---|
+| Sokolov (2000), SIC ICWC | 3.20 | 10.3 | 9.9 | Below gauged Kokcha alone |
+| Gauged Kokcha alone (GRDC, 1964–1978) | 6.11 | 19.6 | 18.9 | 0.00 km³ (lower bound) |
+| Sirozhiddinov (2015), Panj remainder | 11.04 (11.44 at 35.4% of 32.32) | 35.4 | 34.2 (35.4) | 5.56 km³ (21.6% of non-Kokcha Panj; uses Kokcha 5.48) |
+| **This study (12 proxies + Kokcha 6.11)** | **13.51–19.01 (on 31.20); 13.84–19.58 (on 32.32)** | **43.3–60.9 (med 48.6)** | **42.8–60.6 (med 48.2)** | **29.5–51.4% (med 36.1%) of non-Kokcha Panj** |
+| Antonov (1994, via Dukhovny, 2008) | 16.00 | 51.3 | 49.5 | 9.89 km³ (37.7% of non-Kokcha on 32.32 km³) |
+
+Sirozhiddinov's 11.04 km³/yr (35.4%) sits between the gauged Kokcha floor (6.11 km³) and our 12-proxy range (13.84–19.58 km³ on 32.32 km³), while Antonov's 16.00 km³ sits right beside our proxy median (15.57 km³). Sirozhiddinov's estimate is an opinion-article remainder (so any overestimate in Tajik tributaries lowers the Afghan bank) and uses a lower Kokcha (5.48 vs gauged 6.11–6.28 km³), but it also serves as an honest lower-side check: substituting 11.04 km³ for the Afghan Panj alongside our Kunduz and Afghan remainder would lower Afghanistan's Kerki share to roughly 23–26% — still well above the 13–15% figures.

@@ -2,7 +2,7 @@
 
 Every own-analysis claim in the research paper and the position paper, traced from claim to script, data file, run log, figure or scene identifier, and validation or gauge check. A formatted version is in `EVIDENCE_REGISTER.pdf`; a machine-readable version is in `EVIDENCE_REGISTER.csv`.
 
-Status: author-review version, 30 December 2026, not peer reviewed. Built from repository commit 0de0d7b (30 December 2026).
+Status: author-review version, 30 December 2026, not peer reviewed. Built from repository commit e4abdca (30 December 2026).
 
 53 claims: 53 with a complete chain, 0 with items still to be completed (listed in `OPEN_ITEMS.md`). Paths are relative to the bundle; data files are under `data_derived/`, scripts under `code/src/`.
 

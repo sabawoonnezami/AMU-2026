@@ -8,7 +8,7 @@
 
 A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of 53 own-analysis claims to its script, data file, log, figure or scene, and gauge check. It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.
 
-**Status: author-review version, 30 December 2026, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 30 December 2026 from repository commit 0de0d7b (30 December 2026).
+**Status: author-review version, 30 December 2026, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 30 December 2026 from repository commit e4abdca (30 December 2026).
 
 ## Author
 
