@@ -21,7 +21,7 @@ Corresponding author: sabawoon.nezami@gmail.com
 
 **Why this moment matters.** Afghanistan is a party to neither UN water convention and has never belonged to the water bodies that run the basin (United Nations Treaty Collection, 2026a, 2026b; Horsman, 2008). The minister, as reported, said volumes would be agreed once the canal is built (Kun.uz, 2026). Afghan authorities say that excavation of the second phase of Qosh Tepa is 99% complete (UzDaily, 2026). The rules for Afghanistan's share are therefore about to be written, and they should be written with Afghan numbers and Afghan participation.
 
-**What a just settlement requires.** Afghanistan seeks only what it brings to the river: an equitable share commensurate with the waters it contributes. Agreement on that share is best invited by offering neighbouring states what they most require: river data, a lined and metered canal, and rules for dry years. The Governments of the downstream states should treat the minister's words as the opening of a formal process, and international partners should fund the technical work through ring-fenced channels that already exist (World Bank, 2026a).
+**What a just settlement requires.** Afghanistan has a strong, evidence-based claim to a fair and larger share than it uses today, and it must be included as an equal party in any basin agreement. It seeks no more rights than any other basin state, only an equitable share commensurate with the waters it contributes and the needs of its people. Agreement on that share is best invited by offering neighbouring states what they most require: river data, a lined and metered canal, and rules for dry years. The Governments of the downstream states should treat the minister's words as the opening of a formal process, and international partners should fund the technical work through ring-fenced channels that already exist (World Bank, 2026a).
 
 ---
 
@@ -167,17 +167,38 @@ The President of Uzbekistan, Shavkat Mirziyoyev, spoke on 8 October 2026 at the 
 
 Taken together, a minister of a neighbouring state has said in public that Afghanistan has a right to Amu water, that volumes will be agreed after construction and according to flow, and a head of state has asked for monitoring and continuous dialogue. These are statements from press reports, not texts of agreements. They set the terms on which Afghanistan may properly invite a formal process.
 
-## 8. The concerns of neighbouring states, and the replies they deserve
+## 8. Neighbours' concerns and Afghanistan's response
 
-A serious case must meet the strongest arguments of neighbouring states. Four concerns deserve a considered reply.
+A serious case must meet the strongest arguments of neighbouring states fairly and on the evidence. Public statements from 2022 to December 2026 show that Afghanistan's neighbours are mainly worried about less water for downstream farmers, harm to the Aral Sea, leaks from an unlined canal, and the lack of shared rules and data. At the same time, most governments have not rejected Afghanistan's right to use the Amu Darya: Uzbekistan's President has called for continuous dialogue and a joint working group (President of the Republic of Uzbekistan, 2023; Gazeta.uz, 2026), Uzbekistan's water minister has ruled out force and stated plainly that Afghanistan has the right to use the river (Kun.uz, 2026; Pannier, 2026), and Turkmenistan's Foreign Ministry has described talks with an Afghan delegation as friendly and constructive while asking Afghanistan to respect its neighbours' interests (Boyarov, 2024). The responses set out below are proposals for Afghanistan; they are not existing commitments by the Afghan authorities.
 
-*Existing use and the 1992 agreements.* Uzbekistan and Turkmenistan have built their agriculture on the Protocol 566 limits for nearly forty years, and the 1992 Almaty Agreement kept them (Horsman, 2008). Both the Convention and the Helsinki Rules count existing use (United Nations, 1997, Art. 6(1)(e); International Law Association, 1966, Art. V(2)(d)). The answer is that existing use is one factor among several and not a veto, and that Afghanistan did not sign the agreements that fixed it. Afghanistan should accept that a transition is needed, and that downstream farmers cannot lose a large share of their water overnight. That is the case for a phased and flow-linked entitlement, and not for the status quo.
+**Table 4.** Neighbours' main concerns about Afghan use of the Amu Darya and Qosh Tepa, and Afghanistan's evidence-based responses.
 
-*No significant harm.* Article 7 of the Convention obliges states to prevent significant harm to other watercourse states (United Nations, 1997). Downstream states will argue that any large Afghan withdrawal harms them, and the minister said in March 2026 that 4 km³ a year would pose serious risks (UzDaily, 2026). The duty is real and Afghanistan should accept it. But it is a duty to take "all appropriate measures", with "due regard" for equitable use (Art. 7), and not a freeze on upstream development. The practical answer is to line the canal, meter it, share the data and help fund efficiency downstream (section 4).
+| Concern | Main sources | Afghanistan's proposed response |
+|------------------------|------------------------|------------------------------------------|
+| 1. Less water for downstream farmers and towns | Uzbekistan's President and water minister; experts | Start small, expand in stages, share shortages fairly in dry years, and save water on both sides. |
+| 2. Change to the existing sharing system | Uzbekistan's President; SIC ICWC; experts | Afghanistan did not sign the 1987 or 1992 agreements; write a new agreement with Afghanistan as an equal party. |
+| 3. Harm to the Aral Sea and wider environment | IFAS; Kazakhstan's deputy water minister; experts | The Aral Sea shrank long before Qosh Tepa; protect river environments through water savings by every country. |
+| 4. Leaks, seepage and salt build-up | Uzbek space agency; ICWC research centre; NGOs | Line the canal with shared funding, add drainage, and publish independent engineering checks. |
+| 5. No agreement, prior notice or shared data | Uzbekistan's President and special representative; SIC ICWC | Agree operating rules before the first full intake and exchange river data in both directions. |
+| 6. Construction quality and management | Turkmenistan's Foreign Ministry; Uzbek water minister | Train staff, invite independent engineers, and treat water saving as a shared duty across all states. |
+| 7. Drought and climate change | IFAS; Uzbekistan's and Tajikistan's presidents | Agree dry-year rules in advance that reduce every country's withdrawals proportionally when flow falls. |
+| 8. Effects on Kazakhstan, Tajikistan and Kyrgyzstan | Kazakhstan; Kyrgyzstan; analysts | Use joint measurement; the Qosh Tepa intake is downstream of Tajikistan, and Kyrgyzstan's Energy Ministry says it expects no problem. |
+| 9. Regional security and political recognition | Tajikistan's President; Moscow Format; analysts | Keep water talks technical; food and jobs in northern Afghanistan also support regional stability. |
 
-*Alternatives.* The Convention counts the availability of alternatives (United Nations, 1997, Art. 6(1)(g)), and the allocation model shows that this factor pulls Afghanistan's share down (Nezami, 2026). Afghanistan's southern river system is governed by its own treaty with Iran (Afghanistan & Iran, 1973), and Qosh Tepa exists because the Amu is the river within reach of Balkh, Jowzjan and Faryab (Kun.uz, 2026).
+*Downstream farming, existing use and the 1992 agreements.* Uzbekistan and Turkmenistan have built their agriculture on the Protocol 566 limits for nearly forty years, and the 1992 Almaty Agreement kept them (Horsman, 2008). President Mirziyoyev warned at the 2023 IFAS summit that commissioning Qosh Tepa could change the regional water balance (President of the Republic of Uzbekistan, 2023), and Uzbekistan's water minister was reported in March 2026 as saying that 4 km³ a year would pose serious risks to agriculture (UzDaily, 2026). Both the UN Watercourses Convention and the Helsinki Rules count existing use (United Nations, 1997, Art. 6(1)(e); International Law Association, 1966, Art. V(2)(d)). The answer is that existing use is one factor among several, not a veto, and Afghanistan did not sign the agreements that fixed it. Afghanistan should accept that downstream farmers cannot lose a large share of their water overnight, which is the case for a phased and flow-linked entitlement rather than the status quo.
 
-*Conveyance losses.* An unlined canal in sandy ground will lose water, and the 2019 feasibility study expected losses of 22% in the first 40 km and 8% beyond (Kuchins et al., 2024). Neighbouring states are entitled to raise this concern. Afghanistan should reply by inviting assistance to remedy it, which is the subject of section 10.
+*No significant harm, alternatives and conveyance losses.* Article 7 of the Convention obliges states to prevent significant harm (United Nations, 1997). That duty is real, and Afghanistan should accept it — as a duty to take "all appropriate measures" with "due regard" for equitable use, not as a freeze on upstream development. On alternatives (Art. 6(1)(g)), Afghanistan's southern rivers are governed by its treaty with Iran (Afghanistan & Iran, 1973), and Qosh Tepa serves Balkh, Jowzjan and Faryab because the Amu is the river within reach (Kun.uz, 2026). On leaks and seepage, an unlined canal in sandy ground will lose water — the 2019 feasibility study expected losses of 22% in the first 40 km and 8% beyond (Kuchins et al., 2024) — and neighbouring states are entitled to raise this. The practical reply is to line and meter the canal with shared funding, add drainage, share data in both directions, and pair upstream lining with downstream efficiency gains (sections 4 and 10).
+
+*Aral Sea, drought, wider neighbours and security.* The Aral Sea began shrinking decades before Qosh Tepa, driven by large downstream diversions; protecting the lower river and coping with drought (International Fund for Saving the Aral Sea, 2023; Gazeta.uz, 2026) requires dry-year rules and canal savings by every basin state, not an exclusion of Afghanistan. Concerns about indirect effects on Kazakhstan via the Syr Darya are unproven (Ismailov, 2025), the canal's intake is downstream of Tajikistan, and Kyrgyzstan's Energy Ministry stated in April 2025 that it expects no problem from the canal (Tokoeva, 2025). Security and diplomatic recognition are real political issues, but water management should be kept technical through joint working groups, because food security and livelihoods in northern Afghanistan also serve regional stability.
+
+### Afghanistan's position
+
+1. **A fair share reflecting contribution and need.** Afghanistan is a long-standing country of the Amu Darya. In an average year over 1991–2020 it produced 26.8–32.3% of the water formed above Kerki, while taking only about 3–8% of the river. Afghanistan therefore seeks a fair share that reflects its contribution, its people's needs and the needs of all countries on the river (Nezami, 2026).
+2. **Inclusion as an equal party.** Afghanistan was not part of Protocol 566 of 1987 or of the 1992 arrangements that kept it. It asks to be included, as an equal, in a new agreement on sharing the Amu Darya and in the work of the regional water bodies.
+3. **Phased operation and dry-year rules.** Qosh Tepa is a development project for food and livelihoods in northern Afghanistan. Afghanistan intends to bring it into use in stages and proposes to agree the rules for its operation before the first full intake, including fair rules for dry years.
+4. **Avoiding significant harm and sharing water savings.** Afghanistan accepts its duty to take all appropriate measures to avoid significant harm to its neighbours, and respects the needs of farming communities downstream. Saving water is a shared duty: Afghanistan proposes to line Qosh Tepa, and invites every country to reduce losses in its own canals.
+5. **Open data, joint measurement and shared funding.** Afghanistan proposes a two-way exchange of river data, joint measurement using an open method, and joint funding for canal lining, drainage and the protection of the lower river and the Aral Sea basin.
+6. **Evidence-based dialogue linked to wider cooperation.** Afghanistan will base negotiations on published evidence that every party can check. It seeks a settlement through dialogue, together with trade, energy and transport links, for the benefit of all countries that share the river.
 
 ## 9. Mutual interest: electricity, natural gas and transit
 
@@ -278,6 +299,8 @@ Bernauer, T., & Siegfried, T. (2008). Compliance and performance in internationa
 
 CREWS Initiative. (2026). *CREWS Afghanistan: Project status report, January–December 2025*. https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Afghanistan-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf
 
+Boyarov, E. (2024, 8 March). Turkmenistan calls Afghanistan to respect interests of its neighbours in use of transboundary rivers. *Daryo*. https://daryo.uz/en/2024/03/08/turkmenistan-calls-afghanistan-to-respect-interests-of-its-neighbours-in-use-of-transboundary-rivers/
+
 Daryo. (2026a, 19 June). *Uzbekistan estimates Trans-Afghan railway cost at over $7bn*. https://daryo.uz/en/2026/06/19/uzbekistan-estimates-7bn-cost-for-trans-afghan-railway-corridor/
 
 Daryo. (2026b, 14 August). *Uzbekistan to prioritize domestic electricity demand over exports to Afghanistan*. https://daryo.uz/en/2026/08/14/uzbekistan-to-prioritize-domestic-electricity-demand-before-exports-to-afghanistan/
@@ -312,7 +335,11 @@ Integrated Food Security Phase Classification. (2025). *Afghanistan: Acute food 
 
 International Fund for Saving the Aral Sea. (2012). *Aral Sea Basin Programme 3: Summary list of project proposals*. https://www.cawater-info.net/library/eng/asbp3_e.pdf
 
+International Fund for Saving the Aral Sea. (2023, 15 September). *Dushanbe Statement of the Heads of Founding States of the International Fund for Saving the Aral Sea*. https://cawater-info.net/library/eng/ifas-meeting-2023_e.pdf
+
 International Law Association. (1966). *The Helsinki Rules on the uses of the waters of international rivers*. https://www.internationalwaterlaw.org/documents/intldocs/ILA/ILA-HelsinkiRules1966-as_amended.pdf
+
+Ismailov, V. (2025, 16 May). Afghanistan's Qosh-Tepa Canal could impact Kazakhstan's water security. *The Times of Central Asia*. https://timesca.com/afghanistans-qosh-tepa-canal-could-impact-kazakhstans-water-security/
 
 Jalolova, S. (2026, 26 November). Taliban say second-phase excavation on Qosh Tepa Canal is 99% complete. *The Times of Central Asia*. https://timesca.com/taliban-say-second-phase-excavation-on-qosh-tepa-canal-is-99-complete/
 
@@ -333,6 +360,10 @@ National Environmental Protection Agency of Afghanistan. (2025, 9 November). *St
 Nezami, S. (2026). *Reassessing Afghanistan's share of Amu Darya flow formation: Evidence from reanalysis, historical gauges and satellite monitoring* [Manuscript in preparation; preprint forthcoming].
 
 Nezami, S. (2026b). *AMU-2026 project reports: Efficiency and downstream review; Qosh Tepa satellite watch* [Project reports]. GitHub repository (private) and archive. [Zenodo DOI to be inserted upon deposit — placeholder]
+
+Pannier, B. (2026, 2 December). Can Taliban peacefully share Amu Darya river with Central Asia? Moment of truth is nearly upon us. *bne IntelliNews*. https://www.intellinews.com/pannier-can-taliban-peacefully-share-amu-darya-river-with-central-asia-moment-of-truth-is-nearly-upon-us-490100/
+
+President of the Republic of Uzbekistan. (2023, 15 September). *Address by the President of the Republic of Uzbekistan Shavkat Mirziyoyev at a meeting of the Council of Heads of the Founder States of the International Fund for Saving the Aral Sea*. https://president.uz/en/lists/view/6662
 
 Rakhimov, S., & Kamolidinov, A. (2014). From the Aral to Rogun: The water situation in the Amu Darya basin today. *Central Asia and the Caucasus*, *15*(1), 159–177. https://www.ca-c.org/index.php/cac/article/download/1653/1480/2976
 
@@ -357,6 +388,8 @@ Sorokin, A. G. (2016). *PEER research report 2.1: ASBmm adjustment* [Report]. Sc
 South Africa & Lesotho. (1986). *Treaty on the Lesotho Highlands Water Project* (Maseru, 24 October 1986). https://gis.nacse.org/tfdd/tfdddocs/453ENG.pdf
 
 Tashkent Times. (2026, 26 November). *Afghanistan says Qosh Tepa Canal will start taking water soon*. https://www.tashkenttimes.uz/national/19809-afghanistan-says-qosh-tepa-canal-will-start-taking-water-soon
+
+Tokoeva, N. (2025, 9 April). *U KR ne vozniknet problem iz-za stroitel'stva kanala Afganistanom — Minenergo* [Kyrgyzstan will not have problems due to Afghanistan's canal construction — Ministry of Energy]. 24.kg. https://24.kg/ekonomika/325365_ukrnevozniknet_problem_iz-za_stroitelstva_kanala_afganistanom_minenergo/
 
 UNECE. (2014). *Report of the fourth bilateral meeting on hydrology and environment cooperation between Afghanistan and Tajikistan*. https://unece.org/DAM/env/documents/2014/WAT/11Nov_24-25_Dushanbe/AF-TJ-Dushanbe-meeting-report-eng-nov2014-with-annexes.pdf
 
