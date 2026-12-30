@@ -1,6 +1,6 @@
 # Validation and uncertainty
 
-Status: author-review version, 30 December 2026, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 2eb2de8 (26 December 2026); working copy had uncommitted changes to the inputs.
+Status: author-review version, 30 December 2026, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 328e7a4 (30 December 2026).
 
 ## 1. Approach
 
