@@ -333,11 +333,11 @@ _id = lambda x: x.rsplit('_', 1)[0]
 story.append(Paragraph('<b>Figure 3.</b> Satellite images of the canal intake and of the reported spill site (Sentinel-2, tile T42SUG). Charts B and C show how much of the traced canal has the signature of excavation, and how much shows water; 2026 is a partial year. Intake images combine %d scenes in 2021 (%s to %s) and %d scenes in 2025 (%s to %s). On 10 November 2023 open water north of the canal covered 3.01 km² (scene 20231110T062101_20231110T062056). All scene identifiers are in <i>satellite_ids/panel_scene_ids_screening.csv</i>. The images show what is visible; they do not establish cause or intent.' % (_n1, _id(_a1), _id(_b1), _n3, _id(_a3), _id(_b3)), small))
 story.append(Spacer(1, 4))
 tools = Table([[Paragraph('<b>Tools and data</b><br/>Google Earth Engine · ERA5-Land and TerraClimate weather-model data · Sentinel-2 satellite imagery · historical river-gauge records (CA-discharge and UNH/NEESPI today; Global Runoff Data Centre records, credited and not redistributed; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany) · Monte Carlo uncertainty analysis (many repeated calculations with varied assumptions) · open, reproducible Python code.', body)]], colWidths=[W - 2 * M])
-tools.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), colors.HexColor('#eaf1f4')), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)]))
+tools.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), colors.HexColor('#eaf1f4')), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 3), ('BOTTOMPADDING', (0, 0), (-1, -1), 3)]))
 story.append(tools)
 story.append(Paragraph('How it was done', h))
 story.append(Paragraph("Weather-model data (reanalysis, such as ERA5-Land) estimate how much water runs off each part of the basin. Records from river gauges, the stations that measure river flow, are used to correct the model where it over- or under-estimates, and the corrected volumes are then added up by country. Allocation scenarios are tested 20,000 times with different weightings to show how sensitive the results are.", body))
-story.append(Paragraph('How this study compares with earlier estimates', h))
+story.append(Paragraph('How this study compares with 24 earlier estimates', h))
 story.append(Paragraph("Earlier estimates of Afghanistan's share came from the United Nations (FAO), the World Bank, the regional water body SIC ICWC, the Afghan government and an Australian-funded CSIRO study. They were valuable and limited by the data of their time. The table asks seven questions that a reader can check: is the method documented, are the data sources named, is the rule for splitting the Panj stated, is the result checked against gauges, is uncertainty measured, are the code and data open, and is the period stated? Y = yes, P = partly, N = no, – = not stated. Yes and a stated period score 1, partly 0.5.", small))
 _crit = [
  ['Source', 'Afghan figure', 'Method', 'Data sources', 'Panj split', 'Gauges', 'Uncertainty', 'Open code/data', 'Period', 'Score (of 7)'],
@@ -351,16 +351,18 @@ _crit = [
  ['UNEP, GRID-Arendal &amp; Zoï (2011)', '6–17 km³', '–', '–', '–', '–', 'P', 'N', '–', '0.5'],
  ['FAO AQUASTAT (2012), United Nations', '14.9%', '–', '–', '–', '–', 'N', 'N', '–', '0'],
  ['Karim et al. (2024), CSIRO, Australian DFAT funding', '37.5%, Panj–Amu domain', 'Y', 'Y', 'Y', 'Y', 'N', 'N', 'Y', '5'],
+ ['Sirozhiddinov (2015), opinion (Panj only)', '11.04 of 31.2 km³ (35.4%)', 'Y', 'P', 'Y', 'P', 'P', 'N', 'P', '4.0'],
+ ['13 further compilations &amp; repeats (2005–2026)', '7.9–30%', '–', '–/P', '–', '–', 'N/P', 'N', '–', '0–0.5'],
  ['This study', '26.77–32.34%', 'Y', 'Y', 'Y', 'Y*', 'Y', 'Y*', 'Y', '7'],
 ]
-_cs = ParagraphStyle('cs', parent=small, fontSize=6.6, leading=8.0)
+_cs = ParagraphStyle('cs', parent=small, fontSize=6.0, leading=7.0)
 _data = [[Paragraph(('<b>%s</b>' % c) if (i == 0 or ri == len(_crit) - 1) else c, _cs) for i, c in enumerate(row)] for ri, row in enumerate(_crit)]
 _wtot = W - 2 * M
 _widths = [_wtot * x for x in (0.30, 0.13, 0.07, 0.08, 0.07, 0.07, 0.08, 0.09, 0.06, 0.05)]
 ct = Table(_data, colWidths=_widths, repeatRows=1)
 ct.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#eaf1f4')), ('BACKGROUND', (0, -1), (-1, -1), colors.HexColor('#f4efe2')),
     ('LINEBELOW', (0, 0), (-1, 0), 0.5, C_NAVY), ('LINEBELOW', (0, 1), (-1, -2), 0.2, colors.HexColor('#cccccc')),
-    ('LEFTPADDING', (0, 0), (-1, -1), 2), ('RIGHTPADDING', (0, 0), (-1, -1), 2), ('TOPPADDING', (0, 0), (-1, -1), 1), ('BOTTOMPADDING', (0, 0), (-1, -1), 1), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE')]))
+    ('LEFTPADDING', (0, 0), (-1, -1), 2), ('RIGHTPADDING', (0, 0), (-1, -1), 2), ('TOPPADDING', (0, 0), (-1, -1), 0.5), ('BOTTOMPADDING', (0, 0), (-1, -1), 0.5), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE')]))
 story.append(ct)
 story.append(Paragraph('* This study checks its results against gauges, except the ungauged Afghan bank of the Panj outside the Kokcha. Its code and data are prepared for release and will be public on deposit. Cells follow <i>data/processed/published_estimates.csv</i> and the research paper, Table 1a.', small))
 story.append(Spacer(1, 2))

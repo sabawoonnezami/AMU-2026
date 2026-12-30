@@ -17,7 +17,7 @@ Corresponding author: sabawoon.nezami@gmail.com
 
 ## Principal findings
 
-**What the evidence now shows.** Reanalysis data (weather-model estimates), corrected against river gauges, put 26.77–32.34% of the water generated above Kerki in Afghanistan, or 19.62–22.31 km³ a year (Nezami, 2026). Afghanistan's assumed withdrawal in the 1987 Soviet allocation, 2.1 km³, is 3.30% of the limits that result when it is added to the four republics' 61.5 km³ (Horsman, 2008; Nezami, 2026). Earlier estimates of Afghanistan's share came from the United Nations, the World Bank, the regional water bodies and an Australian-funded study. Compared with ten of them on seven tests of openness and checking, this study meets more of the tests than any earlier estimate (Table 1). It is therefore more transparent, more verifiable and more credible on these tests, so its figure can be checked and is more reliable for decisions. The Minister of Water Resources of Uzbekistan, Shavkat Khamraev, said at a press conference on 19 November 2026 that "Afghanistan also has the right to use water from the Amu Darya" (Kun.uz, 2026). The President of Uzbekistan called on 8 October 2026 for dialogue with Afghanistan that is "continuous and substantive" (Gazeta.uz, 2026).
+**What the evidence now shows.** Reanalysis data (weather-model estimates), corrected against river gauges, put 26.77–32.34% of the water generated above Kerki in Afghanistan, or 19.62–22.31 km³ a year (Nezami, 2026). Afghanistan's assumed withdrawal in the 1987 Soviet allocation, 2.1 km³, is 3.30% of the limits that result when it is added to the four republics' 61.5 km³ (Horsman, 2008; Nezami, 2026). Earlier estimates of Afghanistan's share came from the United Nations, the World Bank, the regional water bodies and an Australian-funded study. Compared with 24 earlier published estimates on seven tests of openness and checking, this study meets more of the tests than any earlier estimate (Table 1). It is therefore more transparent, more verifiable and more credible on these tests, so its figure can be checked and is more reliable for decisions. The Minister of Water Resources of Uzbekistan, Shavkat Khamraev, said at a press conference on 19 November 2026 that "Afghanistan also has the right to use water from the Amu Darya" (Kun.uz, 2026). The President of Uzbekistan called on 8 October 2026 for dialogue with Afghanistan that is "continuous and substantive" (Gazeta.uz, 2026).
 
 **Why this moment matters.** Afghanistan is a party to neither UN water convention and has never belonged to the water bodies that run the basin (United Nations Treaty Collection, 2026a, 2026b; Horsman, 2008). The minister, as reported, said volumes would be agreed once the canal is built (Kun.uz, 2026). Afghan authorities say that excavation of the second phase of Qosh Tepa is 99% complete (UzDaily, 2026). The rules for Afghanistan's share are therefore about to be written, and they should be written with Afghan numbers and Afghan participation.
 
@@ -59,7 +59,7 @@ One figure circulates widely and should be set aside. Several reports say that a
 
 The most cited figure for Afghanistan's share of Amu Darya flow is about 15% (FAO, 2012; Nezami, 2026). It comes from FAO's 2012 AQUASTAT survey, which lists 11.7 km³ of the basin's 78.46 km³ of internal renewable surface water as Afghan, or 14.91% (FAO, 2012; Nezami, 2026). Other studies give much more. They include 25–30% in a 1992 water constraints study (Nathan Associates & Louis Berger International, 1992), 27.5% in an FAO and UNECE study that puts the Afghan part at 22 of 80 km³ (Klemm & Shobair, 2010), about 30% (24 of 80.2 km³) in an Afghan government policy table (Dukhovny, 2008; Vinokurov et al., 2023), and 37.5% for the Panj–Amu domain in a recent calibrated model (Karim et al., 2024). The published range is 13–38% (Nezami, 2026). Most of the spread is a matter of definition: what area counts, whether consumption inside a tributary basin is subtracted, and how the Panj is booked.
 
-The central question is which of these figures can be trusted for decisions about Afghanistan. Earlier estimates were the work of respected researchers and organisations, including the United Nations Food and Agriculture Organization, the World Bank, the Scientific-Information Center of the Interstate Commission for Water Coordination (SIC ICWC) and an Australian-funded CSIRO study. Each was limited by the data available at the time. Table 1 compares ten of them with the companion study on seven tests that any reader can check: whether the method is documented, whether the data sources are named, whether the rule for dividing the Panj between its Afghan and Tajik banks is stated, whether the result is checked against river gauges, whether uncertainty is measured, whether the code and data are open, and whether the period covered is stated. Each cell records only what the source itself says; "not stated" means that it does not say.
+The central question is which of these figures can be trusted for decisions about Afghanistan. Earlier estimates were the work of respected researchers and organisations, including the United Nations Food and Agriculture Organization, the World Bank, the Scientific-Information Center of the Interstate Commission for Water Coordination (SIC ICWC) and an Australian-funded CSIRO study. Each was limited by the data available at the time. Table 1 compares 24 earlier published estimates with the companion study on seven tests that any reader can check: whether the method is documented, whether the data sources are named, whether the rule for dividing the Panj between its Afghan and Tajik banks is stated, whether the result is checked against river gauges, whether uncertainty is measured, whether the code and data are open, and whether the period covered is stated. Each cell records only what the source itself says; "not stated" means that it does not say.
 
 **Table 1.** How openly each published estimate of Afghanistan's share can be checked (Nezami, 2026). Criteria: 1 = method documented; 2 = data sources named; 3 = Panj split stated; 4 = checked against gauges; 5 = uncertainty quantified; 6 = code and data open; 7 = period stated. Cells: Y = Yes, P = Partly, N = No, and – = not stated, meaning that the source, as we read it, does not say. Scores count Yes as 1, Partly as 0.5, and No or "not stated" as 0; a stated period counts as Yes.
 
@@ -75,10 +75,14 @@ The central question is which of these figures can be trusted for decisions abou
 | UNEP, GRID-Arendal & Zoï (2011) | 6–17 km³ | – | – | – | – | P | N | – | 0.5 |
 | FAO AQUASTAT (2012), United Nations | 14.9% | – | – | – | – | N | N | – | 0 |
 | Karim et al. (2024), CSIRO, funded by Australian DFAT | 37.5% (Panj–Amu) | Y | Y | Y | Y | N | N | Y | 5 |
+| Sirozhiddinov (2015), afghanistan.ru (Panj only, opinion) | 11.04 of 31.2 km³ (35.4%) | Y | P | Y | P | P | N | P | 4.0 |
+| SIC ICWC / CAREWIB (2011) & OECD (2020) | 13–20 km³ | – | – | – | – | P | N | – | 0.5 |
+| hydrosolutions GmbH (2023), web note | 14.9 km³ (~30% of drought 50.7 km³; ~21% normal) | – | – | – | – | N | N | – | 0 |
+| Ten further secondary or undocumented estimates (2005–2026; see note) | 7.9–30% | – | –/P | – | – | N/– | N | – | 0–0.5 |
 | **This study** | **26.77–32.34%** | **Y** | **Y** | **Y** | **Y** | **Y** | **Y** | **Y** | **7** |
 
 
-*Notes on individual cells.* Nathan Associates & Louis Berger International (1992), USAID: uncertainty: range only. Sokolov (2000), SIC ICWC: Panj split: 3.200 km³ given; basis not stated. Dukhovny & Sokolov (2003), SIC ICWC for UNESCO: uncertainty: 9.5–13.4 km³, 'different assessments'. Ahmad & Wasiq (2004), World Bank: method: compilation of three studies; data sources: Shultz; Master Plan 1967; Pyatigorsky 1978; ICWC; Panj split: by study; gauges: Kunduz and Kokcha gauged; Badakhshan unmeasured; uncertainty: range across studies; period: 1960s–1970s. Klemm & Shobair (2010), FAO and UNECE: data sources: 'various sources including MEW of Afghanistan'. UNEP, GRID-Arendal & Zoï (2011): data sources: 'depending on the source of data'; uncertainty: range of sources. Karim et al. (2024), CSIRO, funded by Australian DFAT: method: calibrated model; data sources: Afghan station data, 2008–2020; Panj split: by territory; gauges: one headwater gauge in Panj–Amu; code and data: data offered on request; no code; period: 2008–2020. This study: gauges: checked, except the ungauged Afghan bank of the Panj outside the Kokcha; data sources: named products and gauge sources; Panj split: proxy-based, 0.30–0.51; uncertainty: bootstrap 95% interval 25.89–32.89%; code and data: prepared; public on deposit.
+*Notes on individual cells.* Nathan Associates & Louis Berger International (1992), USAID: uncertainty: range only. Sokolov (2000), SIC ICWC: Panj split: 3.200 km³ given; basis not stated. Dukhovny & Sokolov (2003), SIC ICWC for UNESCO: uncertainty: 9.5–13.4 km³, 'different assessments'. Ahmad & Wasiq (2004), World Bank: method: compilation of three studies; data sources: Shultz; Master Plan 1967; Pyatigorsky 1978; ICWC; Panj split: by study; gauges: Kunduz and Kokcha gauged; Badakhshan unmeasured; uncertainty: range across studies; period: 1960s–1970s. Klemm & Shobair (2010), FAO and UNECE: data sources: 'various sources including MEW of Afghanistan'. UNEP, GRID-Arendal & Zoï (2011): data sources: 'depending on the source of data'; uncertainty: range of sources. Karim et al. (2024), CSIRO, funded by Australian DFAT: method: calibrated model; data sources: Afghan station data, 2008–2020; Panj split: by territory; gauges: one headwater gauge in Panj–Amu; code and data: data offered on request; no code; period: 2008–2020. Sirozhiddinov (2015): opinion article; Tajik tributary gauges + hydropower survey; Afghan Panj bank by difference (11.04 of 31.2 km³). SIC ICWC / CAREWIB (2011, 13.25–18 km³) and OECD (2020, 13–20 km³): compilations. hydrosolutions GmbH (2023): headline '~30%' is of a drought-reduced 50.7 km³ supply (~21% of a normal year). Ten further estimates scored in the companion archive: Micklin (2005), Nasyrov (2005), Pöyry/World Bank Rogun ESIA (2014), CAWater-Info policy brief, Rahmatzai (2021, abstract only), Ibragimova (2025), Zhupankhan et al. (2017), Mohseni (2024), Hussain (2026) and Taraky (2023, misattributed to Ahmad & Wasiq, 2004). This study: gauges: checked, except the ungauged Afghan bank of the Panj outside the Kokcha; data sources: named products and gauge sources; Panj split: proxy-based, 0.30–0.51; uncertainty: bootstrap 95% interval 25.89–32.89%; code and data: prepared; public on deposit.
 
 The companion study meets all seven tests at least in part, scoring 7 of 7. The next highest scores are 5, for Karim et al. (2024), and 4.5, for Ahmad and Wasiq (2004). The other earlier estimates score 0.5 or less. The companion study is therefore more transparent and more verifiable than the earlier published estimates, and more credible on these tests. Its figure can be checked by any reader, which makes it more reliable for decisions about Afghanistan's rightful share. This comparison judges how openly each estimate can be checked. It does not question the care or good faith of earlier authors, and it does not by itself prove the true share. As far as is known, from searches in December 2026, the companion study is the first published estimate of the Afghan share that states its treatment of the Panj, is checked against gauge records, and releases its code and data (Nezami, 2026).
 
@@ -159,9 +163,9 @@ That interval is short, and it is valuable. The canal exists, so the question of
 
 The statements already made by neighbouring governments are among the strongest foundations for negotiation, and they should be quoted exactly, with their limits stated.
 
-Shavkat Khamraev, Uzbekistan's Water Resources Minister (Kun.uz spells the name Hamrayev), spoke at a press conference on 19 November 2026 (Kun.uz, 2026). Kun.uz carries his words as a direct quotation: "The Qosh Tepa Canal is still under construction. Afghanistan also has the right to use water from the Amu Darya. We have agreed that arrangements on how much water it can take and other related matters will be formalized once construction is completed. The canal is not taking water yet" (Kun.uz, 2026). That is a translation by the outlet; I have not seen a transcript or an official text. UzDaily reports the same point in its own words ("Khamraev acknowledged Afghanistan's right to use Amu Darya water") and The Times of Central Asia says he acknowledged "Afghanistan's right to use the Amu Darya" (UzDaily, 2026; Jalolova, 2026). Both of these are the outlets' paraphrase.
+Shavkat Khamraev, Uzbekistan's Water Resources Minister (Kun.uz spells the name Hamrayev), spoke at a press conference on 19 November 2026 (Kun.uz, 2026). Kun.uz carries his words as a direct quotation: "The Qosh Tepa Canal is still under construction. Afghanistan also has the right to use water from the Amu Darya. We have agreed that arrangements on how much water it can take and other related matters will be formalised once construction is completed. The canal is not taking water yet" (Kun.uz, 2026). That is a translation by the outlet; I have not seen a transcript or an official text. UzDaily reports the same point in its own words ("Khamraev acknowledged Afghanistan's right to use Amu Darya water") and The Times of Central Asia says he acknowledged "Afghanistan's right to use the Amu Darya" (UzDaily, 2026; Jalolova, 2026). Both of these are the outlets' paraphrase.
 
-On volumes, Kun.uz reports that the minister relayed preliminary Afghan estimates of nearly 10 billion cubic metres in years of abundant water and around 6 billion in dry years, which "remain preliminary and have not been formalized", and that withdrawals in scarce years could become "a separate subject of negotiations" (Kun.uz, 2026). UzDaily writes: "Khamraev said these volumes were possible, but stressed that they would need to be agreed based on the river's actual flow" (UzDaily, 2026). The word "possible" is UzDaily's and appears in no other source I read (UzDaily, 2026). The Times of Central Asia has its own wording, saying he indicated that the proposed volumes "could be reasonable" and "stressed that withdrawals should be negotiated according to the volume of water in the river" (Jalolova, 2026). In March 2026 the same minister said that 2 billion cubic metres a year would not create critical problems for Uzbekistan and that 4 billion could pose serious risks to its agriculture (UzDaily, 2026; Jalolova, 2026). His March and November positions are not identical. He also said that the canal "will not take water before 2030" (Kun.uz, 2026), which is at odds with the National Development Corporation's expectation that water would be directed into the canal "in the near future" (UzDaily, 2026).
+On volumes, Kun.uz reports that the minister relayed preliminary Afghan estimates of nearly 10 billion cubic metres in years of abundant water and around 6 billion in dry years, which "remain preliminary and have not been formalised", and that withdrawals in scarce years could become "a separate subject of negotiations" (Kun.uz, 2026). UzDaily writes: "Khamraev said these volumes were possible, but stressed that they would need to be agreed based on the river's actual flow" (UzDaily, 2026). The word "possible" is UzDaily's and appears in no other source I read (UzDaily, 2026). The Times of Central Asia has its own wording, saying he indicated that the proposed volumes "could be reasonable" and "stressed that withdrawals should be negotiated according to the volume of water in the river" (Jalolova, 2026). In March 2026 the same minister said that 2 billion cubic metres a year would not create critical problems for Uzbekistan and that 4 billion could pose serious risks to its agriculture (UzDaily, 2026; Jalolova, 2026). His March and November positions are not identical. He also said that the canal "will not take water before 2030" (Kun.uz, 2026), which is at odds with the National Development Corporation's expectation that water would be directed into the canal "in the near future" (UzDaily, 2026).
 
 The President of Uzbekistan, Shavkat Mirziyoyev, spoke on 8 October 2026 at the eighth Consultative Meeting of the Heads of State of Central Asia and Azerbaijan at Awaza in Turkmenistan (Gazeta.uz, 2026). He said that "we need to have a more accurate understanding of how much water we have and how it is being used", called for "modern digital monitoring systems" and said that dialogue with Afghanistan on water use "should be continuous and substantive, with due consideration given to the interests of all countries in the region" (Gazeta.uz, 2026). Afghanistan International reported the same remarks as a call for "continuous, structured talks" (Afghanistan International, 2026b). He added that Uzbekistan would chair the Aral Sea Fund in 2027 and intended "to make the fund's work more effective" (Gazeta.uz, 2026).
 
@@ -287,93 +291,97 @@ Afghanistan generates between a quarter and a third of the water formed above Ke
 
 ## References
 
-Afghanistan & Iran. (1973). *Helmand River water treaty* (Kabul, 13 March 1973) and Protocol. https://internationalwaterlaw.org/documents/regionaldocs/1973_Helmand_River_Water_Treaty-Afghanistan-Iran.pdf
+Afghanistan & Iran. (1973). *Helmand River water treaty* (Kabul, 13 March 1973) and Protocol. Retrieved 30 December 2026, from https://internationalwaterlaw.org/documents/regionaldocs/1973_Helmand_River_Water_Treaty-Afghanistan-Iran.pdf
 
-Afghanistan International. (2026a, 1 October). *Taliban asks Tajikistan to export more electricity to Afghanistan*. https://www.afintl.com/en/202610017613
+Afghanistan International. (2026a, 1 October). *Taliban asks Tajikistan to export more electricity to Afghanistan*. Retrieved 30 December 2026, from https://www.afintl.com/en/202610017613
 
-Afghanistan International. (2026b, 9 October). *Uzbek president calls for regular water talks with Taliban*. https://www.afintl.com/en/202610096434
+Afghanistan International. (2026b, 9 October). *Uzbek president calls for regular water talks with Taliban*. Retrieved 30 December 2026, from https://www.afintl.com/en/202610096434
 
 Ahmad, M., & Wasiq, M. (2004). *Water resource development in northern Afghanistan and its implications for Amu Darya basin* (World Bank Working Paper No. 36). World Bank. https://doi.org/10.1596/0-8213-5890-1
 
 Bernauer, T., & Siegfried, T. (2008). Compliance and performance in international water agreements: The case of the Naryn/Syr Darya basin. *Global Governance*, *14*(4), 479–501. https://doi.org/10.1163/19426720-01404006
 
-CREWS Initiative. (2026). *CREWS Afghanistan: Project status report, January–December 2025*. https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Afghanistan-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf
+CREWS Initiative. (2026). *CREWS Afghanistan: Project status report, January–December 2025*. Retrieved 30 December 2026, from https://crews-initiative.org/wp-content/uploads/2026/09/CREWS-Afghanistan-Project-Status-Report-Jan%E2%80%93Dec-2025.pdf
 
-Boyarov, E. (2024, 8 March). Turkmenistan calls Afghanistan to respect interests of its neighbours in use of transboundary rivers. *Daryo*. https://daryo.uz/en/2024/03/08/turkmenistan-calls-afghanistan-to-respect-interests-of-its-neighbours-in-use-of-transboundary-rivers/
+Boyarov, E. (2024, 8 March). Turkmenistan calls Afghanistan to respect interests of its neighbours in use of transboundary rivers. *Daryo*. Retrieved 30 December 2026, from https://daryo.uz/en/2024/03/08/turkmenistan-calls-afghanistan-to-respect-interests-of-its-neighbours-in-use-of-transboundary-rivers/
 
-Daryo. (2026a, 19 June). *Uzbekistan estimates Trans-Afghan railway cost at over $7bn*. https://daryo.uz/en/2026/06/19/uzbekistan-estimates-7bn-cost-for-trans-afghan-railway-corridor/
+Daryo. (2026a, 19 June). *Uzbekistan estimates Trans-Afghan railway cost at over $7bn*. Retrieved 30 December 2026, from https://daryo.uz/en/2026/06/19/uzbekistan-estimates-7bn-cost-for-trans-afghan-railway-corridor/
 
-Daryo. (2026b, 14 August). *Uzbekistan to prioritize domestic electricity demand over exports to Afghanistan*. https://daryo.uz/en/2026/08/14/uzbekistan-to-prioritize-domestic-electricity-demand-before-exports-to-afghanistan/
+Daryo. (2026b, 14 August). *Uzbekistan to prioritise domestic electricity demand over exports to Afghanistan*. Retrieved 30 December 2026, from https://daryo.uz/en/2026/08/14/uzbekistan-to-prioritise-domestic-electricity-demand-before-exports-to-afghanistan/
 
-Dukhovny, V., & Sokolov, V. (2003). *Lessons on cooperation building to manage water conflicts in the Aral Sea Basin* (Technical Documents in Hydrology, PC-CP Series No. 11; SC-2003/WS/44). UNESCO International Hydrological Programme. https://www.cawater-info.net/library/eng/pccp_asb_e.pdf
+Dukhovny, V., & Sokolov, V. (2003). *Lessons on cooperation building to manage water conflicts in the Aral Sea Basin* (Technical Documents in Hydrology, PC-CP Series No. 11; SC-2003/WS/44). UNESCO International Hydrological Programme. Retrieved 30 December 2026, from https://www.cawater-info.net/library/eng/pccp_asb_e.pdf
 
-Dukhovny, V. A. (Ed.). (2008). *Vodnye resursy Afganistana* [Water resources of Afghanistan]. SIC ICWC, CAREWIB. https://www.cawater-info.net/library/rus/carewib/water_resources_afghanistan.pdf
+Dukhovny, V. A. (Ed.). (2008). *Vodnye resursy Afganistana* [Water resources of Afghanistan]. SIC ICWC, CAREWIB. Retrieved 30 December 2026, from https://www.cawater-info.net/library/rus/carewib/water_resources_afghanistan.pdf
 
-Eurasianet. (2024, 2 April). *Unexplained spill fuels concern about Afghan canal project*. https://eurasianet.org/unexplained-spill-fuels-concern-about-afghan-canal-project
+Eurasianet. (2024, 2 April). *Unexplained spill fuels concern about Afghan canal project*. Retrieved 30 December 2026, from https://eurasianet.org/unexplained-spill-fuels-concern-about-afghan-canal-project
 
-European Commission. (2023). *Action document for the Team Europe Initiative on water, energy and climate change* (Annex II to Commission Implementing Decision C(2023)6126). https://ec.europa.eu/transparency/documents-register/api/files/C(2023)6126_2/de00000001060155
+European Commission. (2023). *Action document for the Team Europe Initiative on water, energy and climate change* (Annex II to Commission Implementing Decision C(2023)6126). Retrieved 30 December 2026, from https://ec.europa.eu/transparency/documents-register/api/files/C(2023)6126_2/de00000001060155
 
-Faizee, M. H., Faqiryar, J. N., Mohamed, Y., & Sehring, J. (2026). *The Qosh Tepa Canal: Implications for Amu Darya hydrology and regional hydropolitics*. Water, Peace and Security. https://www.cawater-info.net/afghanistan/pdf/faizee-et-al.pdf
+Faizee, M. H., Faqiryar, J. N., Mohamed, Y., & Sehring, J. (2026). *The Qosh Tepa Canal: Implications for Amu Darya hydrology and regional hydropolitics*. Water, Peace and Security. Retrieved 30 December 2026, from https://www.cawater-info.net/afghanistan/pdf/faizee-et-al.pdf
 
-Food and Agriculture Organization of the United Nations. (2012). *Irrigation in Central Asia in figures: AQUASTAT survey 2012* (Aral Sea transboundary river basin overview). FAO. https://openknowledge.fao.org/server/api/core/bitstreams/8531eff7-f8d7-46ce-a644-168ea15ab5a5/content
+Food and Agriculture Organization of the United Nations. (2012). *Irrigation in Central Asia in figures: AQUASTAT survey 2012* (Aral Sea transboundary river basin overview). FAO. Retrieved 30 December 2026, from https://openknowledge.fao.org/server/api/core/bitstreams/8531eff7-f8d7-46ce-a644-168ea15ab5a5/content
 
 Gari, Y., Block, P., Steenhuis, T. S., Mekonnen, M., Assefa, G., Ephrem, A. K., Bayissa, Y., & Tilahun, S. A. (2023). Developing an approach for equitable and reasonable utilization of international rivers: The Nile River. *Water*, *15*(24), Article 4312. https://doi.org/10.3390/w15244312
 
-Gazeta.uz. (2026, 11 October). *Water scarcity becomes increasingly serious constraint on Central Asia's development — president of Uzbekistan*. https://www.gazeta.uz/en/2026/10/11/water/
+Gazeta.uz. (2026, 11 October). *Water scarcity becomes increasingly serious constraint on Central Asia's development — president of Uzbekistan*. Retrieved 30 December 2026, from https://www.gazeta.uz/en/2026/10/11/water/
 
-Global Environment Facility. (n.d.). *Institutionalising transboundary water management between Tajikistan and Afghanistan for the Panj River Sub Basin* (GEF Project ID 10714). https://www.thegef.org/projects-operations/projects/10714
+Global Environment Facility. (n.d.). *Institutionalising transboundary water management between Tajikistan and Afghanistan for the Panj River Sub Basin* (GEF Project ID 10714). Retrieved 30 December 2026, from https://www.thegef.org/projects-operations/projects/10714
 
-Government of British Columbia. (n.d.). *Columbia River Treaty: FAQ*. https://engage.gov.bc.ca/columbiarivertreaty/faq/
+Government of British Columbia. (n.d.). *Columbia River Treaty: FAQ*. Retrieved 30 December 2026, from https://engage.gov.bc.ca/columbiarivertreaty/faq/
 
-Green Climate Fund. (2020). *FP129: Afghanistan Rural Energy Market Transformation Initiative*. https://www.greenclimate.fund/portfolio/projects/fp129
+Green Climate Fund. (2020). *FP129: Afghanistan Rural Energy Market Transformation Initiative*. Retrieved 30 December 2026, from https://www.greenclimate.fund/portfolio/projects/fp129
 
-Horsman, S. (2008). Afghanistan and transboundary water management on the Amu Darya: A political history. In *Central Asian waters* (Water & Development Publications). Helsinki University of Technology. https://www.cawater-info.net/afghanistan/pdf/horsman.pdf
+Horsman, S. (2008). Afghanistan and transboundary water management on the Amu Darya: A political history. In *Central Asian waters* (Water & Development Publications). Helsinki University of Technology. Retrieved 30 December 2026, from https://www.cawater-info.net/afghanistan/pdf/horsman.pdf
 
-İLKHA. (2026, 27 November). *Turkmenistan nears completion of TAPI gas pipeline to Herat, supplies expected in 2027*. https://www.ilkha.com/english/world/turkmenistan-nears-completion-of-tapi-gas-pipeline-to-herat-supplies-expected-in-2027-578536
+İLKHA. (2026, 27 November). *Turkmenistan nears completion of TAPI gas pipeline to Herat, supplies expected in 2027*. Retrieved 30 December 2026, from https://www.ilkha.com/english/world/turkmenistan-nears-completion-of-tapi-gas-pipeline-to-herat-supplies-expected-in-2027-578536
 
-Integrated Food Security Phase Classification. (2025). *Afghanistan: Acute food insecurity analysis, September 2025 – September 2026*. https://fscluster.org/sites/default/files/2025-12/IPC_Afghanistan_Acute_Food_Insecurity_Sept2025_Sept2026_Report.pdf
+hydrosolutions GmbH. (2023, 27 July). *Tipping the scales: The future of the Amu Darya River amidst agricultural ambitions*. Retrieved 30 December 2026, from https://www.hydrosolutions.ch/projects/tipping-the-scales-the-future-of-the-amu-darya-river-amidst-agricultural-ambitions
 
-International Fund for Saving the Aral Sea. (2012). *Aral Sea Basin Programme 3: Summary list of project proposals*. https://www.cawater-info.net/library/eng/asbp3_e.pdf
+Integrated Food Security Phase Classification. (2025). *Afghanistan: Acute food insecurity analysis, September 2025 – September 2026*. Retrieved 30 December 2026, from https://fscluster.org/sites/default/files/2025-12/IPC_Afghanistan_Acute_Food_Insecurity_Sept2025_Sept2026_Report.pdf
 
-International Fund for Saving the Aral Sea. (2023, 15 September). *Dushanbe Statement of the Heads of Founding States of the International Fund for Saving the Aral Sea*. https://cawater-info.net/library/eng/ifas-meeting-2023_e.pdf
+International Fund for Saving the Aral Sea. (2012). *Aral Sea Basin Programme 3: Summary list of project proposals*. Retrieved 30 December 2026, from https://www.cawater-info.net/library/eng/asbp3_e.pdf
 
-International Law Association. (1966). *The Helsinki Rules on the uses of the waters of international rivers*. https://www.internationalwaterlaw.org/documents/intldocs/ILA/ILA-HelsinkiRules1966-as_amended.pdf
+International Fund for Saving the Aral Sea. (2023, 15 September). *Dushanbe Statement of the Heads of Founding States of the International Fund for Saving the Aral Sea*. Retrieved 30 December 2026, from https://cawater-info.net/library/eng/ifas-meeting-2023_e.pdf
 
-Ismailov, V. (2025, 16 May). Afghanistan's Qosh-Tepa Canal could impact Kazakhstan's water security. *The Times of Central Asia*. https://timesca.com/afghanistans-qosh-tepa-canal-could-impact-kazakhstans-water-security/
+International Law Association. (1966). *The Helsinki Rules on the uses of the waters of international rivers*. Retrieved 30 December 2026, from https://www.internationalwaterlaw.org/documents/intldocs/ILA/ILA-HelsinkiRules1966-as_amended.pdf
 
-Jalolova, S. (2026, 26 November). Taliban say second-phase excavation on Qosh Tepa Canal is 99% complete. *The Times of Central Asia*. https://timesca.com/taliban-say-second-phase-excavation-on-qosh-tepa-canal-is-99-complete/
+Ismailov, V. (2025, 16 May). Afghanistan's Qosh-Tepa Canal could impact Kazakhstan's water security. *The Times of Central Asia*. Retrieved 30 December 2026, from https://timesca.com/afghanistans-qosh-tepa-canal-could-impact-kazakhstans-water-security/
+
+Jalolova, S. (2026, 26 November). Taliban say second-phase excavation on Qosh Tepa Canal is 99% complete. *The Times of Central Asia*. Retrieved 30 December 2026, from https://timesca.com/taliban-say-second-phase-excavation-on-qosh-tepa-canal-is-99-complete/
 
 Karim, F., Penton, D., Aryal, S., Wahid, S. M., Chen, Y., Taylor, P., & Cuddy, S. (2024). Large scale water yield assessment for sparsely monitored river basins: A case study for Afghanistan. *PLOS Water*, *3*(4), Article e0000165. https://doi.org/10.1371/journal.pwat.0000165
 
-Klemm, W., & Shobair, S. S. (2010). *The Afghan part of Amu Darya Basin: Impact of irrigation in northern Afghanistan on water use in the Amu Darya Basin*. FAO Investment Centre / UNECE-SPECA. https://www.cawater-info.net/afghanistan/pdf/klemm-shobair.pdf
+Klemm, W., & Shobair, S. S. (2010). *The Afghan part of Amu Darya Basin: Impact of irrigation in northern Afghanistan on water use in the Amu Darya Basin*. FAO Investment Centre / UNECE-SPECA. Retrieved 30 December 2026, from https://www.cawater-info.net/afghanistan/pdf/klemm-shobair.pdf
 
-Kuchins, A. C., Aidarkhanova, E., Sadid, N., & Barakzai, Z. (2024). *Afghanistan's Qoshtepa Canal and water security in Central Asia*. Center for the National Interest. https://cftni.org/wp-content/uploads/2024/11/2024-11-26-CFTNI-Afghanistans-qoshtepa-canal-and-water-security-in-central-asia.pdf
+Kuchins, A. C., Aidarkhanova, E., Sadid, N., & Barakzai, Z. (2024). *Afghanistan's Qoshtepa Canal and water security in Central Asia*. Center for the National Interest. Retrieved 30 December 2026, from https://cftni.org/wp-content/uploads/2024/11/2024-11-26-CFTNI-Afghanistans-qoshtepa-canal-and-water-security-in-central-asia.pdf
 
-Kun.uz. (2026, 20 November). *Uzbekistan and Afghanistan to negotiate water-sharing terms after Qosh Tepa Canal is completed*. https://kun.uz/en/news/2026/11/20/uzbekistan-and-afghanistan-to-negotiate-water-sharing-terms-after-qosh-tepa-canal-is-completed-61541
+Kun.uz. (2026, 20 November). *Uzbekistan and Afghanistan to negotiate water-sharing terms after Qosh Tepa Canal is completed*. Retrieved 30 December 2026, from https://kun.uz/en/news/2026/11/20/uzbekistan-and-afghanistan-to-negotiate-water-sharing-terms-after-qosh-tepa-canal-is-completed-61541
 
-Mekong River Commission. (2020, 22 October). *China to provide the Mekong River Commission with year-round water data*. PreventionWeb. https://www.preventionweb.net/news/china-provide-mekong-river-commission-year-round-water-data
+Mekong River Commission. (2020, 22 October). *China to provide the Mekong River Commission with year-round water data*. PreventionWeb. Retrieved 30 December 2026, from https://www.preventionweb.net/news/china-provide-mekong-river-commission-year-round-water-data
 
 Nathan Associates, & Louis Berger International. (1992). *Afghanistan water constraints overview analysis: Final report*. https://doi.org/10.2458/azu_acku_pamphlet_hd1698_a3_a34_1992
 
-National Environmental Protection Agency of Afghanistan. (2025, 9 November). *Statement regarding COP30*. https://www.nepa.gov.af/show/5000
+National Environmental Protection Agency of Afghanistan. (2025, 9 November). *Statement regarding COP30*. Retrieved 30 December 2026, from https://www.nepa.gov.af/show/5000
 
 Nezami, S. (2026). *Reassessing Afghanistan's share of Amu Darya flow formation: Evidence from reanalysis, historical gauges and satellite monitoring* [Manuscript in preparation; preprint forthcoming].
 
 Nezami, S. (2026b). *AMU-2026 project reports: Efficiency and downstream review; Qosh Tepa satellite watch* [Project reports]. GitHub repository (private) and archive. [Zenodo DOI to be inserted upon deposit — placeholder]
 
-Pannier, B. (2026, 2 December). Can Taliban peacefully share Amu Darya river with Central Asia? Moment of truth is nearly upon us. *bne IntelliNews*. https://www.intellinews.com/pannier-can-taliban-peacefully-share-amu-darya-river-with-central-asia-moment-of-truth-is-nearly-upon-us-490100/
+OECD. (2020). *Overview of the use and management of water resources in Central Asia*. OECD Publishing / SIC ICWC. Retrieved 30 December 2026, from https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/09/overview-of-the-use-and-management-of-water-resources-in-central-asia_34c8309a/c96d4955-en.pdf
 
-President of the Republic of Uzbekistan. (2023, 15 September). *Address by the President of the Republic of Uzbekistan Shavkat Mirziyoyev at a meeting of the Council of Heads of the Founder States of the International Fund for Saving the Aral Sea*. https://president.uz/en/lists/view/6662
+Pannier, B. (2026, 2 December). Can Taliban peacefully share Amu Darya river with Central Asia? Moment of truth is nearly upon us. *bne IntelliNews*. Retrieved 30 December 2026, from https://www.intellinews.com/pannier-can-taliban-peacefully-share-amu-darya-river-with-central-asia-moment-of-truth-is-nearly-upon-us-490100/
 
-Rakhimov, S., & Kamolidinov, A. (2014). From the Aral to Rogun: The water situation in the Amu Darya basin today. *Central Asia and the Caucasus*, *15*(1), 159–177. https://www.ca-c.org/index.php/cac/article/download/1653/1480/2976
+President of the Republic of Uzbekistan. (2023, 15 September). *Address by the President of the Republic of Uzbekistan Shavkat Mirziyoyev at a meeting of the Council of Heads of the Founder States of the International Fund for Saving the Aral Sea*. Retrieved 30 December 2026, from https://president.uz/en/lists/view/6662
 
-Reuters. (2025, 3 July). *Russia becomes first country to recognise Taliban government of Afghanistan*. https://www.reuters.com/world/asia-pacific/russia-becomes-first-country-recognise-taliban-government-afghanistan-2025-07-03/
+Rakhimov, S., & Kamolidinov, A. (2014). From the Aral to Rogun: The water situation in the Amu Darya basin today. *Central Asia and the Caucasus*, *15*(1), 159–177. Retrieved 30 December 2026, from https://www.ca-c.org/index.php/cac/article/download/1653/1480/2976
 
-Protocol between the Union of Soviet Socialist Republics and Afghanistan on the joint execution of works for the integrated utilization of the water resources in the frontier section of the Amudarya river, Union of Soviet Socialist Republics–Afghanistan, 25 June 1958. FAOLEX Database, LEX-FAOC054537. https://faolex.fao.org/docs/pdf/bi-54537E.pdf
+Reuters. (2025, 3 July). *Russia becomes first country to recognise Taliban government of Afghanistan*. Retrieved 30 December 2026, from https://www.reuters.com/world/asia-pacific/russia-becomes-first-country-recognise-taliban-government-afghanistan-2025-07-03/
 
-Rivers.Help. (2026a, 28 March). *Uzbekistan and Afghanistan advance water cooperation on Qosh Tepa canal*. https://rivershelp.org/n/2460
+Protocol between the Union of Soviet Socialist Republics and Afghanistan on the joint execution of works for the integrated utilization of the water resources in the frontier section of the Amudarya river, Union of Soviet Socialist Republics–Afghanistan, 25 June 1958. FAOLEX Database, LEX-FAOC054537. Retrieved 30 December 2026, from https://faolex.fao.org/docs/pdf/bi-54537E.pdf
 
-Rivers.Help. (2026b, 1 December). *Afghanistan completes 99% of excavation on Qosh Tepa canal second phase*. https://rivershelp.org/n/3242
+Rivers.Help. (2026a, 28 March). *Uzbekistan and Afghanistan advance water cooperation on Qosh Tepa canal*. Retrieved 30 December 2026, from https://rivershelp.org/n/2460
+
+Rivers.Help. (2026b, 1 December). *Afghanistan completes 99% of excavation on Qosh Tepa canal second phase*. Retrieved 30 December 2026, from https://rivershelp.org/n/3242
 
 Ruziev, I. B. (2026, January). *Role of environmental flow for preservation of the Amu Darya and Syr Darya ecosystems* (SIC ICWC Policy Brief No. 13). Scientific-Information Center of the Interstate Commission for Water Coordination.
 
@@ -381,38 +389,40 @@ Sadoff, C. W., & Grey, D. (2002). Beyond the river: The benefits of cooperation 
 
 Schiavina, M., Freire, S., & MacManus, K. (2023). *GHS-POP R2023A – GHS population grid multitemporal (1975–2030)* [Data set]. European Commission, Joint Research Centre. https://doi.org/10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE
 
+Sirozhiddinov, K. (2015, 24 August). Pogranichnaya reka Pyandzh: Vklad Afganistana i Tadzhikistana v obrazovanie rechnogo stoka [The border river Panj: The contribution of Afghanistan and Tajikistan to river flow formation]. *afghanistan.ru* (republished by Polpred). Retrieved 30 December 2026, from https://polpred.com/?ns=1&ns_id=1469524
+
 Sokolov, V. I. (2000). Opredelenie granits vodosbornykh basseinov transgranichnykh, mestnykh i smeshannogo tipa poverkhnostnykh vodnykh resursov v basseine Aral'skogo morya i ikh kolichestvennaya otsenka [Delineation of the boundaries of transboundary, local and mixed-type surface water catchments in the Aral Sea basin and their quantitative assessment]. In *Razrabotka osnovnykh komponentov politiki MKVK* (Collected papers of SIC ICWC, Issue 2). SIC ICWC. [Cited from CAWater-Info; original not seen]
 
-Sorokin, A. G. (2016). *PEER research report 2.1: ASBmm adjustment* [Report]. Scientific Information Center of the Interstate Commission for Water Coordination. https://cawater-info.net/projects/peer-amudarya/pdf/report_2-1-1_en.pdf
+Sorokin, A. G. (2016). *PEER research report 2.1: ASBmm adjustment* [Report]. Scientific Information Center of the Interstate Commission for Water Coordination. Retrieved 30 December 2026, from https://cawater-info.net/projects/peer-amudarya/pdf/report_2-1-1_en.pdf
 
-South Africa & Lesotho. (1986). *Treaty on the Lesotho Highlands Water Project* (Maseru, 24 October 1986). https://gis.nacse.org/tfdd/tfdddocs/453ENG.pdf
+South Africa & Lesotho. (1986). *Treaty on the Lesotho Highlands Water Project* (Maseru, 24 October 1986). Retrieved 30 December 2026, from https://gis.nacse.org/tfdd/tfdddocs/453ENG.pdf
 
-Tashkent Times. (2026, 26 November). *Afghanistan says Qosh Tepa Canal will start taking water soon*. https://www.tashkenttimes.uz/national/19809-afghanistan-says-qosh-tepa-canal-will-start-taking-water-soon
+Tashkent Times. (2026, 26 November). *Afghanistan says Qosh Tepa Canal will start taking water soon*. Retrieved 30 December 2026, from https://www.tashkenttimes.uz/national/19809-afghanistan-says-qosh-tepa-canal-will-start-taking-water-soon
 
-Tokoeva, N. (2025, 9 April). *U KR ne vozniknet problem iz-za stroitel'stva kanala Afganistanom — Minenergo* [Kyrgyzstan will not have problems due to Afghanistan's canal construction — Ministry of Energy]. 24.kg. https://24.kg/ekonomika/325365_ukrnevozniknet_problem_iz-za_stroitelstva_kanala_afganistanom_minenergo/
+Tokoeva, N. (2025, 9 April). *U KR ne vozniknet problem iz-za stroitel'stva kanala Afganistanom — Minenergo* [Kyrgyzstan will not have problems due to Afghanistan's canal construction — Ministry of Energy]. 24.kg. Retrieved 30 December 2026, from https://24.kg/ekonomika/325365_ukrnevozniknet_problem_iz-za_stroitelstva_kanala_afganistanom_minenergo/
 
-UNECE. (2014). *Report of the fourth bilateral meeting on hydrology and environment cooperation between Afghanistan and Tajikistan*. https://unece.org/DAM/env/documents/2014/WAT/11Nov_24-25_Dushanbe/AF-TJ-Dushanbe-meeting-report-eng-nov2014-with-annexes.pdf
+UNECE. (2014). *Report of the fourth bilateral meeting on hydrology and environment cooperation between Afghanistan and Tajikistan*. Retrieved 30 December 2026, from https://unece.org/DAM/env/documents/2014/WAT/11Nov_24-25_Dushanbe/AF-TJ-Dushanbe-meeting-report-eng-nov2014-with-annexes.pdf
 
-United Nations Environment Programme, GRID-Arendal, & Zoï Environment Network. (2011). *Environment and security in the Amu Darya basin*. ENVSEC. https://zoinet.org/wp-content/uploads/2018/02/AmuDarya-EN-Web.pdf
+United Nations Environment Programme, GRID-Arendal, & Zoï Environment Network. (2011). *Environment and security in the Amu Darya basin*. ENVSEC. Retrieved 30 December 2026, from https://zoinet.org/wp-content/uploads/2018/02/AmuDarya-EN-Web.pdf
 
-United Nations. (1997). *Convention on the Law of the Non-navigational Uses of International Watercourses*. https://legal.un.org/ilc/texts/instruments/english/conventions/8_3_1997.pdf
+United Nations. (1997). *Convention on the Law of the Non-navigational Uses of International Watercourses*. Retrieved 30 December 2026, from https://legal.un.org/ilc/texts/instruments/english/conventions/8_3_1997.pdf
 
-United Nations Treaty Collection. (2026a). *Convention on the Law of the Non-navigational Uses of International Watercourses: Status as at 6 December 2026* (XXVII-12). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-12&chapter=27&clang=_en
+United Nations Treaty Collection. (2026a). *Convention on the Law of the Non-navigational Uses of International Watercourses: Status as at 6 December 2026* (XXVII-12). Retrieved 30 December 2026, from https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-12&chapter=27&clang=_en
 
-United Nations Treaty Collection. (2026b). *Convention on the Protection and Use of Transboundary Watercourses and International Lakes: Status as at 6 December 2026* (XXVII-5). https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-5&chapter=27&clang=_en
+United Nations Treaty Collection. (2026b). *Convention on the Protection and Use of Transboundary Watercourses and International Lakes: Status as at 6 December 2026* (XXVII-5). Retrieved 30 December 2026, from https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-5&chapter=27&clang=_en
 
-U.S. Department of the Treasury. (2022, 25 February). *U.S. Treasury issues general license to facilitate economic activity in Afghanistan*. https://home.treasury.gov/news/press-releases/jy0609
+U.S. Department of the Treasury. (2022, 25 February). *U.S. Treasury issues general license to facilitate economic activity in Afghanistan*. Retrieved 30 December 2026, from https://home.treasury.gov/news/press-releases/jy0609
 
-UzA. (2025, 12 April). *Water diplomacy in Central Asia: A path to trust and cooperation*. https://www.uza.uz/en/posts/water-diplomacy-in-central-asia-a-path-to-trust-and-cooperation_708831
+UzA. (2025, 12 April). *Water diplomacy in Central Asia: A path to trust and cooperation*. Retrieved 30 December 2026, from https://www.uza.uz/en/posts/water-diplomacy-in-central-asia-a-path-to-trust-and-cooperation_708831
 
-UzDaily. (2026, 26 November). *Afghanistan prepares to divert Amu Darya water into Qosh Tepa*. https://www.uzdaily.uz/en/afghanistan-prepares-to-divert-amu-darya-water-into-qosh-tepa/
+UzDaily. (2026, 26 November). *Afghanistan prepares to divert Amu Darya water into Qosh Tepa*. Retrieved 30 December 2026, from https://www.uzdaily.uz/en/afghanistan-prepares-to-divert-amu-darya-water-into-qosh-tepa/
 
-Vinokurov, E. (Ed.), Ahunbaev, A., Chuyev, S., Adakhayev, A., & Sarsembekov, T. (2023). *Efficient irrigation and water conservation in Central Asia* (Reports and Working Papers 23/4). Eurasian Development Bank. https://vinokurov.info/wp-content/uploads/2023/11/EDB_2023_Report-4_Irrigation_eng_compressed.pdf
+Vinokurov, E. (Ed.), Ahunbaev, A., Chuyev, S., Adakhayev, A., & Sarsembekov, T. (2023). *Efficient irrigation and water conservation in Central Asia* (Reports and Working Papers 23/4). Eurasian Development Bank. Retrieved 30 December 2026, from https://vinokurov.info/wp-content/uploads/2023/11/EDB_2023_Report-4_Irrigation_eng_compressed.pdf
 
-World Bank. (1960, 19 September). *Press release No. 650: Indus Water Treaty signed*. https://documents1.worldbank.org/curated/en/127721589378651773/pdf/Announcement-of-Indus-Water-Treaty-Signed-on-September-19-1960.pdf
+World Bank. (1960, 19 September). *Press release No. 650: Indus Water Treaty signed*. Retrieved 30 December 2026, from https://documents1.worldbank.org/curated/en/127721589378651773/pdf/Announcement-of-Indus-Water-Treaty-Signed-on-September-19-1960.pdf
 
-World Bank. (2025). *National Irrigation and Energy Efficiency Improvement Project (P504600): Project appraisal document*. World Bank. https://documents1.worldbank.org/curated/en/099060525122526305/pdf/P504600-f827ba13-ec11-4be9-b044-043c1941279b.pdf
+World Bank. (2025). *National Irrigation and Energy Efficiency Improvement Project (P504600): Project appraisal document*. World Bank. Retrieved 30 December 2026, from https://documents1.worldbank.org/curated/en/099042825213520583/pdf/BOSIB-8068c24d-2c9c-4d0d-9622-98d13b511cb2.pdf
 
-World Bank. (2026a, 15 January). *Updated Q&A on CASA-1000 resumption in Afghanistan*. https://www.worldbank.org/en/brief/2026/01/15/updated-q-a-on-casa-1000-resumption-in-afghanistan
+World Bank. (2026a, 15 January). *Updated Q&A on CASA-1000 resumption in Afghanistan*. Retrieved 30 December 2026, from https://www.worldbank.org/en/brief/2026/01/15/updated-q-a-on-casa-1000-resumption-in-afghanistan
 
-World Bank. (2026b). *World Development Indicators* (SN.ITK.DEFC.ZS) [Data set]. https://api.worldbank.org/v2/
+World Bank. (2026b). *World Development Indicators* (SN.ITK.DEFC.ZS) [Data set]. Retrieved 30 December 2026, from https://databank.worldbank.org/source/world-development-indicators
