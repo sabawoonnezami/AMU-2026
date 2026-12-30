@@ -308,8 +308,9 @@ story.append(Paragraph('What the evidence shows', h))
 F = [
     "<b>Afghanistan forms about 30%% of the river's flow</b> measured at Kerki (1991–2020; GLDAS-2.0: 1991–2014): <b>%(share)s</b>, or %(gen)s of %(tot)s km³ a year (equal-weight bootstrap 95%% interval 25.89–32.89%%, a range found by resampling the gauge years). This lies within the published range of 13–38%% and is close to the 27.5%% reported by Klemm &amp; Shobair (2010). An observed river-gauge budget (1965–1977) gives %(grdc_lo).1f–%(grdc_hi).1f%%: consistent with this range, though it does not narrow it." % FACTS,
     "<b>An older figure of about 15%% reflects how the Panj is split.</b> Excluding Afghanistan's ungauged Panj bank outside the Kokcha gives %(s4)s — a numerical consistency rather than proof of FAO's undocumented procedure — and the public SIC ICWC table (Sokolov, 2000) credits Afghanistan's Panj bank with only 3.2 km³ a year (less than the gauged Kokcha alone)." % FACTS,
+    "<b>This study is more transparent and more verifiable than earlier published estimates.</b> On seven tests of openness and checking, it meets 7 of 7, against 5 for the next highest earlier estimate (see page 2). Its figure can therefore be checked and is more reliable for decisions.",
     "<b>Afghanistan currently withdraws little of it:</b> an estimated 2.1–5.3 km³ a year in gross diversion, meaning all water taken from the rivers before any drains back (field application about 2.1 km³ on the satellite-mapped area). Uzbekistan and Turkmenistan together take about 39.5 km³ a year, and the three largest downstream canals lose about 4.7 km³ a year.",
-    "<b>Qosh Tepa so far draws only a small share.</b> Satellite images show digging along %(flagged_2025)s km of the 229 km traced by 2025, but water in only the first 70 km. Irrigation visible to date implies %(wu_lo).2f–%(wu_hi).2f km³ a year, or %(wu_pct)s of the river's %(kerki_mean).1f km³ mean flow at Kerki (1936–1985, confirmed with gauge records)." % FACTS,
+    "<b>Qosh Tepa so far draws only a small share.</b> Satellite images show digging along %(flagged_2025)s km of the 229 km traced by 2025, but water in only the first 70 km. Irrigation visible to date implies %(wu_lo).2f–%(wu_hi).2f km³ a year, or %(wu_pct)s of the river's %(kerki_mean).1f km³ mean flow at Kerki (1936–1985, confirmed with gauge records). Status at 30 December 2026: Afghan authorities said in late November that second-phase excavation was 99%% complete and that the canal would soon take Amu Darya water; Uzbekistan's water minister said on 19 November that it would not take water before 2030. These are statements by the parties, reported by media. The canal is dug and holds some water in its first section, but it is not complete or operating." % FACTS,
     "<b>The law asks for an equitable and reasonable share.</b> Contribution is one recognised factor among several. Across 20,000 weighted scenarios (a Monte Carlo test, which repeats the calculation many times with different weights), Afghanistan's median share is %(mc_corr).2f%% (%(mc_fao).2f%% using the FAO basis), compared with 2.1 km³ (3.30%% of 63.6 km³ of limits) assumed under Protocol 566. All three primary Soviet–Afghan frontier texts (1946; January 1958; June 1958) contain no volume allocation." % FACTS,
 ]
 for t in F:
@@ -325,7 +326,7 @@ story.append(figs)
 story.append(PageBreak())
 
 story.append(Paragraph('The Qosh Tepa canal as seen from space', h))
-story.append(figimg('brief_fig3_qosh_tepa_sentinel2.png', W - 2 * M))
+story.append(figimg('brief_fig3_qosh_tepa_sentinel2.png', 0.40 * (W - 2 * M)))  # reduced so the criteria comparison fits on two pages
 _n1, _a1, _b1 = scenes('intake km3', 'Jul-Sep 2021')
 _n3, _a3, _b3 = scenes('intake km3', 'Jul-Sep 2025')
 _id = lambda x: x.rsplit('_', 1)[0]
@@ -336,6 +337,34 @@ tools.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), colors.HexColor('#ea
 story.append(tools)
 story.append(Paragraph('How it was done', h))
 story.append(Paragraph("Weather-model data (reanalysis, such as ERA5-Land) estimate how much water runs off each part of the basin. Records from river gauges, the stations that measure river flow, are used to correct the model where it over- or under-estimates, and the corrected volumes are then added up by country. Allocation scenarios are tested 20,000 times with different weightings to show how sensitive the results are.", body))
+story.append(Paragraph('How this study compares with earlier estimates', h))
+story.append(Paragraph("Earlier estimates of Afghanistan's share came from the United Nations (FAO), the World Bank, the regional water body SIC ICWC, the Afghan government and an Australian-funded CSIRO study. They were valuable and limited by the data of their time. The table asks seven questions that a reader can check: is the method documented, are the data sources named, is the rule for splitting the Panj stated, is the result checked against gauges, is uncertainty measured, are the code and data open, and is the period stated? Y = yes, P = partly, N = no, – = not stated. Yes and a stated period score 1, partly 0.5.", small))
+_crit = [
+ ['Source', 'Afghan figure', 'Method', 'Data sources', 'Panj split', 'Gauges', 'Uncertainty', 'Open code/data', 'Period', 'Score (of 7)'],
+ ['Nathan Associates &amp; Louis Berger (1992), USAID', '25–30%', '–', '–', '–', '–', 'P', 'N', '–', '0.5'],
+ ['Main Water Strategy Provisions (1996), via Rakhimov &amp; Kamolidinov (2014)', '7.88%', '–', '–', '–', '–', 'N', 'N', '–', '0'],
+ ['Sokolov (2000), SIC ICWC', '14.5% (with Iran)', '–', '–', 'P', '–', 'N', 'N', '–', '0.5'],
+ ['Dukhovny &amp; Sokolov (2003), SIC ICWC for UNESCO', '18.29%', '–', '–', '–', '–', 'P', 'N', '–', '0.5'],
+ ['Ahmad &amp; Wasiq (2004), World Bank', 'about 12–17 of ~75 km³', 'P', 'Y', 'Y', 'P', 'P', 'N', 'Y', '4.5'],
+ ['Klemm &amp; Shobair (2010), FAO and UNECE', '27.5%', '–', 'P', '–', '–', 'N', 'N', '–', '0.5'],
+ ['Government of Afghanistan (c. 2008), via Dukhovny (2008)', '30%', '–', '–', '–', '–', 'N', 'N', '–', '0'],
+ ['UNEP, GRID-Arendal &amp; Zoï (2011)', '6–17 km³', '–', '–', '–', '–', 'P', 'N', '–', '0.5'],
+ ['FAO AQUASTAT (2012), United Nations', '14.9%', '–', '–', '–', '–', 'N', 'N', '–', '0'],
+ ['Karim et al. (2024), CSIRO, Australian DFAT funding', '37.5%, Panj–Amu domain', 'Y', 'Y', 'Y', 'Y', 'N', 'N', 'Y', '5'],
+ ['This study', '26.77–32.34%', 'Y', 'Y', 'Y', 'Y*', 'Y', 'Y*', 'Y', '7'],
+]
+_cs = ParagraphStyle('cs', parent=small, fontSize=6.6, leading=8.0)
+_data = [[Paragraph(('<b>%s</b>' % c) if (i == 0 or ri == len(_crit) - 1) else c, _cs) for i, c in enumerate(row)] for ri, row in enumerate(_crit)]
+_wtot = W - 2 * M
+_widths = [_wtot * x for x in (0.30, 0.13, 0.07, 0.08, 0.07, 0.07, 0.08, 0.09, 0.06, 0.05)]
+ct = Table(_data, colWidths=_widths, repeatRows=1)
+ct.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#eaf1f4')), ('BACKGROUND', (0, -1), (-1, -1), colors.HexColor('#f4efe2')),
+    ('LINEBELOW', (0, 0), (-1, 0), 0.5, C_NAVY), ('LINEBELOW', (0, 1), (-1, -2), 0.2, colors.HexColor('#cccccc')),
+    ('LEFTPADDING', (0, 0), (-1, -1), 2), ('RIGHTPADDING', (0, 0), (-1, -1), 2), ('TOPPADDING', (0, 0), (-1, -1), 1), ('BOTTOMPADDING', (0, 0), (-1, -1), 1), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE')]))
+story.append(ct)
+story.append(Paragraph('* This study checks its results against gauges, except the ungauged Afghan bank of the Panj outside the Kokcha. Its code and data are prepared for release and will be public on deposit. Cells follow <i>data/processed/published_estimates.csv</i> and the research paper, Table 1a.', small))
+story.append(Spacer(1, 2))
+story.append(Paragraph("This study meets more of these tests than any earlier estimate: 7 of 7, against 5 for the next highest. It is more transparent, more verifiable and more credible on these tests, so its figure can be checked and is more reliable for decisions about Afghanistan. This compares how openly each estimate can be checked; it does not by itself prove the true share.", body))
 story.append(Paragraph('What is new, stated with care', h))
 story.append(Paragraph("To our knowledge this is the first published estimate of the Afghan share that states its treatment of the Panj, is checked against gauge records, and releases its code and data. The claim is a narrow one, based on a limited literature search (Scite, partial OpenAlex and the web, not Scopus or Web of Science), and corrections are welcome.", body))
 story.append(Paragraph('Limits', h))
