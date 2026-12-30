@@ -1,6 +1,6 @@
 # Methods and reproduction
 
-Status: draft v0.1, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
+Status: author-review version, 30 December 2026, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from repository commit 2eb2de8 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## 1. Purpose and scope
 
@@ -228,7 +228,7 @@ python3 data/processed/efficiency/scenario_calc.py
 python3 src/bundle_arithmetic_checks.py   # canal-loss sum, per-resident figures, use percentages, ratios and offset subset
 ```
 
-### 5.8 GRDC observed check (Table A5): Kerki 53.4 km³ a year (1936–1985); Afghan share 28.0–36.9% (1965–1977)
+### 5.8 GRDC observed check (Table A5): Kerki 53.4 km³ a year (1936–1985); Afghan share 27.8–37.1% (1965–1977, unrounded Panj-bank proxies)
 
 The raw GRDC files are not part of the bundle. Request the stations from the GRDC (https://grdc.bafg.de; the request used here is 92084), unzip to `data/raw/grdc/grdc_92084/`, then:
 
@@ -246,7 +246,7 @@ The script reads the registers, regenerates every document in the bundle, scans 
 
 ## 6. Independent re-run record
 
-On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
+On 7 December 2026 the repository was exported at the last commit touching the analysis inputs (repository commit 2eb2de8 (26 December 2026); working copy had uncommitted changes to the inputs) into an empty directory, and the following scripts were re-run: `aggregate_screening.py`, `validation_compare.py`, `crosscheck_analyze.py`, `fairshare_t33.py`, `addon_fairshare.py`, `addon_qosh_offset.py`, `addon_afghan_use.py`, `addon_climate_need.py`, `addon_trends_gauges.py` and `qosh_tepa_cropland_summary.py`. The observed-gauge files that these scripts require (`data/raw`, not redistributed) were supplied from the original download. A recursive comparison of `data/processed` with the committed copy showed no differences: the outputs were byte-identical. Steps that need Earth Engine were not repeated; their checkpoints are the committed record.
 
 ## 7. What cannot be repeated from the bundle alone
 

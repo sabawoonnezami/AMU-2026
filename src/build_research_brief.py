@@ -263,7 +263,7 @@ def footer(c, d):
     c.saveState()
     c.setFont('Lato', 6.6)
     c.setFillColor(colors.HexColor('#666666'))
-    c.drawString(M, 9 * mm, 'AMU-2026 research brief · v0.1 draft, not peer reviewed · Sabawoon Nezami · ORCID 0009-0001-9520-3876')
+    c.drawString(M, 9 * mm, 'AMU-2026 research brief · author-review version, 30 December 2026 · not peer reviewed · Sabawoon Nezami · ORCID 0009-0001-9520-3876')
     c.drawRightString(W - M, 9 * mm, 'Page %d of 2' % d.page)
     c.restoreState()
 
@@ -299,18 +299,18 @@ head.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), C_NAVY), ('LEFTPADDIN
                           ('BOTTOMPADDING', (0, -1), (-1, -1), 8), ('TOPPADDING', (0, 1), (-1, -1), 1), ('BOTTOMPADDING', (0, 0), (-1, -2), 1)]))
 story.append(head)
 story.append(Spacer(1, 4))
-status = Table([[Paragraph('<b>Status.</b> Draft version 0.1, shared for scholarly comment. It has not been peer reviewed, and the figures are first-pass estimates. Every claim is traced to its data and code in the accompanying evidence register.', small)]], colWidths=[W - 2 * M])
+status = Table([[Paragraph('<b>Status.</b> Author-review version, 30 December 2026, incorporating Revisions R0–R3 and shared for scholarly comment. It has not been peer reviewed. Every claim is traced to its data and code in the accompanying evidence register.', small)]], colWidths=[W - 2 * M])
 status.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), colors.HexColor('#f4efe2')), ('LEFTPADDING', (0, 0), (-1, -1), 7), ('TOPPADDING', (0, 0), (-1, -1), 3), ('BOTTOMPADDING', (0, 0), (-1, -1), 3)]))
 story.append(status)
 story.append(Paragraph('The question', h))
 story.append(Paragraph("How much of the Amu Darya's water is formed inside Afghanistan, how does that compare with what has been published, and what do open satellite images show about the new Qosh Tepa canal?", box))
 story.append(Paragraph('What the evidence shows', h))
 F = [
-    "<b>Afghanistan forms about 30%% of the river's flow</b> measured at Kerki (1991–2020; GLDAS-2.0: 1991–2014): <b>%(share)s</b>, or %(gen)s of %(tot)s km³ a year (equal-weight bootstrap 95%% interval 25.89–32.89%%). This lies within the published range of 13–38%% and is close to the 27.5%% reported by Klemm &amp; Shobair (2010). An observed river-gauge budget (1965–1977) gives %(grdc_lo).1f–%(grdc_hi).1f%%: consistent with this range, though it does not narrow it." % FACTS,
+    "<b>Afghanistan forms about 30%% of the river's flow</b> measured at Kerki (1991–2020; GLDAS-2.0: 1991–2014): <b>%(share)s</b>, or %(gen)s of %(tot)s km³ a year (equal-weight bootstrap 95%% interval 25.89–32.89%%, a range found by resampling the gauge years). This lies within the published range of 13–38%% and is close to the 27.5%% reported by Klemm &amp; Shobair (2010). An observed river-gauge budget (1965–1977) gives %(grdc_lo).1f–%(grdc_hi).1f%%: consistent with this range, though it does not narrow it." % FACTS,
     "<b>An older figure of about 15%% reflects how the Panj is split.</b> Excluding Afghanistan's ungauged Panj bank outside the Kokcha gives %(s4)s — a numerical consistency rather than proof of FAO's undocumented procedure — and the public SIC ICWC table (Sokolov, 2000) credits Afghanistan's Panj bank with only 3.2 km³ a year (less than the gauged Kokcha alone)." % FACTS,
-    "<b>Afghanistan currently withdraws little of it:</b> an estimated 2.1–5.3 km³ a year in gross diversion (field application about 2.1 km³ on the satellite-mapped area). Uzbekistan and Turkmenistan together take about 39.5 km³ a year, and the three largest downstream canals lose about 4.7 km³ a year.",
+    "<b>Afghanistan currently withdraws little of it:</b> an estimated 2.1–5.3 km³ a year in gross diversion, meaning all water taken from the rivers before any drains back (field application about 2.1 km³ on the satellite-mapped area). Uzbekistan and Turkmenistan together take about 39.5 km³ a year, and the three largest downstream canals lose about 4.7 km³ a year.",
     "<b>Qosh Tepa so far draws only a small share.</b> Satellite images show digging along %(flagged_2025)s km of the 229 km traced by 2025, but water in only the first 70 km. Irrigation visible to date implies %(wu_lo).2f–%(wu_hi).2f km³ a year, or %(wu_pct)s of the river's %(kerki_mean).1f km³ mean flow at Kerki (1936–1985, confirmed with gauge records)." % FACTS,
-    "<b>The law asks for an equitable and reasonable share.</b> Contribution is one recognised factor among several. Across 20,000 weighted scenarios, Afghanistan's median share is %(mc_corr).2f%% (%(mc_fao).2f%% using the FAO basis), compared with 2.1 km³ (3.30%% of 63.6 km³ of limits) assumed under Protocol 566. All three primary Soviet–Afghan frontier texts (1946; January 1958; June 1958) contain no volume allocation." % FACTS,
+    "<b>The law asks for an equitable and reasonable share.</b> Contribution is one recognised factor among several. Across 20,000 weighted scenarios (a Monte Carlo test, which repeats the calculation many times with different weights), Afghanistan's median share is %(mc_corr).2f%% (%(mc_fao).2f%% using the FAO basis), compared with 2.1 km³ (3.30%% of 63.6 km³ of limits) assumed under Protocol 566. All three primary Soviet–Afghan frontier texts (1946; January 1958; June 1958) contain no volume allocation." % FACTS,
 ]
 for t in F:
     story.append(Paragraph(t, bul, bulletText='•'))
@@ -331,21 +331,21 @@ _n3, _a3, _b3 = scenes('intake km3', 'Jul-Sep 2025')
 _id = lambda x: x.rsplit('_', 1)[0]
 story.append(Paragraph('<b>Figure 3.</b> Satellite images of the canal intake and of the reported spill site (Sentinel-2, tile T42SUG). Charts B and C show how much of the traced canal has the signature of excavation, and how much shows water; 2026 is a partial year. Intake images combine %d scenes in 2021 (%s to %s) and %d scenes in 2025 (%s to %s). On 10 November 2023 open water north of the canal covered 3.01 km² (scene 20231110T062101_20231110T062056). All scene identifiers are in <i>satellite_ids/panel_scene_ids_screening.csv</i>. The images show what is visible; they do not establish cause or intent.' % (_n1, _id(_a1), _id(_b1), _n3, _id(_a3), _id(_b3)), small))
 story.append(Spacer(1, 4))
-tools = Table([[Paragraph('<b>Tools and data</b><br/>Google Earth Engine · ERA5-Land and TerraClimate weather-model data · Sentinel-2 satellite imagery · historical river-gauge records (CA-discharge and UNH/NEESPI today; Global Runoff Data Centre records, credited and not redistributed; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany) · Monte Carlo uncertainty analysis · open, reproducible Python code.', body)]], colWidths=[W - 2 * M])
+tools = Table([[Paragraph('<b>Tools and data</b><br/>Google Earth Engine · ERA5-Land and TerraClimate weather-model data · Sentinel-2 satellite imagery · historical river-gauge records (CA-discharge and UNH/NEESPI today; Global Runoff Data Centre records, credited and not redistributed; source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany) · Monte Carlo uncertainty analysis (many repeated calculations with varied assumptions) · open, reproducible Python code.', body)]], colWidths=[W - 2 * M])
 tools.setStyle(TableStyle([('BACKGROUND', (0, 0), (-1, -1), colors.HexColor('#eaf1f4')), ('LEFTPADDING', (0, 0), (-1, -1), 8), ('RIGHTPADDING', (0, 0), (-1, -1), 8), ('TOPPADDING', (0, 0), (-1, -1), 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 5)]))
 story.append(tools)
 story.append(Paragraph('How it was done', h))
-story.append(Paragraph("Weather-model data estimate how much water runs off each part of the basin. Records from river gauges are used to correct the model where it over- or under-estimates, and the corrected volumes are then added up by country. Allocation scenarios are tested 20,000 times with different weightings to show how sensitive the results are.", body))
+story.append(Paragraph("Weather-model data (reanalysis, such as ERA5-Land) estimate how much water runs off each part of the basin. Records from river gauges, the stations that measure river flow, are used to correct the model where it over- or under-estimates, and the corrected volumes are then added up by country. Allocation scenarios are tested 20,000 times with different weightings to show how sensitive the results are.", body))
 story.append(Paragraph('What is new, stated with care', h))
 story.append(Paragraph("To our knowledge this is the first published estimate of the Afghan share that states its treatment of the Panj, is checked against gauge records, and releases its code and data. The claim is a narrow one, based on a limited literature search (Scite, partial OpenAlex and the web, not Scopus or Web of Science), and corrections are welcome.", body))
 story.append(Paragraph('Limits', h))
-story.append(Paragraph("The Afghan side of the Panj has no gauge. Most gauge records end in 1978 (Afghanistan) or 1992; post-1992 northern records confirm ratio stability on the Gunt and Vakhsh, though no post-1992 Panj main-stem or Afghan records are available. Gauge flows are not adjusted for upstream use. The lining of Qosh Tepa is unconfirmed. Corrections made along the way are recorded in <i>VALIDATION_AND_UNCERTAINTY.md</i>.", body))
+story.append(Paragraph("The Afghan side of the Panj has no gauge. Most gauge records end in 1978 (Afghanistan) or 1992; post-1992 northern records show that the model-to-gauge ratios stayed stable on the Gunt and Vakhsh, though no post-1992 Panj main-stem or Afghan records are available. Gauge flows are not adjusted for upstream use. The lining of Qosh Tepa is unconfirmed. Corrections made along the way are recorded in <i>VALIDATION_AND_UNCERTAINTY.md</i>.", body))
 story.append(Paragraph('Checking the work', h))
 story.append(Paragraph("Each claim is traced to its script, data file, run log and gauge check in <b>EVIDENCE_REGISTER.pdf</b>. Step-by-step commands are in <i>METHODS_AND_REPRODUCTION.md</i>, and files are listed with checksums in <i>MANIFEST_SHA256.txt</i>. Restricted source data are not redistributed; <i>LICENCE_CHECK.md</i> explains how to obtain each.", body))
 
 doc = BaseDocTemplate(os.path.join(OUT, 'AMU-2026_research_brief.pdf'), pagesize=A4, leftMargin=M, rightMargin=M, topMargin=M - 3 * mm, bottomMargin=15 * mm,
                       title="Reassessing Afghanistan's Share of Amu Darya Flow Formation: research brief", author='Sabawoon Nezami', invariant=1,
-                      subject='AMU-2026 research brief, draft v0.1, not peer reviewed')
+                      subject='AMU-2026 research brief, author-review version, 30 December 2026, not peer reviewed')
 fr = Frame(M, 15 * mm, W - 2 * M, H - 15 * mm - (M - 3 * mm), leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
 doc.addPageTemplates([PageTemplate(id='p', frames=[fr], onPage=footer)])
 doc.build(story)

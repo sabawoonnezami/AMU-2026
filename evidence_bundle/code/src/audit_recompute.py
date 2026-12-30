@@ -269,9 +269,9 @@ GA = pd.read_csv(P('data', 'derived', 'grdc_afghan_contribution.csv'))
 pm = GA[GA.measure.str.startswith('PERIOD-MEAN')]
 chk('G-lb', 'RP 4.2 / A5', 'Kokcha+Kunduz share of gauged inflow %', 15.3, float(pm.share_of_means_pct.iloc[0]), dec=1)
 chk('G-den', 'RP 4.2 / A5', 'gauged inflow km3', 61.75, float(pm.denominator_mean_km3.iloc[0]))
-for i, s in zip([1, 2, 3], [28.0, 30.6, 36.9]):
-    chk(f'G-share-{s}', 'RP 4.2/7, A5, brief, PP?', f'GRDC budget share {s}', s, float(pm.share_of_means_pct.iloc[i]), dec=1, note='uses rounded fractions 0.30/0.36/0.51')
-num0 = float(pm.numerator_mean_km3.iloc[0]); den = float(pm.denominator_mean_km3.iloc[0]); d4 = (float(pm.numerator_mean_km3.iloc[1]) - num0) / 0.30
+for i, s in zip([1, 2, 3], [27.8, 30.6, 37.1]):
+    chk(f'G-share-{s}', 'RP 4.2/7, A5(d), brief', f'GRDC budget share {s}', s, float(pm.share_of_means_pct.iloc[i]), dec=1, note='period-mean rows use unrounded fractions 0.2948/0.3610/0.5141 (aligned 30 December 2026, RT-03)')
+num0 = float(pm.numerator_mean_km3.iloc[0]); den = float(pm.denominator_mean_km3.iloc[0]); d4 = (float(pm.numerator_mean_km3.iloc[1]) - num0) / 0.2948  # period-mean low row now uses the unrounded 0.2948 (RT-03)
 chk('G-exact-lo', 'RP 4.2/7/A5(d), brief', 'GRDC budget lower with unrounded proxy min (0.2948)', 27.8, 100 * (num0 + fr.min() * d4) / den, dec=1, note=f'Panj difference {d4:.2f} km3 (4 yr)')
 chk('G-exact-hi', 'RP 4.2/7/A5(d), brief', 'GRDC budget upper with unrounded proxy max (0.5141)', 37.1, 100 * (num0 + fr.max() * d4) / den, dec=1)
 c71 = GA[GA.years.astype(str).eq('1971') & GA.measure.str.contains('gauged inflow')]

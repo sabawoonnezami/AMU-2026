@@ -34,6 +34,7 @@ SEC_YR = 365.25 * 86400 / 1e9
 REQUEST = 92084
 # Proxy range for the Afghan share of (Nizhniy Pyandzh - Kokcha) flow, from the paper (Section 4.2; crosscheck/panj_bank_split_screening.csv)
 PANJ_AFG_FRAC = dict(low=0.30, median=0.36, high=0.51)
+PANJ_AFG_FRAC_UNROUNDED = dict(low=0.2948, median=0.3610, high=0.5141)
 # Paper headline (Table 4, S1): corrected Afghan share of 1991-2020 generation above Kerki
 PAPER_SHARE = (26.77, 32.34)
 
@@ -320,9 +321,10 @@ def main():
                      numerator_mean_km3=comp['kokcha'][0] + comp['kunduz_mouth'][0], denominator_mean_km3=inflow,
                      share_of_means_pct=100 * (comp['kokcha'][0] + comp['kunduz_mouth'][0]) / inflow, paper_S1_range_pct=f'{PAPER_SHARE[0]}-{PAPER_SHARE[1]}',
                      note='lower bound (no Afghan Panj bank); ' + desc))
-    for k, f in PANJ_AFG_FRAC.items():
+    # Period-mean rows use the unrounded proxy fractions (0.2948 / 0.3610 / 0.5141), as Table A5(d) of the research paper does (red-team RT-03).
+    for k, f in PANJ_AFG_FRAC_UNROUNDED.items():
         numer = comp['kokcha'][0] + comp['kunduz_mouth'][0] + f * pmk
-        crow.append(dict(measure=f'PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction {f}) / gauged inflow', n_years=None,
+        crow.append(dict(measure=f'PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction {f:.4f}) / gauged inflow', n_years=None,
                          years='1965-1977 (non-concurrent)', numerator_mean_km3=numer, denominator_mean_km3=inflow, share_of_means_pct=100 * numer / inflow,
                          paper_S1_range_pct=f'{PAPER_SHARE[0]}-{PAPER_SHARE[1]}', note='observed, not naturalised; denominator omits ungauged areas above Kerki'))
     wcsv('grdc_afghan_contribution.csv', crow)

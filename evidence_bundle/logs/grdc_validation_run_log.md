@@ -29,3 +29,5 @@ done
 **Verdict.** Kerki mean confirmed (53.4 km³/yr); Afghan share 26.77–32.34% confirmed as consistent, not narrowed; no headline figure changed.
 
 **Not done.** The four small Tajik gauges and Chatly were not compared with gridded runoff (no catchment delineation; Chatly lies below the main intakes). The corrected shares (Table 4) were not recomputed, because GRDC adds no Panj, Vakhsh-Tutkaul or Kafirnigan series and its Afghan series repeat CA-discharge.
+
+**Update, 30 December 2026 (red-team review RT-03).** The three PERIOD-MEAN 1965–1977 rows for the Afghan total in `data/derived/grdc_afghan_contribution.csv` now use the unrounded Panj-bank proxy fractions 0.2948 / 0.3610 / 0.5141, as Table A5(d) of the research paper does. They give 27.8% / 30.6% / 37.1% of gauged inflow (previously 28.0% / 30.6% / 36.9% with the fractions rounded to two decimals). The single-year rows (1971) are unchanged and keep the two-decimal fractions, as in the 26.1% / 28.7% / 35.4% reported in the research paper. `src/grdc_validation.py` was re-run on 30 December 2026; no other output changed apart from the legend of `figures/grdc_afghan_share_by_year.png`.

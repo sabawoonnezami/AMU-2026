@@ -58,3 +58,5 @@ Every original (own-analysis) claim in both papers gets a row: claim → script 
 
 ## D. After the English papers are final
 Open access on Zenodo (DOI) and EarthArXiv; an HTML page with the full text and metadata so search and AI tools can find it; links to ORCID, LinkedIn and GitHub; then Dari and Pashto versions reviewed by the author.
+
+15. **Plain language (added 30 December 2026, author instruction).** Write so that an educated 17–18-year-old (Year 12/13) can follow. Use short sentences and everyday words, and explain technical terms on first use (for example reanalysis, gauge, bootstrap, Monte Carlo, km³). This standard does not relax the others: keep the dignified, diplomatic register (Standard 13), British English (Standard 14), and every figure exact (Standard 3). The position paper and the two-page brief follow it fully; the research paper keeps its technical precision and carries a short plain-language summary.

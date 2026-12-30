@@ -1,4 +1,4 @@
-# AMU-2026 evidence bundle (v0.1)
+# AMU-2026 evidence bundle (author-review version)
 
 **Reassessing Afghanistan's Share of Amu Darya Flow Formation: Evidence from Reanalysis, Historical Gauges and Satellite Monitoring**
 
@@ -8,7 +8,7 @@
 
 A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of 53 own-analysis claims to its script, data file, log, figure or scene, and gauge check. It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.
 
-**Status: draft v0.1, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 26 December 2026 from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
+**Status: author-review version, 30 December 2026, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built 26 December 2026 from repository commit 2eb2de8 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## Author
 

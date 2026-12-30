@@ -1,4 +1,4 @@
-# Submission notes: research paper draft (revision 2; DRAFT ONLY, not submitted)
+# Submission notes: research paper draft (Revision 3, author-review version, 30 December 2026; DRAFT ONLY, not submitted)
 
 ## Journal conventions sampled
 - **Journal of Hydrology: Regional Studies (EJRH).** Sample: Didovets et al. (2021), *EJRH* 34, 100779, read in full from a university mirror. The REM-11 reading of the EJRH Guide for Authors was also used.
@@ -13,8 +13,8 @@
   - Limit of 8,500 words for research papers.
 - Two further recent articles (EJRH 2025; Ataev & Taylor) could not be read in full (publisher pages blocked, no full text via Scite).
 
-## Water International variant abstract (about 130 words)
-Published estimates of the Afghan share of Amu Darya flow range from 13% to 38%, and some open datasets give 40.2–59.7%. We test eight global products against historical gauges in the catchment above Kerki. The higher figures are not supported by Tajik gauges, because those products underestimate runoff in the Pamir and Alai. After gauge correction, Afghanistan generates 26.8–32.3% (19.6–22.3 km³/yr) for 1991–2020. Crediting the Afghan bank of the Panj to the Panj would reproduce the 14.9% reported by FAO; this is a hypothesis. Afghan withdrawals are 2.1–5.3 km³/yr, or 9.4–26.8% of corrected generation. The "9 km³" entitlement quoted in the literature is in neither the 1946 nor the 1958 frontier text.
+## Water International variant abstract (about 150 words)
+Published estimates of Afghanistan's share of Amu Darya flow formation range from about 13% to 38%, and some open datasets give 40.2–59.7%. We recompute the share of runoff generated above the Kerki gauge for 1991–2020 (GLDAS-2.0: 1991–2014) from eight products and correct them against historical gauges. After correction, Afghanistan generates 26.8–32.3% (19.62–22.31 km³/yr), with an equal-weight bootstrap 95% interval of 25.89–32.89%. The higher figures are not supported by Tajik gauges. A share of 12.4–13.6%, close to the 14.9% given by AQUASTAT (FAO, 2012), arises only when runoff from the ungauged Afghan bank of the Panj outside the Kokcha is excluded from Afghanistan's total; this is a numerical consistency, not a confirmed reconstruction of AQUASTAT's undocumented procedure. Afghan gross diversions of 2.1–5.3 km³/yr are 9.4–26.8% of corrected generation. The "9 km³" entitlement cited in the literature appears in none of the three primary Soviet–Afghan frontier texts (1946 Agreement; January 1958 Treaty; 25 June 1958 Protocol).
 
 **Suggested keywords (WI):** Amu Darya; Afghanistan; transboundary water; flow formation; reanalysis; Qosh Tepa.
 
@@ -27,11 +27,11 @@ Published estimates of the Afghan share of Amu Darya flow range from 13% to 38%,
 - **Fig. 6:** Qosh Tepa construction front and water front by quarter, 2017–2026.
 - **Fig. 7:** irrigated-area proxy, 2001–2025, with the threshold range.
 
-## Length (revision 2, counted on the markdown source)
-- Abstract: 225 words including the three section labels (limit 225). Highlights: five, longest 82 characters (limit 85).
-- Main text, Introduction to Conclusions: 8,582 words excluding table cells (9,799 with tables).
-- Appendices A and B: 1,406 words. References: 1,762 words. Whole file about 13,500 words.
-- EJRH has no strict limit. The Water International limit of 8,500 words for research papers would require cutting the main text, or moving Sections 4.7 to 4.10 into a second paper.
+## Length (Revision 3, counted on the markdown source, 30 December 2026)
+- Structured abstract (EJRH format): 309 words including the three section labels (EJRH limit 225). Highlights: five; after the housekeeping fix of 30 December 2026 the longest is 85 characters (limit 85). Highlight 4 now reads "Afghan gross diversion of 2.1–5.3 km³/yr is 9.4–26.8% of corrected Afghan generation" (84 characters).
+- Main text, Introduction to Conclusions (§1–§7): about 12,400 words including table cells (red-team count 12,376; 10,826 prose-only). The full version is kept for author and expert review.
+- The Water International limit of 8,500 words for research papers would require moving about 4,000 words to Supplementary Material. The trim plan is in `reports/audit/RED_TEAM_REVIEW_FINAL.md`, Section 5. EJRH has no strict main-text limit.
+- Nothing has been submitted.
 
 ## Decisions for the author
 1. **Journal:** EJRH (hydrology-led; structured abstract) or Water International (policy-facing; shorter abstract; 8,500-word limit).
@@ -42,6 +42,6 @@ Published estimates of the Afghan share of Amu Darya flow range from 13% to 38%,
 6. **Novelty sentence:** keep or soften the closing "to our knowledge… first open, code-published…" sentence. It rests on a Scite/OpenAlex/web search, not Scopus or Web of Science.
 7. **Karim et al. (2024):** attempt a like-for-like run, or contact the authors (the author's decision; no one has been contacted).
 8. **Panj-bank framing:** presented as a hypothesis, and included in the highlights. Decide whether to keep it there.
-9. **Scope:** Sections 4.7 to 4.10 (downstream losses, need, trends, glaciers) broaden the paper. Decide whether to keep them or move them to a second paper.
+9. **Scope:** Sections 4.7 to 4.10 (downstream losses, need, trends, glaciers) broaden the paper. Decide whether to keep them in the main text or move them to Supplementary Material (see the trim plan in the red-team review).
 10. **Figures:** the draft uses tables only; the figure plan above is unchanged.
 11. **Human review:** consider a hydrologist co-author or informal pre-submission reviewer.

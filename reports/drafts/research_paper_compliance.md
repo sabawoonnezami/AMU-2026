@@ -1,4 +1,4 @@
-# Research paper compliance table (revision 2, 7 December 2026)
+# Research paper compliance table (revision 2, 7 December 2026; updated for Revision 3 on 30 December 2026)
 
 Paper: `research_paper_draft.md` (and `.docx`). Rulebook: `docs/PROJECT_CONCLUSIONS_AND_STANDARDS.md` (commit 3e05b5d and later). Section numbers are those of the paper. "N/A" rows say why. Position-paper items (rulebook B) are not part of this paper.
 
@@ -59,3 +59,19 @@ B (position paper) and D (post-publication steps): N/A for this file; see `posit
 - In-text citations against the reference list: checked programmatically, all resolved except Votrin (2003), cited only as cited in Favre & Kamal (2004).
 - Brackets: no author-to-complete placeholders remain in the paper. The one open item is the Zenodo DOI, which the Data availability text states will be issued before publication.
 - Consistency with the position paper: 1,814–2,062 m³; 194 m³ (assumed); 0.17–1.03%; 9.4–26.8%; 2.6–4.7 km³/yr; 63.6 km³ agree. Kerki observed mean reconciled on 7 December 2026: 53.4 km³/yr (1936–1985, 33 complete years, Table 10) in both papers. The position paper's earlier 53.5 came from a secondary GRDC catalogue figure (1,696 m³/s, "1932–1989") that the GRDC daily data do not reproduce (all valid days 1936–1989 give 1,675.9 m³/s, 52.9 km³/yr); the GRDC data confirm 53.44 km³/yr over the 32 years 1936–1985 complete in both sources. The percentages 0.17–1.03% are unchanged.
+
+## Revision 3 update (author-review version, 30 December 2026)
+
+The table above records revision 2 (7 December 2026). Since then the paper has been through Revisions R0–R3 and the final integration pass (commit 2eb2de8, 26 December 2026) and the independent red-team review (`reports/audit/RED_TEAM_REVIEW_FINAL.md`, commit bd99e0b). The current state of the paper is as follows.
+
+| Item | Revision 3 state |
+|---|---|
+| C2 Evidence behind every claim | Own-analysis claims are traced in `reports/drafts/evidence_register.md` and the bundle register; the red-team review found no unsupported headline figure |
+| C3 Exact figures | Afghan share 26.77–32.34% (19.62–22.31 of 68.98–78.73 km³/yr); GLDAS-2.0 labelled 1991–2014; equal-weight bootstrap 95% interval 25.89–32.89%; GRDC observed Afghan budget 1965–1977 27.8–37.1% with the unrounded Panj-bank proxies (Table A5(d)); Kerki observed mean 53.4 km³/yr (1936–1985) |
+| C4 Proportion | S4 (12.4–13.6%) is described as a numerical consistency with the 14.9% AQUASTAT figure, not a confirmed reconstruction of AQUASTAT's procedure; Sokolov (2000) decomposition in Table 5a |
+| C5 Weaknesses reported | Boundary reconciliation with Karim et al. (2024), Panj-bank proxy dependence, post-1992 gauge tests and bootstrap intervals added in R1–R2; the FAO Panj–Amu polygon check used a public TerraClimate v1.1 copy to scale the products because Earth Engine was unavailable, and Section 6 now says so |
+| C7 Reproducible | Replication package in `evidence_bundle/`; Zenodo DOI not yet issued (awaits the author's decision after Dr Radean's reply) |
+| Legal texts | All three primary Soviet–Afghan frontier texts checked (1946 Agreement; 18 January 1958 Treaty; 25 June 1958 Protocol); none contains a volume allocation; the "9 km³" figure is not used as a legal claim |
+| Length | Structured abstract 309 words (EJRH limit 225); Highlight 4 shortened to 84 characters on 30 December 2026 (limit 85); main text §1–§7 about 12,400 words, kept in full for author and expert review; *Water International* submission would need the trim plan in the red-team review, Section 5 |
+| Rounding notes | Table 5a states that it uses proxy fractions rounded to two decimals; Table 6 states that percentages are computed from unrounded values |
+| Item 13 (byline, author note, CRediT, AI declaration) | Left untouched |

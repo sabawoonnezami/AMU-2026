@@ -1,6 +1,6 @@
 # Licence and redistribution check
 
-Status: draft v0.1. This check records what the bundle includes, what it leaves out and why. It is a working record, not legal advice; licence choices for the author's own material await his approval.
+Status: v0.1. This check records what the bundle includes, what it leaves out and why. It is a working record, not legal advice; licence choices for the author's own material await his approval.
 
 ## 1. Not included, and where to obtain it
 

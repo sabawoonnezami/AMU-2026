@@ -1,6 +1,6 @@
 # Validation and uncertainty
 
-Status: draft v0.1, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 925e215 (26 December 2026); working copy had uncommitted changes to the inputs.
+Status: author-review version, 30 December 2026, not peer reviewed; every modelled figure is screening-grade. Built from repository commit 2eb2de8 (26 December 2026); working copy had uncommitted changes to the inputs.
 
 ## 1. Approach
 
@@ -37,9 +37,12 @@ Across 128 station–product comparisons, the monthly Nash–Sutcliffe efficienc
 | 1952-1960 | observed only | 6 | 67.3 |  |  |
 | 1961-1972 | observed only | 12 | 54.6 |  |  |
 | 1973-1985 | observed only | 13 | 45.2 |  |  |
-| 1936-1985 | observed only | 33 | 53.6 |  |  |
+| 1936-1985 | observed only | 33 | 53.4 |  |  |
 
-The declining ratio for ERA5-Land after 1960 is consistent with growing upstream withdrawals (not proven; U-35).
+The rising model-to-observed ratio for ERA5-Land after 1960 (1.094 in 1952–1960, 1.429 in 1961–1972 and 1.731 in 1973–1985) reflects the decline in observed Kerki flow while modelled generation stayed near 74–78 km³ a year; it is consistent with growing upstream withdrawals (not proven; U-35).
+
+
+Note on the 1936–1985 observed mean. It is printed as 53.4 km³ a year, the figure used in both papers (Table 10 of the research paper). That figure is the mean discharge over the 33 complete years (1,691.57 m³/s) converted with 365.25 days, which gives 53.38 km³ a year (`data_derived/addon/gauge_trends.csv`). The source file `data_derived/validation/kerki_subperiods_screening.csv` stores 53.59 km³ a year for the same 33 years, because it sums the monthly volumes (each monthly mean discharge multiplied by the days in that month); an earlier version of this table printed that value as 53.6. Section 2.8 gives 53.44 km³ a year over the 32 years complete in both the GRDC and NEESPI records.
 
 ### 2.4 Kunduz gauges used for the correction
 
@@ -155,9 +158,12 @@ GRDC daily records (request 92084) were summarised by `code/src/grdc_validation.
 | Afghan total with Panj-bank fraction 0.51 / gauged inflow | 1 | 19.86 | 56.18 | 35.4 | 35.4–35.4 |
 | Afghan total with Panj-bank fraction 0.51 / Kerki | 3 | 23.08 | 53.38 | 43.2 | 40.0–47.7 |
 | PERIOD-MEAN 1965-1977, Kokcha + Kunduz (mouth) / gauged inflow |  | 9.48 | 61.75 | 15.3 | – |
-| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.3) / gauged inflow |  | 17.31 | 61.75 | 28.0 | – |
-| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.36) / gauged inflow |  | 18.88 | 61.75 | 30.6 | – |
-| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.51) / gauged inflow |  | 22.79 | 61.75 | 36.9 | – |
+| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.2948) / gauged inflow |  | 17.17 | 61.75 | 27.8 | – |
+| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.3610) / gauged inflow |  | 18.90 | 61.75 | 30.6 | – |
+| PERIOD-MEAN 1965-1977, Afghan total (Panj-bank fraction 0.5141) / gauged inflow |  | 22.90 | 61.75 | 37.1 | – |
+
+The three PERIOD-MEAN rows for the Afghan total use the unrounded Panj-bank proxy fractions 0.2948, 0.3610 and 0.5141, as in Table A5(d) of the research paper, and give 27.8–37.1% (median proxy 30.6%). The rows above them for single concurrent years keep the fractions rounded to two decimals (0.30, 0.36, 0.51), as in the 1971 figures 26.1%, 28.7% and 35.4% reported in the research paper.
+
 
 The check is consistent with the 26.77–32.34% range and does not narrow it. GRDC adds no Panj, Vakhsh-Tutkaul or Kafirnigan series and its Afghan series repeat CA-discharge (mean differences −0.79% to +1.52%), so the corrected shares were not recomputed. Not compared with gridded runoff: four small Tajik gauges and Chatly.
 
@@ -196,7 +202,7 @@ Reproduced unchanged from `UNCERTAINTY.md` in the repository. “Open” means n
 | U-02 | Kerki gauge position: point choice changes the polygon (UP_AREA 285,861 vs 281,932 km2 for a point 1.4 km away) | open (audit D8) |
 | U-03 | Karakul endorheic sink (4,460 km2) linked into the Amu by NEXT_DOWN in HydroBASINS v1c | handled in v2 draft; confirm in the GEE asset when run |
 | U-04 | GEE asset equals the downloaded HydroBASINS shapefile | assumed, not verified |
-| U-05 | TerraClimate `ro` unit/scale (mm, no scale) read from catalogue text only | to confirm with the v2 pilot-year print |
+| U-05 | TerraClimate `ro` unit/scale (mm, no scale) read from catalogue text only | closed (R2, Item 5): units and scales of all eight products audited against saved STAC metadata and implied Kerki depths; see `data/processed/r2/item5_units_scale_audit.csv` (PML-V2.2a scale rests on the run log, as its STAC metadata was not saved) |
 | U-06 | TerraClimate 2025 coverage (catalogue snapshot ends 2024-12) | re-check at run time |
 | U-07 | ERA5-Land negative accumulations and glacier treatment | negatives audited by v2 export; glacier handling not verified |
 | U-08 | CA-discharge glacier thinning attributes gl_dmdt_km3a, gl_dmdtda_mma: authors say do NOT use (ice density not applied) | do not use |

@@ -17,7 +17,9 @@ from collections import OrderedDict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'evidence_bundle')
-VER = 'v0.1'
+VER = 'v0.1'  # archive file-name suffix only (kept so existing file names and links stay valid)
+STATUS = 'author-review version, 30 December 2026'
+STATUS_SHORT = 'author-review version'
 BNAME = 'AMU-2026_evidence_bundle_' + VER
 VENV_SITE = glob.glob('/workspace/amu_bundle_venv/lib/python3*/site-packages')
 AUTHOR = dict(name='Sabawoon Nezami', aff='Independent Researcher, United Kingdom', orcid='0009-0001-9520-3876', email='sabawoon.nezami@gmail.com')
@@ -517,14 +519,14 @@ def make_register_pdf(rows, path):
         c.saveState()
         c.setFont('Lato', 6.5)
         c.setFillColor(colors.HexColor('#666666'))
-        c.drawString(M, 7 * mm, 'AMU-2026 evidence register · %s · draft, not peer reviewed · %s' % (VER, AUTHOR['name']))
+        c.drawString(M, 7 * mm, 'AMU-2026 evidence register · %s · not peer reviewed · %s' % (STATUS_SHORT, AUTHOR['name']))
         c.drawRightString(W - M, 7 * mm, 'Page %d' % d.page)
         c.restoreState()
     story = [Spacer(1, 18 * mm), Paragraph('AMU-2026 Evidence Register', ttl), Spacer(1, 3 * mm),
              Paragraph('Own-analysis claims in the two papers, each traced from claim to script, data file, run log, figure or scene identifier, and validation or gauge check.', body), Spacer(1, 5 * mm),
              Paragraph('<b>Papers:</b> %s; %s.' % (escape(TITLE_RP), escape(TITLE_PP)), body), Spacer(1, 2 * mm),
              Paragraph('<b>Author:</b> %s, %s · ORCID %s · %s' % (AUTHOR['name'], AUTHOR['aff'], AUTHOR['orcid'], AUTHOR['email']), body), Spacer(1, 2 * mm),
-             Paragraph('<b>Status:</b> draft %s, not peer reviewed. Version date: %s. Built from %s.' % (VER, BUILD_DATE, escape(PROV)), body), Spacer(1, 2 * mm),
+             Paragraph('<b>Status:</b> %s, not peer reviewed. Version date: %s. Built from %s.' % (STATUS, BUILD_DATE, escape(PROV)), body), Spacer(1, 2 * mm),
              Paragraph('<b>Rows:</b> %d own-analysis claims (%d in the research-paper register, %d in the position-paper register); %d with a complete evidence chain, %d with items still to be completed (see OPEN_ITEMS.md).'
                        % (len(rows), sum(r['paper'] == 'Research paper' for r in rows), sum(r['paper'] == 'Position paper' for r in rows), sum(not r['missing'] for r in rows), sum(bool(r['missing']) for r in rows)), body),
              Spacer(1, 4 * mm),
@@ -552,7 +554,7 @@ def make_register_pdf(rows, path):
     t.setStyle(TableStyle(st))
     story.append(t)
     doc = BaseDocTemplate(path, pagesize=landscape(A4), leftMargin=M, rightMargin=M, topMargin=M, bottomMargin=12 * mm, title='AMU-2026 Evidence Register',
-                          author=AUTHOR['name'], invariant=1, subject='Evidence register, draft %s, not peer reviewed' % VER)
+                          author=AUTHOR['name'], invariant=1, subject='Evidence register, %s, not peer reviewed' % STATUS_SHORT)
     doc.addPageTemplates([PageTemplate(id='p', frames=[Frame(M, 12 * mm, W - 2 * M, H - 2 * M, leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)], onPage=footer)])
     doc.build(story)
     return True
@@ -735,9 +737,9 @@ def register_files(rows):
     write(O('EVIDENCE_REGISTER.csv'), buf.getvalue())
     head = ('# Evidence register\n\nEvery own-analysis claim in the research paper and the position paper, traced from claim to script, data file, run log, figure or scene identifier, and validation or gauge check. '
             'A formatted version is in `EVIDENCE_REGISTER.pdf`; a machine-readable version is in `EVIDENCE_REGISTER.csv`.\n\n'
-            'Status: draft %s, not peer reviewed. Built from %s.\n\n'
+            'Status: %s, not peer reviewed. Built from %s.\n\n'
             '%d claims: %d with a complete chain, %d with items still to be completed (listed in `OPEN_ITEMS.md`). Paths are relative to the bundle; data files are under `data_derived/`, scripts under `code/src/`.\n\n'
-            % (VER, PROV, len(rows), sum(not r['missing'] for r in rows), sum(bool(r['missing']) for r in rows)))
+            % (STATUS, PROV, len(rows), sum(not r['missing'] for r in rows), sum(bool(r['missing']) for r in rows)))
     t = md_table(['ID', 'Paper', 'Claim', 'Script(s)', 'Data file(s)', 'Run log · date', 'Figure or scene ID', 'Validation or gauge check', 'Chain'],
                  [[r['id'], r['paper'], r['claim'], ', '.join(r['script']) or '—', ', '.join(x for x in r['data'][:6]) or '—',
                    ('; '.join(r['log']) + ' · ' + '; '.join(r['date'])) if r['log'] else '—', ', '.join(r['ids'][:5]) or '—', ' / '.join(r['validation']) or '—', r['chain']] for r in rows])
@@ -797,7 +799,7 @@ def validation_doc():
     grdc_a = rdcsv(R('data/derived/grdc_afghan_contribution.csv'))
     grdc_c = rdcsv(R('data/derived/grdc_vs_cadischarge.csv'))
     t = ['# Validation and uncertainty\n',
-         'Status: draft %s, not peer reviewed; every modelled figure is screening-grade. Built from %s.\n' % (VER, PROV),
+         'Status: %s, not peer reviewed; every modelled figure is screening-grade. Built from %s.\n' % (STATUS, PROV),
          '## 1. Approach\n',
          'Modelled runoff generation (ERA5-Land, TerraClimate and further products, aggregated over HydroBASINS catchments) is compared with observed discharge at historical gauges. Observed flows are not naturalised, so abstraction and regulation affect the comparison, and gauge records end in 1978 for Afghanistan and mostly in 1992 elsewhere (UNCERTAINTY items U-18 and U-19). The ratios are used to correct the Afghan and non-Afghan generation separately (`code/src/crosscheck_analyze.py`). '
          'Observed series come from CA-discharge v1.0 (CC BY 4.0) and UNH/NEESPI; the Global Runoff Data Centre (GRDC) daily records (request 92084, 7 December 2026) provide a further check; only derived summary statistics are included, with credit to the GRDC. Source of data: The Global Runoff Data Centre, 56068 Koblenz, Germany.\n',
@@ -808,8 +810,9 @@ def validation_doc():
          md_table(['Gauge', 'Product', 'Years', 'Observed', 'Model', 'Model/observed', 'Annual r', 'Monthly NSE', 'Monthly KGE'],
                   [[key[m['station']], m['dataset'], m['years'], f(m['obs_mean_km3']), f(m['model_mean_km3']), f(m['bias_ratio_model_to_obs']), f(m['r_annual']), f(m['NSE_monthly']), f(m['KGE_monthly'])] for m in km]),
          '\n### 2.3 Kerki gauge by sub-period\n',
-         md_table(['Period', 'Product', 'Years', 'Observed', 'Model', 'Model/observed'], [[s['period'], s['dataset'], s['n_years'], f(s['obs_mean_km3'], 1), f(s['model_mean_km3'], 1), f(s['ratio'], 3)] for s in sub]),
-         '\nThe declining ratio for ERA5-Land after 1960 is consistent with growing upstream withdrawals (not proven; U-35).\n',
+         md_table(['Period', 'Product', 'Years', 'Observed', 'Model', 'Model/observed'], [[s['period'], s['dataset'], s['n_years'], ('53.4' if (s['period'] == '1936-1985' and s['dataset'] == 'observed only') else f(s['obs_mean_km3'], 1)), f(s['model_mean_km3'], 1), f(s['ratio'], 3)] for s in sub]),
+         '\nThe rising model-to-observed ratio for ERA5-Land after 1960 (1.094 in 1952–1960, 1.429 in 1961–1972 and 1.731 in 1973–1985) reflects the decline in observed Kerki flow while modelled generation stayed near 74–78 km³ a year; it is consistent with growing upstream withdrawals (not proven; U-35).\n\n',
+         'Note on the 1936–1985 observed mean. It is printed as 53.4 km³ a year, the figure used in both papers (Table 10 of the research paper). That figure is the mean discharge over the 33 complete years (1,691.57 m³/s) converted with 365.25 days, which gives 53.38 km³ a year (`data_derived/addon/gauge_trends.csv`). The source file `data_derived/validation/kerki_subperiods_screening.csv` stores 53.59 km³ a year for the same 33 years, because it sums the monthly volumes (each monthly mean discharge multiplied by the days in that month); an earlier version of this table printed that value as 53.6. Section 2.8 gives 53.44 km³ a year over the 32 years complete in both the GRDC and NEESPI records.\n',
          '### 2.4 Kunduz gauges used for the correction\n',
          md_table(['Product', 'Gauge', 'Years', 'Observed', 'Model', 'Model/observed', 'Annual r'], [[k['dataset'], k['name'], k['years'], f(k['obs_mean_km3']), f(k['model_mean_km3']), f(k['ratio_model_to_obs'], 3), f(k['r_annual'])] for k in kz]),
          '\n### 2.5 Kunduz correction scenarios (the overestimate that was corrected)\n',
@@ -824,7 +827,9 @@ def validation_doc():
          '**Kerki, observed.**\n',
          md_table(['Item', 'Years', 'Value', 'Unit'], [[g['item'], g['years'], f(g['value'], 2), g['unit']] for g in grdc_k if g['value'] != '']),
          '\n**Observed Afghan contribution (non-concurrent period means; gauged tributaries only unless stated).**\n',
-         md_table(['Measure', 'Years', 'Numerator (km³)', 'Denominator (km³)', 'Share of means (%)', 'Annual range (%)'], [[g['measure'], g['n_years'].split('.')[0], f(g['numerator_mean_km3']), f(g['denominator_mean_km3']), f(g['share_of_means_pct'], 1), '%s–%s' % (f(g['annual_share_min_pct'], 1), f(g['annual_share_max_pct'], 1))] for g in grdc_a]),
+         md_table(['Measure', 'Years', 'Numerator (km³)', 'Denominator (km³)', 'Share of means (%)', 'Annual range (%)'], [[g['measure'].replace('Panj-bank fraction 0.3)', 'Panj-bank fraction 0.2948, unrounded minimum proxy)').replace('Panj-bank fraction 0.36)', 'Panj-bank fraction 0.3610, unrounded median proxy)').replace('Panj-bank fraction 0.51)', 'Panj-bank fraction 0.5141, unrounded maximum proxy)') if g['measure'].startswith('PERIOD-MEAN') else g['measure'], g['n_years'].split('.')[0], f(g['numerator_mean_km3']), f(g['denominator_mean_km3']), f(g['share_of_means_pct'], 1), '%s–%s' % (f(g['annual_share_min_pct'], 1), f(g['annual_share_max_pct'], 1))] for g in grdc_a]),
+         '\nThe three PERIOD-MEAN rows for the Afghan total use the unrounded Panj-bank proxy fractions 0.2948, 0.3610 and 0.5141, as in Table A5(d) of the research paper, and give 27.8–37.1% (median proxy 30.6%). The rows above them for single concurrent years keep the fractions rounded to two decimals (0.30, 0.36, 0.51), as in the 1971 figures 26.1%, 28.7% and 35.4% reported in the research paper.\n',
+
          '\nThe check is consistent with the 26.77–32.34% range and does not narrow it. GRDC adds no Panj, Vakhsh-Tutkaul or Kafirnigan series and its Afghan series repeat CA-discharge (mean differences −0.79% to +1.52%), so the corrected shares were not recomputed. Not compared with gridded runoff: four small Tajik gauges and Chatly.\n',
          '**GRDC compared with CA-discharge (common months).**\n',
          md_table(['Station', 'Common months', 'Mean difference (%)', 'Median absolute monthly difference (%)'], [[g['station'].title(), g['n_common_months'], f(g['mean_diff_pct']), f(g['median_abs_monthly_diff_pct'])] for g in grdc_c]),
@@ -894,7 +899,7 @@ def methods_doc(rows):
         dm.append([m['id'], what, m['source_url'][:80] if m['source_url'] else '', m['retrieved_utc'], (m['license'] or '')[:90], (m['status'] or '')[:70]])
     pk = md_table(['Package', 'Analysis environment', 'Earth Engine environment'], [[k, v.get('repo', '—'), v.get('ee', '—')] for k, v in sorted(pv.items())])
     t = ['# Methods and reproduction\n',
-         'Status: draft %s, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from %s.\n' % (VER, PROV),
+         'Status: %s, not peer reviewed. All modelled figures are screening-grade: they are modelled runoff generation, corrected against historical gauges, and not calibrated or naturalised discharge. Built from %s.\n' % (STATUS, PROV),
          '## 1. Purpose and scope\n',
          'This document lets a reader repeat each headline number of the research paper and the position paper from the files in the bundle. Section 5 gives the commands, section 6 the independent re-run record, and section 7 what cannot be repeated without outside access. '
          'Reading order for a quick check: `EVIDENCE_REGISTER.pdf`, then section 5 below.\n',
@@ -951,7 +956,7 @@ def methods_doc(rows):
          '```\n../gee-venv/bin/python src/addon_trends_gauges.py   # offline ✔, needs the gauge files (7)\n```\n',
          '### 5.7 Offsets, canal losses and glaciers\n',
          '```\n.venv/bin/python src/addon_qosh_offset.py   # offline ✔\npython3 data/processed/efficiency/scenario_calc.py\n.venv/bin/python src/glacier_by_country.py data/raw/glacier && .venv/bin/python src/glacier_compare_runoff.py   # glacier tables need RGI 6.0 and Hugonnet et al. (2021) downloads (see 7); log: logs/glacier_run_log.md\npython3 src/bundle_arithmetic_checks.py   # canal-loss sum, per-resident figures, use percentages, ratios and offset subset\n```\n',
-         '### 5.8 GRDC observed check (Table A5): Kerki 53.4 km³ a year (1936–1985); Afghan share 28.0–36.9% (1965–1977)\n',
+         '### 5.8 GRDC observed check (Table A5): Kerki 53.4 km³ a year (1936–1985); Afghan share 27.8–37.1% (1965–1977, unrounded Panj-bank proxies)\n',
          'The raw GRDC files are not part of the bundle. Request the stations from the GRDC (https://grdc.bafg.de; the request used here is 92084), unzip to `data/raw/grdc/grdc_92084/`, then:\n\n```\n../gee-venv/bin/python src/grdc_validation.py   # offline; needs the GRDC files and the validation checkpoints; about 4 s\n```\n'
          'Expected: `data_derived/grdc/grdc_kerki_check.csv` (Kerki 1936–1985: 53.44 km³ a year; GRDC against NEESPI 0.04% mean difference) and `grdc_afghan_contribution.csv`. The derived tables in the bundle can be inspected without the raw files.\n',
          '### 5.9 Rebuilding this bundle\n',
@@ -971,7 +976,7 @@ def methods_doc(rows):
 
 def licence_doc(included, full_only, excluded):
     t = ['# Licence and redistribution check\n',
-         'Status: draft %s. This check records what the bundle includes, what it leaves out and why. It is a working record, not legal advice; licence choices for the author\'s own material await his approval.\n' % VER,
+         'Status: %s. This check records what the bundle includes, what it leaves out and why. It is a working record, not legal advice; licence choices for the author\'s own material await his approval.\n' % VER,
          '## 1. Not included, and where to obtain it\n',
          md_table(['Material', 'Reason', 'How to obtain'], [
              ['GRDC observed gauge records (raw daily files, `data/raw/grdc/`)', 'GRDC terms forbid redistribution; only derived summary statistics are included', 'Global Runoff Data Centre, Koblenz (https://grdc.bafg.de) through its data request portal; credit the GRDC when used'],
@@ -1042,13 +1047,13 @@ def readtext_safe(p):
 
 def readme(rows, included, full_only, excluded, scan_n, lean_mb, full_mb):
     nOA = len(rows)
-    t = ['# AMU-2026 evidence bundle (%s)\n' % VER,
+    t = ['# AMU-2026 evidence bundle (%s)\n' % STATUS_SHORT,
          '**%s**\n' % TITLE_RP,
          '*Companion position paper:* %s.\n' % TITLE_PP,
          '## What this bundle is\n',
          'A reproducible record of the original analysis behind the two AMU-2026 papers on the Amu Darya: the code, derived data, run logs, satellite scene identifiers, gauge validation and an evidence register that traces each of %d own-analysis claims to its script, data file, log, figure or scene, and gauge check. '
          'It is offered so that any reader may check the work, and so that it can later be archived with a persistent identifier.\n' % nOA,
-         '**Status: draft %s, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built %s from %s.\n' % (VER, BUILD_DATE, PROV),
+         '**Status: %s, not peer reviewed.** Every modelled figure is screening-grade and is presented with its limits. Built %s from %s.\n' % (STATUS, BUILD_DATE, PROV),
          '## Author\n',
          '%s, %s  \nORCID: https://orcid.org/%s  \nE-mail: %s\n' % (AUTHOR['name'], AUTHOR['aff'], AUTHOR['orcid'], AUTHOR['email']),
          '## Where to begin\n',
