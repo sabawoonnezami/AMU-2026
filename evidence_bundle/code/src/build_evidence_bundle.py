@@ -688,6 +688,10 @@ def copy_misc():
         copy_file(f, O('figures', 'r1', os.path.basename(f)))
     for f in sorted(glob.glob(R('maps', 'qosh_tepa', '*.png'))):
         copy_file(f, O('figures', os.path.basename(f)))
+    for f in sorted(glob.glob(R('figures', 'final', '*'))):
+        copy_file(f, O('figures', 'final', os.path.basename(f)))
+    for f in sorted(glob.glob(R('src', 'figures', '*.py'))):
+        copy_file(f, O('code', 'src', 'figures', os.path.basename(f)))
     for f in ('panel_scene_ids_screening.csv', 'spill_site_scene_water_screening.csv', 'spill_site_monthly_water_screening.csv'):
         copy_file(R('data/processed/qosh_tepa', f), O('satellite_ids', f))
     write(O('satellite_ids', 'README.md'), '# Satellite scene identifiers\n\nSentinel-2 (COPERNICUS/S2_SR_HARMONIZED) scene identifiers behind the Qosh Tepa results. `panel_scene_ids_screening.csv` lists the scenes combined into each true-colour panel '
